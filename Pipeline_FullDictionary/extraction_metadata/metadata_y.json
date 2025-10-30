@@ -1,0 +1,19 @@
+{
+  "total_entries": 71,
+  "total_processing_time": 3.490680456161499,
+  "total_chunks": 1,
+  "failed_chunks": 0,
+  "success_rate": 100.0,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "start_page": 4828,
+      "end_page": 4836,
+      "entries_count": 71,
+      "processing_time": 3.490680456161499,
+      "pages_processed": 9,
+      "status": "success"
+    }
+  ],
+  "optimization_notes": "Ultra-fast version with single PDF document per chunk"
+}

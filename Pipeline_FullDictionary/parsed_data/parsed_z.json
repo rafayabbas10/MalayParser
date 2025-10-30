@@ -1,0 +1,3285 @@
+[
+  {
+    "term": "z",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-26 abjad Rumi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-26 abjad Rumi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "za",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": ")",
+        "classified_sentences": [
+          {
+            "text": ")",
+            "classification": "Unknown"
+          }
+        ],
+        "metadata_count": 1
+      },
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-17 abjad Arab (mempunyai nilai 900);",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-17 abjad Arab (mempunyai nilai 900)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "huruf ke- 18 abjad Jawi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke- 18 abjad Jawi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zabad",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj musang.",
+        "classified_sentences": [
+          {
+            "text": "sj musang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zabah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sembelih, menyembelih;  debah.",
+        "classified_sentences": [
+          {
+            "text": "sembelih, menyembelih",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "*debah.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zabaniah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "malaikat yg menjaga neraka (menyorongkan orang ke dlm  neraka).",
+        "classified_sentences": [
+          {
+            "text": "malaikat yg menjaga neraka (menyorongkan orang ke dlm  neraka).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 11
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zabarjad",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj batu berhablur yg dipakai sbg permata, nilam.",
+        "classified_sentences": [
+          {
+            "text": "sj batu berhablur yg dipakai sbg permata, nilam.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zabib",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "buah anggur kering, kismis.",
+        "classified_sentences": [
+          {
+            "text": "buah anggur kering, kismis.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 5
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zabur",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  al-~  =  Kitab ~  kitab suci yg diturunkan oleh Allah kpd Nabi  Daud.",
+        "classified_sentences": [
+          {
+            "text": "= al-~",
+            "classification": "Sample Term",
+            "original_text": "=  al-~  =  Kitab ~  kitab suci yg diturunkan oleh Allah kpd Nabi  Daud."
+          },
+          {
+            "text": "= Kitab ~ kitab suci yg diturunkan oleh Allah kpd Nabi Daud.",
+            "classification": "Sample Term Definition",
+            "original_text": "=  al-~  =  Kitab ~  kitab suci yg diturunkan oleh Allah kpd Nabi  Daud.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zadah;",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "haram ~  anak yg dilahirkan di luar nikah, anak haram;     jadah .",
+        "classified_sentences": [
+          {
+            "text": "haram ~",
+            "classification": "Sample Term",
+            "original_text": "haram ~  anak yg dilahirkan di luar nikah, anak haram"
+          },
+          {
+            "text": "anak yg dilahirkan di luar nikah, anak haram",
+            "classification": "Sample Term Definition",
+            "original_text": "haram ~  anak yg dilahirkan di luar nikah, anak haram",
+            "lettered_parts": []
+          },
+          {
+            "text": "   *jadah* .",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zahid",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(orang yg) soleh hidupnya dan tidak dikuasai oleh kemewahan  dan keseronokan dunia;  zuhud.",
+        "classified_sentences": [
+          {
+            "text": "(orang yg) soleh hidupnya dan tidak dikuasai oleh kemewahan  dan keseronokan dunia",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "*zuhud.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zahir",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kelihatan di luar, tampak dr luar, nyata:  pd pandangan ~, dia  begitu lemah lembut orangnya; maaf ~ dan batin;      lahir.",
+        "classified_sentences": [
+          {
+            "text": "kelihatan di luar, tampak dr luar, nyata",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "pd pandangan ~, dia  begitu lemah lembut orangnya",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "maaf ~ dan batin",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "   *lahir.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 21
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zai",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-11 abjad Arab (mempunyai nilai tujuh);",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-11 abjad Arab (mempunyai nilai tujuh)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "huruf ke-12  abjad Jawi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-12  abjad Jawi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zait",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "  zaitun.",
+        "classified_sentences": [
+          {
+            "text": "  *zaitun.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zaitun",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj tumbuhan (pokok yg buahnya dibuat minyak),  Olea europaea.",
+        "classified_sentences": [
+          {
+            "text": "sj tumbuhan (pokok yg buahnya dibuat minyak),  Olea europaea.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zakar",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kemaluan laki-laki, pelir;  buah ~  buah pelir;  anak buah ~  saluran panjang yg bergulung-gulung pd permukaan belakang  buah zakar tempat spermatozoa disimpan.",
+        "classified_sentences": [
+          {
+            "text": "kemaluan laki-laki, pelir",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "buah ~",
+            "classification": "Sample Term",
+            "original_text": "buah ~  buah pelir"
+          },
+          {
+            "text": "buah pelir",
+            "classification": "Sample Term Definition",
+            "original_text": "buah ~  buah pelir",
+            "lettered_parts": []
+          },
+          {
+            "text": "buah ~",
+            "classification": "Sample Term",
+            "original_text": "anak buah ~  saluran panjang yg bergulung-gulung pd permukaan belakang  buah zakar tempat spermatozoa disimpan."
+          },
+          {
+            "text": "anak saluran panjang yg bergulung-gulung pd permukaan belakang buah zakar tempat spermatozoa disimpan.",
+            "classification": "Sample Term Definition",
+            "original_text": "anak buah ~  saluran panjang yg bergulung-gulung pd permukaan belakang  buah zakar tempat spermatozoa disimpan.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 23
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zakat",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "rukun Islam yg keempat yg mewajibkan seseorang Islam  mengeluarkan sebahagian drpd hartanya kpd orang yg berhak  menerimanya (spt fakir miskin), mengikut syarat-syarat yg  ditentukan;     ~ fitrah  =  ~ badan  zakat yg wajib dibayar oleh tiap-tiap orang  Islam setahun sekali (pd bulan Ramadan sehingga sebelum  sembahyang Hari Raya Puasa);  ~ harta  zakat yg diwajibkan ke  atas harta benda, iaitu emas, perak, wang simpanan, ternakan,  tanaman dan perniagaan yg cukup nisab dan haul;  ~ pendapatan  zakat yg diwajibkan ke atas pendapatan seseorang pd kadar 2.5%  setelah cukup nisab dan haulnya;  ~ rikaz  zakat yg dikenakan ke  atas harta terpendam termasuk bahan galian;",
+        "classified_sentences": [
+          {
+            "text": "rukun Islam yg keempat yg mewajibkan seseorang Islam  mengeluarkan sebahagian drpd hartanya kpd orang yg berhak  menerimanya (spt fakir miskin), mengikut syarat-syarat yg  ditentukan",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ fitrah",
+            "classification": "Sample Term",
+            "original_text": "~ fitrah  =  ~ badan  zakat yg wajib dibayar oleh tiap-tiap orang  Islam setahun sekali (pd bulan Ramadan sehingga sebelum  sembahyang Hari Raya Puasa)"
+          },
+          {
+            "text": "= ~ badan zakat yg wajib dibayar oleh tiap-tiap orang Islam setahun sekali (pd bulan Ramadan sehingga sebelum sembahyang Hari Raya Puasa)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ fitrah  =  ~ badan  zakat yg wajib dibayar oleh tiap-tiap orang  Islam setahun sekali (pd bulan Ramadan sehingga sebelum  sembahyang Hari Raya Puasa)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ harta",
+            "classification": "Sample Term",
+            "original_text": "~ harta  zakat yg diwajibkan ke  atas harta benda, iaitu emas, perak, wang simpanan, ternakan,  tanaman dan perniagaan yg cukup nisab dan haul"
+          },
+          {
+            "text": "zakat yg diwajibkan ke atas harta benda, iaitu emas, perak, wang simpanan, ternakan, tanaman dan perniagaan yg cukup nisab dan haul",
+            "classification": "Sample Term Definition",
+            "original_text": "~ harta  zakat yg diwajibkan ke  atas harta benda, iaitu emas, perak, wang simpanan, ternakan,  tanaman dan perniagaan yg cukup nisab dan haul",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ pendapatan",
+            "classification": "Sample Term",
+            "original_text": "~ pendapatan  zakat yg diwajibkan ke atas pendapatan seseorang pd kadar 2.5%  setelah cukup nisab dan haulnya"
+          },
+          {
+            "text": "zakat yg diwajibkan ke atas pendapatan seseorang pd kadar 2.5% setelah cukup nisab dan haulnya",
+            "classification": "Sample Term Definition",
+            "original_text": "~ pendapatan  zakat yg diwajibkan ke atas pendapatan seseorang pd kadar 2.5%  setelah cukup nisab dan haulnya",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ rikaz",
+            "classification": "Sample Term",
+            "original_text": "~ rikaz  zakat yg dikenakan ke  atas harta terpendam termasuk bahan galian"
+          },
+          {
+            "text": "zakat yg dikenakan ke atas harta terpendam termasuk bahan galian",
+            "classification": "Sample Term Definition",
+            "original_text": "~ rikaz  zakat yg dikenakan ke  atas harta terpendam termasuk bahan galian",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 105
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzakat",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "membayar (memberi) zakat;",
+            "classified_sentences": [
+              {
+                "text": "membayar (memberi) zakat",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 8
+          }
+        ]
+      },
+      {
+        "sub_term": "menzakatkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mengeluarkan zakat bagi (harta dsb):  ~ hartanya.",
+            "classified_sentences": [
+              {
+                "text": "mengeluarkan zakat bagi (harta dsb)",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "~ hartanya.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zakiah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bersih, murni, suci.",
+        "classified_sentences": [
+          {
+            "text": "bersih, murni, suci.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zakum",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pokok yg buahnya menjadi makanan penghuni neraka yg  disifatkan oleh Allah sbg pokok yg terkutuk;",
+        "classified_sentences": [
+          {
+            "text": "pokok yg buahnya menjadi makanan penghuni neraka yg  disifatkan oleh Allah sbg pokok yg terkutuk",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 15
+      },
+      {
+        "sense": "2",
+        "original_definition": "sj pokok yg pahit  dan busuk buahnya yg terdapat di Semenanjung Arab.",
+        "classified_sentences": [
+          {
+            "text": "sj pokok yg pahit  dan busuk buahnya yg terdapat di Semenanjung Arab.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zal",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf kesembilan abjad Arab (mempunyai nilai 700);",
+        "classified_sentences": [
+          {
+            "text": "huruf kesembilan abjad Arab (mempunyai nilai 700)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "huruf ke- 10 abjad Jawi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke- 10 abjad Jawi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zalim",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tidak berperikemanusiaan, tidak adil, bengis, kejam:  raja adil raja  disembah, raja ~ raja disanggah;",
+        "classified_sentences": [
+          {
+            "text": "tidak berperikemanusiaan, tidak adil, bengis, kejam",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "raja adil raja  disembah, raja ~ raja disanggah",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 21
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "menzalimi, menzalimkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "ark berbuat sewenang-wenang (kpd),  menganiaya, menindas:  suaminya benar-benar ~nya;",
+            "classified_sentences": [
+              {
+                "text": "ark berbuat sewenang-wenang (kpd),  menganiaya, menindas",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "suaminya benar-benar ~nya",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 19
+          }
+        ]
+      },
+      {
+        "sub_term": "terzalim",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "dizalimi:  umat Islam yg teraniaya dan ~;",
+            "classified_sentences": [
+              {
+                "text": "dizalimi",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "umat Islam yg teraniaya dan ~",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 13
+          }
+        ]
+      },
+      {
+        "sub_term": "kezaliman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perihal (keadaan) zalim, perbuatan yg tidak adil,  kebengisan:  kekejaman dan ~ itu sebenarnya tidak ada jika tidak  manusia sendiri mengadakannya;",
+            "classified_sentences": [
+              {
+                "text": "perihal (keadaan) zalim, perbuatan yg tidak adil,  kebengisan",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "kekejaman dan ~ itu sebenarnya tidak ada jika tidak  manusia sendiri mengadakannya",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 24
+          }
+        ]
+      },
+      {
+        "sub_term": "penzaliman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perbuatan menzalimi.",
+            "classified_sentences": [
+              {
+                "text": "perbuatan menzalimi.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zaman",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "jangka masa (sama ada panjang atau pendek), tempoh atau  jangka masa tertentu (yg ada sesuatu keistimewaannya atau  pertaliannya), masa:  ~ pemerintahan British di Malaya; akhir ~  penghabisan masa kehidupan manusia di dunia ini;  ketinggalan ~  sudah tidak sesuai lagi dgn keadaan;  meninggalkan ~  sl mati;",
+        "classified_sentences": [
+          {
+            "text": "jangka masa (sama ada panjang atau pendek), tempoh atau  jangka masa tertentu (yg ada sesuatu keistimewaannya atau  pertaliannya), masa",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ pemerintahan British di Malaya",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "akhir ~",
+            "classification": "Sample Term",
+            "original_text": "akhir ~  penghabisan masa kehidupan manusia di dunia ini"
+          },
+          {
+            "text": "penghabisan masa kehidupan manusia di dunia ini",
+            "classification": "Sample Term Definition",
+            "original_text": "akhir ~  penghabisan masa kehidupan manusia di dunia ini",
+            "lettered_parts": []
+          },
+          {
+            "text": "ketinggalan ~",
+            "classification": "Sample Term",
+            "original_text": "ketinggalan ~  sudah tidak sesuai lagi dgn keadaan"
+          },
+          {
+            "text": "sudah tidak sesuai lagi dgn keadaan",
+            "classification": "Sample Term Definition",
+            "original_text": "ketinggalan ~  sudah tidak sesuai lagi dgn keadaan",
+            "lettered_parts": []
+          },
+          {
+            "text": "meninggalkan ~",
+            "classification": "Sample Term",
+            "original_text": "meninggalkan ~  sl mati"
+          },
+          {
+            "text": "sl mati",
+            "classification": "Sample Term Definition",
+            "original_text": "meninggalkan ~  sl mati",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 45
+      },
+      {
+        "sense": "2",
+        "original_definition": "kala, ketika, waktu:  semenjak ~ Hamzah Fansuri hingga  membawa kpd kurun ke-20, bentuk syair tetap tidak berubah;",
+        "classified_sentences": [
+          {
+            "text": "kala, ketika, waktu",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "semenjak ~ Hamzah Fansuri hingga  membawa kpd kurun ke-20, bentuk syair tetap tidak berubah",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 17
+      },
+      {
+        "sense": "3",
+        "original_definition": "=  umur ~  ark umur;    ~ atom  masa orang menggunakan tenaga atom utk bermacam- macam keperluan atau tujuan;  ~ air batu = ~ ais  masa ketika air  batu menutupi hampir seluruh kawasan muka bumi yg terletak di  utara garisan khatulistiwa;  ~ bahari (kawi, kuno)  masa yg telah  lama, lampau atau berlalu, dahulukala;  ~ batu  zaman ketika  manusia menggunakan batu sbg senjata atau alat;  ~ dahulu  (jangka) masa yg telah lama berlalu, dahulukala, masa lampau;  ~  depan (muka)  masa yg akan datang;  ~ gangsa = ~ perunggu  zaman selepas zaman batu (pd masa senjata dll dibuat drpd  gangsa);  ~ gemilang  masa yg makmur, masa terdapatnya kemajuan  yg luar biasa (dan kemakmuran);  ~ gerhana = ~ malap  ki tempoh  masa kurang berhasil (perniagaan, penulisan, dsb);  ~ jahiliah  masa  sebelum lahir agama Islam (di negeri Arab);  ~ meleset  masa susah  (barang-barang dagangan tidak laku dsb);  ~ pendudukan  masa  sesebuah negara diduduki oleh tentera asing;  ~ pertengahan  zaman antara zaman purbakala dgn zaman baru (dlm sejarah  Eropah);  ~ puntung berasap  zaman kuno;  ~ purbakala  zaman  dahulukala;  ~ sekarang  (pd) masa sekarang ini;  ~ beralih, musim  bertukar  prb sesuatu itu tidak tetap (sentiasa berubah-ubah);",
+        "classified_sentences": [
+          {
+            "text": "= umur ~",
+            "classification": "Sample Term",
+            "original_text": "=  umur ~  ark umur"
+          },
+          {
+            "text": "ark umur",
+            "classification": "Sample Term Definition",
+            "original_text": "=  umur ~  ark umur",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ atom",
+            "classification": "Sample Term",
+            "original_text": "~ atom  masa orang menggunakan tenaga atom utk bermacam- macam keperluan atau tujuan"
+          },
+          {
+            "text": "masa orang menggunakan tenaga atom utk bermacam- macam keperluan atau tujuan",
+            "classification": "Sample Term Definition",
+            "original_text": "~ atom  masa orang menggunakan tenaga atom utk bermacam- macam keperluan atau tujuan",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ air batu",
+            "classification": "Sample Term",
+            "original_text": "~ air batu = ~ ais  masa ketika air  batu menutupi hampir seluruh kawasan muka bumi yg terletak di  utara garisan khatulistiwa"
+          },
+          {
+            "text": "= ~ ais masa ketika air batu menutupi hampir seluruh kawasan muka bumi yg terletak di utara garisan khatulistiwa",
+            "classification": "Sample Term Definition",
+            "original_text": "~ air batu = ~ ais  masa ketika air  batu menutupi hampir seluruh kawasan muka bumi yg terletak di  utara garisan khatulistiwa",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ bahari (kawi, kuno)",
+            "classification": "Sample Term",
+            "original_text": "~ bahari (kawi, kuno)  masa yg telah  lama, lampau atau berlalu, dahulukala"
+          },
+          {
+            "text": "masa yg telah lama, lampau atau berlalu, dahulukala",
+            "classification": "Sample Term Definition",
+            "original_text": "~ bahari (kawi, kuno)  masa yg telah  lama, lampau atau berlalu, dahulukala",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ batu",
+            "classification": "Sample Term",
+            "original_text": "~ batu  zaman ketika  manusia menggunakan batu sbg senjata atau alat"
+          },
+          {
+            "text": "zaman ketika manusia menggunakan batu sbg senjata atau alat",
+            "classification": "Sample Term Definition",
+            "original_text": "~ batu  zaman ketika  manusia menggunakan batu sbg senjata atau alat",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ dahulu",
+            "classification": "Sample Term",
+            "original_text": "~ dahulu  (jangka) masa yg telah lama berlalu, dahulukala, masa lampau"
+          },
+          {
+            "text": "(jangka) masa yg telah lama berlalu, dahulukala, masa lampau",
+            "classification": "Sample Term Definition",
+            "original_text": "~ dahulu  (jangka) masa yg telah lama berlalu, dahulukala, masa lampau",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ depan (muka)",
+            "classification": "Sample Term",
+            "original_text": "~  depan (muka)  masa yg akan datang"
+          },
+          {
+            "text": "masa yg akan datang",
+            "classification": "Sample Term Definition",
+            "original_text": "~  depan (muka)  masa yg akan datang",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ gangsa",
+            "classification": "Sample Term",
+            "original_text": "~ gangsa = ~ perunggu  zaman selepas zaman batu (pd masa senjata dll dibuat drpd  gangsa)"
+          },
+          {
+            "text": "= ~ perunggu zaman selepas zaman batu (pd masa senjata dll dibuat drpd gangsa)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ gangsa = ~ perunggu  zaman selepas zaman batu (pd masa senjata dll dibuat drpd  gangsa)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ gemilang",
+            "classification": "Sample Term",
+            "original_text": "~ gemilang  masa yg makmur, masa terdapatnya kemajuan  yg luar biasa (dan kemakmuran)"
+          },
+          {
+            "text": "masa yg makmur, masa terdapatnya kemajuan yg luar biasa (dan kemakmuran)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ gemilang  masa yg makmur, masa terdapatnya kemajuan  yg luar biasa (dan kemakmuran)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ gerhana",
+            "classification": "Sample Term",
+            "original_text": "~ gerhana = ~ malap  ki tempoh  masa kurang berhasil (perniagaan, penulisan, dsb)"
+          },
+          {
+            "text": "= ~ malap ki tempoh masa kurang berhasil (perniagaan, penulisan, dsb)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ gerhana = ~ malap  ki tempoh  masa kurang berhasil (perniagaan, penulisan, dsb)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ jahiliah",
+            "classification": "Sample Term",
+            "original_text": "~ jahiliah  masa  sebelum lahir agama Islam (di negeri Arab)"
+          },
+          {
+            "text": "masa sebelum lahir agama Islam (di negeri Arab)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ jahiliah  masa  sebelum lahir agama Islam (di negeri Arab)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ meleset",
+            "classification": "Sample Term",
+            "original_text": "~ meleset  masa susah  (barang-barang dagangan tidak laku dsb)"
+          },
+          {
+            "text": "masa susah (barang-barang dagangan tidak laku dsb)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ meleset  masa susah  (barang-barang dagangan tidak laku dsb)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ pendudukan",
+            "classification": "Sample Term",
+            "original_text": "~ pendudukan  masa  sesebuah negara diduduki oleh tentera asing"
+          },
+          {
+            "text": "masa sesebuah negara diduduki oleh tentera asing",
+            "classification": "Sample Term Definition",
+            "original_text": "~ pendudukan  masa  sesebuah negara diduduki oleh tentera asing",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ pertengahan",
+            "classification": "Sample Term",
+            "original_text": "~ pertengahan  zaman antara zaman purbakala dgn zaman baru (dlm sejarah  Eropah)"
+          },
+          {
+            "text": "zaman antara zaman purbakala dgn zaman baru (dlm sejarah Eropah)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ pertengahan  zaman antara zaman purbakala dgn zaman baru (dlm sejarah  Eropah)",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ puntung berasap",
+            "classification": "Sample Term",
+            "original_text": "~ puntung berasap  zaman kuno"
+          },
+          {
+            "text": "zaman kuno",
+            "classification": "Sample Term Definition",
+            "original_text": "~ puntung berasap  zaman kuno",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ purbakala",
+            "classification": "Sample Term",
+            "original_text": "~ purbakala  zaman  dahulukala"
+          },
+          {
+            "text": "zaman dahulukala",
+            "classification": "Sample Term Definition",
+            "original_text": "~ purbakala  zaman  dahulukala",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ sekarang",
+            "classification": "Sample Term",
+            "original_text": "~ sekarang  (pd) masa sekarang ini"
+          },
+          {
+            "text": "(pd) masa sekarang ini",
+            "classification": "Sample Term Definition",
+            "original_text": "~ sekarang  (pd) masa sekarang ini",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ beralih, musim bertukar",
+            "classification": "Sample Term",
+            "original_text": "~ beralih, musim  bertukar  prb sesuatu itu tidak tetap (sentiasa berubah-ubah)"
+          },
+          {
+            "text": "prb sesuatu itu tidak tetap (sentiasa berubah-ubah)",
+            "classification": "Sample Term Definition",
+            "original_text": "~ beralih, musim  bertukar  prb sesuatu itu tidak tetap (sentiasa berubah-ubah)",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 193
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "sezaman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "pd zaman yg sama;",
+            "classified_sentences": [
+              {
+                "text": "pd zaman yg sama",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 7
+          }
+        ]
+      },
+      {
+        "sub_term": "berzaman-zaman, berzaman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "(meliputi jangka masa yg) sangat  lama;",
+            "classified_sentences": [
+              {
+                "text": "(meliputi jangka masa yg) sangat  lama",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 15
+          }
+        ]
+      },
+      {
+        "sub_term": "zaman-berzaman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "(berterusan, berpanjangan) dr suatu zaman ke  suatu zaman, sepanjang atau untuk jangka masa yg sangat lama:  motif Islam yg telah wujud ~, iaitu geometri; banyak negara lain  yg telah lama menjalankan usaha demikian ~;",
+            "classified_sentences": [
+              {
+                "text": "(berterusan, berpanjangan) dr suatu zaman ke  suatu zaman, sepanjang atau untuk jangka masa yg sangat lama",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "motif Islam yg telah wujud ~, iaitu geometri",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "banyak negara lain  yg telah lama menjalankan usaha demikian ~",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 41
+          }
+        ]
+      },
+      {
+        "sub_term": "penzamanan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perbuatan (proses) membahagikan sejarah kpd  beberapa zaman;",
+            "classified_sentences": [
+              {
+                "text": "perbuatan (proses) membahagikan sejarah kpd  beberapa zaman",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zamin",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "ark sl negeri, tanah.",
+        "classified_sentences": [
+          {
+            "text": "ark sl negeri, tanah.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zamindar",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "ark sl tuan tanah.",
+        "classified_sentences": [
+          {
+            "text": "ark sl tuan tanah.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zamrud",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj batu permata yg hijau warnanya.",
+        "classified_sentences": [
+          {
+            "text": "sj batu permata yg hijau warnanya.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zamzam",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  telaga ~  sj telaga di Mekah;",
+        "classified_sentences": [
+          {
+            "text": "= telaga ~",
+            "classification": "Sample Term",
+            "original_text": "=  telaga ~  sj telaga di Mekah"
+          },
+          {
+            "text": "sj telaga di Mekah",
+            "classification": "Sample Term Definition",
+            "original_text": "=  telaga ~  sj telaga di Mekah",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "=  air ~  air dr telaga  zamzam;",
+        "classified_sentences": [
+          {
+            "text": "= air ~",
+            "classification": "Sample Term",
+            "original_text": "=  air ~  air dr telaga  zamzam"
+          },
+          {
+            "text": "air dr telaga zamzam",
+            "classification": "Sample Term Definition",
+            "original_text": "=  air ~  air dr telaga  zamzam",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "3",
+        "original_definition": "bh air;  ~ durja  air muka.",
+        "classified_sentences": [
+          {
+            "text": "bh air",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ durja",
+            "classification": "Sample Term",
+            "original_text": "~ durja  air muka."
+          },
+          {
+            "text": "air muka.",
+            "classification": "Sample Term Definition",
+            "original_text": "~ durja  air muka.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zan",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "curiga.",
+        "classified_sentences": [
+          {
+            "text": "curiga.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zanggi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "orang Habsyi.",
+        "classified_sentences": [
+          {
+            "text": "orang Habsyi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zapin",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj lagu dan tarian yg berasal dr Tanah Arab.",
+        "classified_sentences": [
+          {
+            "text": "sj lagu dan tarian yg berasal dr Tanah Arab.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 10
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zarah",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "habuk yg halus sekali, hama;",
+        "classified_sentences": [
+          {
+            "text": "habuk yg halus sekali, hama",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 5
+      },
+      {
+        "sense": "2",
+        "original_definition": "(Fiz)   bahagian kecil sesuatu  jirim, spt atom, molekul, elektron, dll;  ~ subatom  (Fiz) zarah spt  proton, elektron, dan neutron yg terdapat dlm atom;",
+        "classified_sentences": [
+          {
+            "text": "(Fiz)   bahagian kecil sesuatu  jirim, spt atom, molekul, elektron, dll",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ subatom",
+            "classification": "Sample Term",
+            "original_text": "~ subatom  (Fiz) zarah spt  proton, elektron, dan neutron yg terdapat dlm atom"
+          },
+          {
+            "text": "(Fiz) zarah spt proton, elektron, dan neutron yg terdapat dlm atom",
+            "classification": "Sample Term Definition",
+            "original_text": "~ subatom  (Fiz) zarah spt  proton, elektron, dan neutron yg terdapat dlm atom",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 30
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "sezarah",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "halus sekali, sedikit sekali, sebesar zarah;",
+            "classified_sentences": [
+              {
+                "text": "halus sekali, sedikit sekali, sebesar zarah",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 14
+          }
+        ]
+      },
+      {
+        "sub_term": "menzarah;",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "pecah ~  hancur lebur (menjadi zarah), hancur luluh.",
+            "classified_sentences": [
+              {
+                "text": "pecah ~",
+                "classification": "Sample Term",
+                "original_text": "pecah ~  hancur lebur (menjadi zarah), hancur luluh."
+              },
+              {
+                "text": "hancur lebur (menjadi zarah), hancur luluh.",
+                "classification": "Sample Term Definition",
+                "original_text": "pecah ~  hancur lebur (menjadi zarah), hancur luluh.",
+                "lettered_parts": []
+              }
+            ],
+            "metadata_count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zat",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sesuatu yg menyebabkan wujudnya sesuatu benda;",
+        "classified_sentences": [
+          {
+            "text": "sesuatu yg menyebabkan wujudnya sesuatu benda",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      },
+      {
+        "sense": "2",
+        "original_definition": "bahagian  drpd sesuatu benda, pati atau inti drpd sesuatu (spt makanan dll);     ~ Allah  wujudnya Allah yg berdiri dgn sendirinya;  ~ hijau   klorofil;  ~ makanan  vitamin;",
+        "classified_sentences": [
+          {
+            "text": "bahagian  drpd sesuatu benda, pati atau inti drpd sesuatu (spt makanan dll)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ Allah",
+            "classification": "Sample Term",
+            "original_text": "~ Allah  wujudnya Allah yg berdiri dgn sendirinya"
+          },
+          {
+            "text": "wujudnya Allah yg berdiri dgn sendirinya",
+            "classification": "Sample Term Definition",
+            "original_text": "~ Allah  wujudnya Allah yg berdiri dgn sendirinya",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ hijau",
+            "classification": "Sample Term",
+            "original_text": "~ hijau   klorofil"
+          },
+          {
+            "text": "klorofil",
+            "classification": "Sample Term Definition",
+            "original_text": "~ hijau   klorofil",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ makanan",
+            "classification": "Sample Term",
+            "original_text": "~ makanan  vitamin"
+          },
+          {
+            "text": "vitamin",
+            "classification": "Sample Term Definition",
+            "original_text": "~ makanan  vitamin",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 31
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzat",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mengandungi zat:  makanan ~.",
+            "classified_sentences": [
+              {
+                "text": "mengandungi zat",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "makanan ~.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zati",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "hakiki;     jati I.",
+        "classified_sentences": [
+          {
+            "text": "hakiki",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "   *jati* *I.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zaujah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "isteri.",
+        "classified_sentences": [
+          {
+            "text": "isteri.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zawiat",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sudut;",
+        "classified_sentences": [
+          {
+            "text": "sudut",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 1
+      },
+      {
+        "sense": "2",
+        "original_definition": "surau.",
+        "classified_sentences": [
+          {
+            "text": "surau.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 1
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zebra",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zébra);  lintasan ~  lintasan belang.",
+        "classified_sentences": [
+          {
+            "text": "(zébra)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "lintasan ~",
+            "classification": "Sample Term",
+            "original_text": "lintasan ~  lintasan belang."
+          },
+          {
+            "text": "lintasan belang.",
+            "classification": "Sample Term Definition",
+            "original_text": "lintasan ~  lintasan belang.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 5
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zeroks",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zéroks) proses membuat salinan foto (fotokopi) bahan bertulis  (bercetak) atau kerja-kerja grafik;  mesin ~  mesin yg digunakan utk  membuat salinan foto (fotokopi), mesin fotokopi;  salinan ~   salinan foto, fotokopi;",
+        "classified_sentences": [
+          {
+            "text": "(zéroks) proses membuat salinan foto (fotokopi) bahan bertulis  (bercetak) atau kerja-kerja grafik",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "mesin ~",
+            "classification": "Sample Term",
+            "original_text": "mesin ~  mesin yg digunakan utk  membuat salinan foto (fotokopi), mesin fotokopi"
+          },
+          {
+            "text": "mesin yg digunakan utk membuat salinan foto (fotokopi), mesin fotokopi",
+            "classification": "Sample Term Definition",
+            "original_text": "mesin ~  mesin yg digunakan utk  membuat salinan foto (fotokopi), mesin fotokopi",
+            "lettered_parts": []
+          },
+          {
+            "text": "salinan ~",
+            "classification": "Sample Term",
+            "original_text": "salinan ~   salinan foto, fotokopi"
+          },
+          {
+            "text": "salinan foto, fotokopi",
+            "classification": "Sample Term Definition",
+            "original_text": "salinan ~   salinan foto, fotokopi",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 36
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "menzeroks",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "membuat salinan foto, (fotokopi) bahan bertulis  (bercetak) atau kerja-kerja grafik dgn menggunakan mesin zeroks  (mesin fotokopi):  ~ beberapa makalah dlm majalah itu.",
+            "classified_sentences": [
+              {
+                "text": "membuat salinan foto, (fotokopi) bahan bertulis  (bercetak) atau kerja-kerja grafik dgn menggunakan mesin zeroks  (mesin fotokopi)",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "~ beberapa makalah dlm majalah itu.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 23
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zeta",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zéta) huruf keenam dlm abjad Yunani yg ditulis dgn simbol   ,   .",
+        "classified_sentences": [
+          {
+            "text": "(zéta) huruf keenam dlm abjad Yunani yg ditulis dgn simbol   ,   .",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ziadah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tambahan (pd), bubuhan.",
+        "classified_sentences": [
+          {
+            "text": "tambahan (pd), bubuhan.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ziarah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "",
+        "classified_sentences": [],
+        "metadata_count": 21
+      },
+      {
+        "sense": "1",
+        "original_definition": "lawatan, kunjungan:  setelah sudah ~ di makam itu, maka  kembalilah aku;",
+        "classified_sentences": [
+          {
+            "text": "lawatan, kunjungan",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "setelah sudah ~ di makam itu, maka  kembalilah aku",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 0
+      },
+      {
+        "sense": "2",
+        "original_definition": "perkunjungan ke rumah kawan, ke sesuatu  tempat, dll;",
+        "classified_sentences": [
+          {
+            "text": "perkunjungan ke rumah kawan, ke sesuatu  tempat, dll",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berziarah",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "berkunjung ke tempat keramat (perkuburan dll):  beliau telah ~ ke Taman Makam Pahlawan Kalibata;",
+            "classified_sentences": [
+              {
+                "text": "berkunjung ke tempat keramat (perkuburan dll)",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "beliau telah ~ ke Taman Makam Pahlawan Kalibata",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 39
+          },
+          {
+            "sense": "2",
+            "original_definition": "berkunjung ke rumah (tempat dll):  seorang pun teman-temannya  tidak ada lagi yg sudi ~ kepadanya;",
+            "classified_sentences": [
+              {
+                "text": "berkunjung ke rumah (tempat dll)",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "seorang pun teman-temannya  tidak ada lagi yg sudi ~ kepadanya",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 39
+          }
+        ]
+      },
+      {
+        "sub_term": "menziarahi",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mengunjungi (kuburan, tempat keramat, dll):  Muhammad diajar oleh bondanya ~ makam ayahandanya;",
+            "classified_sentences": [
+              {
+                "text": "mengunjungi (kuburan, tempat keramat, dll)",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "Muhammad diajar oleh bondanya ~ makam ayahandanya",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 29
+          },
+          {
+            "sense": "2",
+            "original_definition": "melawat:  selalu juga kami ~ ibu;",
+            "classified_sentences": [
+              {
+                "text": "melawat",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "selalu juga kami ~ ibu",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 29
+          }
+        ]
+      },
+      {
+        "sub_term": "ziarah-menziarahi",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "saling menziarahi antara satu dgn yg lain,  kunjung-mengunjungi:  ~ sangat digalakkan utk memupuk tali  persaudaraan yg berpanjangan;",
+            "classified_sentences": [
+              {
+                "text": "saling menziarahi antara satu dgn yg lain,  kunjung-mengunjungi",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "~ sangat digalakkan utk memupuk tali  persaudaraan yg berpanjangan",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 21
+          }
+        ]
+      },
+      {
+        "sub_term": "ziarahan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "kunjungan, lawatan;",
+            "classified_sentences": [
+              {
+                "text": "kunjungan, lawatan",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 6
+          }
+        ]
+      },
+      {
+        "sub_term": "penziarahan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perihal menziarahi seseorang atau sesuatu;",
+            "classified_sentences": [
+              {
+                "text": "perihal menziarahi seseorang atau sesuatu",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 13
+          }
+        ]
+      },
+      {
+        "sub_term": "peziarahan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "tempat yg dikunjungi orang (keramat, kuburan, dsb);",
+            "classified_sentences": [
+              {
+                "text": "tempat yg dikunjungi orang (keramat, kuburan, dsb)",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 15
+          }
+        ]
+      },
+      {
+        "sub_term": "penziarah",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "orang yg menziarahi seseorang atau sesuatu.",
+            "classified_sentences": [
+              {
+                "text": "orang yg menziarahi seseorang atau sesuatu.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zib",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sl sj serigala.",
+        "classified_sentences": [
+          {
+            "text": "sl sj serigala.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zigot",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sel yg terbentuk hasil drpd persenyawaan benih jantan dan  benih betina.",
+        "classified_sentences": [
+          {
+            "text": "sel yg terbentuk hasil drpd persenyawaan benih jantan dan  benih betina.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zihar",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "perbuatan suami melafazkan kata-kata yg menyamakan salah  satu anggota isterinya dgn ibunya atau mahramnya sehingga haram  suami tersebut menyetubuhi isterinya dlm keadaan demikian, (si  suami wajib membayar kifarat zihar);",
+        "classified_sentences": [
+          {
+            "text": "perbuatan suami melafazkan kata-kata yg menyamakan salah  satu anggota isterinya dgn ibunya atau mahramnya sehingga haram  suami tersebut menyetubuhi isterinya dlm keadaan demikian, (si  suami wajib membayar kifarat zihar)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 39
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "menziharkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "melakukan zihar terhadap isteri:  apabila si suami ~  isterinya, maka tercerailah suami isteri itu; Allah tidak  menjadikan isteri yg diziharkan itu sbg ibu kamu.",
+            "classified_sentences": [
+              {
+                "text": "melakukan zihar terhadap isteri",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "apabila si suami ~  isterinya, maka tercerailah suami isteri itu",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "Allah tidak  menjadikan isteri yg diziharkan itu sbg ibu kamu.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zikir",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "perbuatan mengingati Allah dgn menyebut kalimah spt  astaghfirullah, Allahuakbar, sama ada dgn lidah (zikir jali/jahri),  atau dlm hati (zikir sirri/khafi);",
+        "classified_sentences": [
+          {
+            "text": "perbuatan mengingati Allah dgn menyebut kalimah spt  astaghfirullah, Allahuakbar, sama ada dgn lidah (zikir jali/jahri),  atau dlm hati *(zikir* sirri/khafi)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 29
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzikir",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "menyebut-nyebut nama Allah dan mengingati Allah;",
+            "classified_sentences": [
+              {
+                "text": "menyebut-nyebut nama Allah dan mengingati Allah",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 6
+          }
+        ]
+      },
+      {
+        "sub_term": "dikir.",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "",
+            "classified_sentences": [],
+            "metadata_count": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zikra",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tazkirah.",
+        "classified_sentences": [
+          {
+            "text": "tazkirah.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zikrullah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "amalan mengingati atau menyebut nama Allah (sama ada  dlm hati atau dgn lidah):  beliau membahagikan ~ itu kpd tiga  bahagian.",
+        "classified_sentences": [
+          {
+            "text": "amalan mengingati atau menyebut nama Allah (sama ada  dlm hati atau dgn lidah)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "beliau membahagikan ~ itu kpd tiga  bahagian.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 22
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zillullah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bayangan Allah.",
+        "classified_sentences": [
+          {
+            "text": "bayangan Allah.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zilofon",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "  xilofon.",
+        "classified_sentences": [
+          {
+            "text": "  *xilofon.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zimase",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "enzim yg diperoleh drpd yis dan berupaya memecahkan  gula kpd alkohol dan karbon dioksida.",
+        "classified_sentences": [
+          {
+            "text": "enzim yg diperoleh drpd yis dan berupaya memecahkan  gula kpd alkohol dan karbon dioksida.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zimmi",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": ";  kafir ~  orang kafir yg tunduk (patuh) kpd pemerintahan Islam,  spt dgn membayar cukai (nyawa, harta, dan kehormatan diri  mereka dilindungi serta mendapat keadilan).",
+        "classified_sentences": [
+          {
+            "text": "kafir ~",
+            "classification": "Sample Term",
+            "original_text": "kafir ~  orang kafir yg tunduk (patuh) kpd pemerintahan Islam,  spt dgn membayar cukai (nyawa, harta, dan kehormatan diri  mereka dilindungi serta mendapat keadilan)."
+          },
+          {
+            "text": "orang kafir yg tunduk (patuh) kpd pemerintahan Islam, spt dgn membayar cukai (nyawa, harta, dan kehormatan diri mereka dilindungi serta mendapat keadilan).",
+            "classification": "Sample Term Definition",
+            "original_text": "kafir ~  orang kafir yg tunduk (patuh) kpd pemerintahan Islam,  spt dgn membayar cukai (nyawa, harta, dan kehormatan diri  mereka dilindungi serta mendapat keadilan).",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 25
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zimogen",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bahan tidak aktif yg boleh diubah menjadi enzim.",
+        "classified_sentences": [
+          {
+            "text": "bahan tidak aktif yg boleh diubah menjadi enzim.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zimologi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kajian saintifik tentang penapaian (fermentasi).",
+        "classified_sentences": [
+          {
+            "text": "kajian saintifik tentang penapaian (fermentasi).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 5
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zina",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "persetubuhan yg tidak sah atau haram (bukan antara suami isteri),  mukah:  jangan kamu melakukan ~;",
+        "classified_sentences": [
+          {
+            "text": "persetubuhan yg tidak sah atau haram (bukan antara suami isteri),  mukah",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "jangan kamu melakukan ~",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 22
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzina",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "melakukan zina, berbuat zina, bermukah;",
+            "classified_sentences": [
+              {
+                "text": "melakukan zina, berbuat *zina,* bermukah",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 11
+          }
+        ]
+      },
+      {
+        "sub_term": "perzinaan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perihal atau perbuatan berzina;",
+            "classified_sentences": [
+              {
+                "text": "perihal atau perbuatan berzina",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 9
+          }
+        ]
+      },
+      {
+        "sub_term": "penzina",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "orang yg berzina.",
+            "classified_sentences": [
+              {
+                "text": "orang yg berzina.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zindik",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "orang yg imannya telah terpesong, orang yg sesat (tidak  percaya akan agama Allah yg sebenarnya);",
+        "classified_sentences": [
+          {
+            "text": "orang yg imannya telah terpesong, orang yg sesat (tidak  percaya akan agama Allah yg sebenarnya)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 24
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzindik",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "bertindak menyimpang drpd suruhan agama, berbuat  zindik:  mereka yg murtad, yg rajin ~.",
+            "classified_sentences": [
+              {
+                "text": "bertindak menyimpang drpd suruhan agama, berbuat  zindik",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "mereka yg murtad, yg rajin ~.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zink",
+    "origin": "(Kim)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj logam berwarna biru keputih-putihan (banyak digunakan  utk atap dll);  ~ kromat  pewarna cat yg berbentuk pigmen berwarna  kuning yg beracun dan digunakan utk mengurangkan kesan  hakisan pd keluli atau utk menghalang karat.",
+        "classified_sentences": [
+          {
+            "text": "sj logam berwarna biru keputih-putihan (banyak digunakan  utk atap dll)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ kromat",
+            "classification": "Sample Term",
+            "original_text": "~ kromat  pewarna cat yg berbentuk pigmen berwarna  kuning yg beracun dan digunakan utk mengurangkan kesan  hakisan pd keluli atau utk menghalang karat."
+          },
+          {
+            "text": "pewarna cat yg berbentuk pigmen berwarna kuning yg beracun dan digunakan utk mengurangkan kesan hakisan pd keluli atau utk menghalang karat.",
+            "classification": "Sample Term Definition",
+            "original_text": "~ kromat  pewarna cat yg berbentuk pigmen berwarna  kuning yg beracun dan digunakan utk mengurangkan kesan  hakisan pd keluli atau utk menghalang karat.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 34
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zionis",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "anggota (pengikut atau penyokong kuat) Zionisme:  mereka  menentang kezaliman yg dilakukan oleh Amerika yg didalangi  oleh pihak ~.",
+        "classified_sentences": [
+          {
+            "text": "anggota (pengikut atau penyokong kuat) Zionisme",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "mereka  menentang kezaliman yg dilakukan oleh Amerika yg didalangi  oleh pihak ~.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 18
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zionisme",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "dasar atau pergerakan politik yg bertujuan menegakkan sebuah  negara Yahudi di Palestin.",
+        "classified_sentences": [
+          {
+            "text": "dasar atau pergerakan politik yg bertujuan menegakkan sebuah  negara Yahudi di Palestin.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 13
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zip",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj alat utk mengancing (baju dll) yg terdiri drpd dua bahagian yg  bergerigi;",
+        "classified_sentences": [
+          {
+            "text": "sj alat utk mengancing (baju dll) yg terdiri drpd dua bahagian yg  bergerigi",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 24
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzip",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mempunyai (dipasang) zip:  bajunya ~ di belakang;",
+            "classified_sentences": [
+              {
+                "text": "mempunyai (dipasang) zip",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "bajunya ~ di belakang",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 29
+          },
+          {
+            "sense": "2",
+            "original_definition": "telah dipasang (ditarik) zipnya:  dia tidak menyedari yg seluarnya  tidak ~;",
+            "classified_sentences": [
+              {
+                "text": "telah dipasang (ditarik) zipnya",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "dia tidak menyedari yg seluarnya  tidak ~",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 29
+          }
+        ]
+      },
+      {
+        "sub_term": "mengezip",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "memasang (menarik) zip (supaya tertutup pakaian, beg,  dll);",
+            "classified_sentences": [
+              {
+                "text": "memasang (menarik) zip (supaya tertutup pakaian, beg,  dll)",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 16
+          }
+        ]
+      },
+      {
+        "sub_term": "mengezipkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "memasangkan zip (pd pakaian, beg, dll).",
+            "classified_sentences": [
+              {
+                "text": "memasangkan zip (pd pakaian, beg, dll).",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zirafah",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj binatang yg tinggi dan panjang lehernya, dgn warna badan yg  bertompok-tompok,  Giraffa cameopardalis .",
+        "classified_sentences": [
+          {
+            "text": "sj binatang yg tinggi dan panjang lehernya, dgn warna badan yg  bertompok-tompok,  Giraffa cameopardalis .",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 15
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zirah;",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "baju ~  baju besi, baju rantai;  dirah.",
+        "classified_sentences": [
+          {
+            "text": "baju ~",
+            "classification": "Sample Term",
+            "original_text": "baju ~  baju besi, baju rantai"
+          },
+          {
+            "text": "baju besi, baju rantai",
+            "classification": "Sample Term Definition",
+            "original_text": "baju ~  baju besi, baju rantai",
+            "lettered_parts": []
+          },
+          {
+            "text": "*dirah.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zirbad",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sl negeri di bawah angin.",
+        "classified_sentences": [
+          {
+            "text": "sl negeri di bawah angin.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 5
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zirkon",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj batu permata yg jernih dan terdapat dlm pelbagai warna spt  biru, hijau, kelabu dan perang.",
+        "classified_sentences": [
+          {
+            "text": "sj batu permata yg jernih dan terdapat dlm pelbagai warna spt  biru, hijau, kelabu dan perang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zirkonia",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pepejal berwarna putih yg digunakan dlm sepuh seramik, dan  sbg pengganti sintetik bagi berlian dlm barang kemas.",
+        "classified_sentences": [
+          {
+            "text": "pepejal berwarna putih yg digunakan dlm sepuh seramik, dan  sbg pengganti sintetik bagi berlian dlm barang kemas.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 18
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zirkonium",
+    "origin": "(Kim)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj unsur logam yg tahan kakis dan digunakan utk  membuat aloi dsb.",
+        "classified_sentences": [
+          {
+            "text": "sj unsur logam yg tahan kakis dan digunakan utk  membuat aloi dsb.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zirnikh",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj racun tikus, warangan.",
+        "classified_sentences": [
+          {
+            "text": "sj racun tikus, warangan.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 5
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ziter",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj alat bunyi-bunyian bertali banyak yg dipetik.",
+        "classified_sentences": [
+          {
+            "text": "sj alat bunyi-bunyian bertali banyak yg dipetik.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zn",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "simbol kimia bagi zink.",
+        "classified_sentences": [
+          {
+            "text": "simbol kimia bagi zink.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zodiak",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "garisan melengkung khayalan di langit yg terbahagi kpd 12  bahagian, dan tiap-tiap satunya dinamakan mengikut nama  gugusan bintang dua belas, mintakulburuj;",
+        "classified_sentences": [
+          {
+            "text": "garisan melengkung khayalan di langit yg terbahagi kpd 12  bahagian, dan tiap-tiap satunya dinamakan mengikut nama  gugusan bintang dua belas, mintakulburuj",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 21
+      },
+      {
+        "sense": "2",
+        "original_definition": "gambar rajah  mintakulburuj yg digunakan dlm ilmu nujum.",
+        "classified_sentences": [
+          {
+            "text": "gambar rajah  mintakulburuj yg digunakan dlm ilmu nujum.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zohor",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "  zuhur.",
+        "classified_sentences": [
+          {
+            "text": "  *zuhur.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zon",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "salah satu drpd lima bahagian di permukaan bumi, terutamanya yg  terbahagi mengikut   garis lintang dan suhu, mintakat:  ~ sederhana;  ~ sejuk; ~ panas;",
+        "classified_sentences": [
+          {
+            "text": "salah satu drpd lima bahagian di permukaan bumi, terutamanya yg  terbahagi mengikut   garis lintang dan suhu, mintakat",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ sederhana",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ sejuk",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ panas",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 23
+      },
+      {
+        "sense": "2",
+        "original_definition": "kawasan yg mempunyai sifat tertentu utk  tujuan tertentu, daerah, mintakat:  ~ pengaruh; ~ damai; letak  harga mengikut ~;",
+        "classified_sentences": [
+          {
+            "text": "kawasan yg mempunyai sifat tertentu utk  tujuan tertentu, daerah, mintakat",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ pengaruh",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ damai",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "letak  harga mengikut ~",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 18
+      },
+      {
+        "sense": "3",
+        "original_definition": "lapisan atau kawasan batu-batan yg dicirikan  dgn fosil, kecacatan struktur, dsb tertentu:  ~ air tanih; ~ air  ampai;",
+        "classified_sentences": [
+          {
+            "text": "lapisan atau kawasan batu-batan yg dicirikan  dgn fosil, kecacatan struktur, dsb tertentu",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ air tanih",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ air  ampai",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 18
+      },
+      {
+        "sense": "4",
+        "original_definition": "bahagian sfera di antara dua satah yg selari yg  memintasi sfera;",
+        "classified_sentences": [
+          {
+            "text": "bahagian sfera di antara dua satah yg selari yg  memintasi sfera",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 11
+      },
+      {
+        "sense": "5",
+        "original_definition": "kawasan atau daerah yg berada di bawah  sekatan atau peraturan tertentu dsb:  ~ letak kereta bermeter; ~  tentera; ~ perdagangan bebas  (Eko) kawasan yg disediakan khas  utk pembinaan kilang yg mengeluarkan barangan utk dieksport;",
+        "classified_sentences": [
+          {
+            "text": "kawasan atau daerah yg berada di bawah  sekatan atau peraturan tertentu dsb",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ letak kereta bermeter",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~  tentera",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ perdagangan bebas",
+            "classification": "Sample Term",
+            "original_text": "~ perdagangan bebas  (Eko) kawasan yg disediakan khas  utk pembinaan kilang yg mengeluarkan barangan utk dieksport"
+          },
+          {
+            "text": "(Eko) kawasan yg disediakan khas utk pembinaan kilang yg mengeluarkan barangan utk dieksport",
+            "classification": "Sample Term Definition",
+            "original_text": "~ perdagangan bebas  (Eko) kawasan yg disediakan khas  utk pembinaan kilang yg mengeluarkan barangan utk dieksport",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 38
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengezonkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "membahagikan kpd zon;",
+            "classified_sentences": [
+              {
+                "text": "membahagikan kpd zon",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 8
+          }
+        ]
+      },
+      {
+        "sub_term": "pengezonan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perbuatan (tindakan, kerja) mengezonkan sesuatu  kawasan dsb.",
+            "classified_sentences": [
+              {
+                "text": "perbuatan (tindakan, kerja) mengezonkan sesuatu  kawasan dsb.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zonder",
+    "origin": "IB",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "   sonder.",
+        "classified_sentences": [
+          {
+            "text": "   *sonder.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoo",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kawasan (taman) tempat berbagai-bagai jenis binatang dipelihara utk  dilihat oleh orang ramai, taman haiwan, kebun binatang.",
+        "classified_sentences": [
+          {
+            "text": "kawasan (taman) tempat berbagai-bagai jenis binatang dipelihara utk  dilihat oleh orang ramai, taman haiwan, kebun binatang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoobentos",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zoobéntos) (Bio) haiwan yg hidup di dasar laut dan tasik.",
+        "classified_sentences": [
+          {
+            "text": "(zoobéntos) (Bio) haiwan yg hidup di dasar laut dan tasik.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 10
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zooekologi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zooékologi) cabang ekologi yg berkaitan dgn hubungan  antara persekitaran dgn haiwan.",
+        "classified_sentences": [
+          {
+            "text": "(zooékologi) cabang ekologi yg berkaitan dgn hubungan  antara persekitaran dgn haiwan.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoofili",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pendebungaan oleh haiwan, spt kumbang dan burung.",
+        "classified_sentences": [
+          {
+            "text": "pendebungaan oleh haiwan, spt kumbang dan burung.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoofit",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "haiwan yg menyerupai tumbuhan, mis buran laut.",
+        "classified_sentences": [
+          {
+            "text": "haiwan yg menyerupai tumbuhan, mis buran laut.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoofobia",
+    "origin": "(Psi)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "rasa takut yg keterlaluan pd binatang.",
+        "classified_sentences": [
+          {
+            "text": "rasa takut yg keterlaluan pd binatang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoogeografi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zoogéografi) cabang zoologi yg berkaitan dgn taburan  haiwan dr segi geografi.",
+        "classified_sentences": [
+          {
+            "text": "(zoogéografi) cabang zoologi yg berkaitan dgn taburan  haiwan dr segi geografi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoologi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kajian tentang haiwan, termasuk pengelasan, kehidupan, tabiat,  dan strukturnya.",
+        "classified_sentences": [
+          {
+            "text": "kajian tentang haiwan, termasuk pengelasan, kehidupan, tabiat,  dan strukturnya.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 10
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoonosis",
+    "origin": "(Ubat)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "penyakit haiwan yg boleh menular kpd manusia, mis  penyakit anjing gila.",
+        "classified_sentences": [
+          {
+            "text": "penyakit haiwan yg boleh menular kpd manusia, mis  penyakit anjing gila.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 13
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zooparasit",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "parasit yg menghabiskan seluruh masa hidupnya pd  haiwan, mis  Trypanosoma  yg berhabitat di dlm darah tikus.",
+        "classified_sentences": [
+          {
+            "text": "parasit yg menghabiskan seluruh masa hidupnya pd  haiwan, mis  Trypanosoma  yg berhabitat di dlm darah tikus.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 18
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zooplankton",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "plankton yg terdiri drpd haiwan, spt krustasea kecil,  yg merupakan sumber makanan ikan dsb.",
+        "classified_sentences": [
+          {
+            "text": "plankton yg terdiri drpd haiwan, spt krustasea kecil,  yg merupakan sumber makanan ikan dsb.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zoospora",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj spora yg boleh bergerak yg terdapat pd kebanyakan  kulat akuatik, alga, dan protozoa.",
+        "classified_sentences": [
+          {
+            "text": "sj spora yg boleh bergerak yg terdapat pd kebanyakan  kulat akuatik, alga, dan protozoa.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ZOPFAN",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "akronim bagi  Zone of Peace, Freedom and Neutrality   (Kawasan Aman, Bebas, dan Berkecuali).",
+        "classified_sentences": [
+          {
+            "text": "akronim bagi  Zone of Peace, Freedom and Neutrality   (Kawasan Aman, Bebas, dan Berkecuali).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zr",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "simbol kimia bagi zirkonium.",
+        "classified_sentences": [
+          {
+            "text": "simbol kimia bagi zirkonium.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zu al-Jalal wa al-Ikram",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(Zul-Jalali wal-Ikram) Ar Yang Memiliki  Keagungan dan Kemuliaan (satu drpd 99 nama Allah).",
+        "classified_sentences": [
+          {
+            "text": "(Zul-Jalali wal-Ikram) Ar Yang Memiliki  Keagungan dan Kemuliaan (satu drpd 99 nama Allah).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zuhal",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj planet yg terletak keenam jauhnya dari matahari.",
+        "classified_sentences": [
+          {
+            "text": "sj planet yg terletak keenam jauhnya dari matahari.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zuhara",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "   Zuhrah.",
+        "classified_sentences": [
+          {
+            "text": "   *Zuhrah.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zuharah",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "  Zuhrah.",
+        "classified_sentences": [
+          {
+            "text": "  *Zuhrah.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zuhrah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj planet yg terletak kedua jauhnya dari matahari.",
+        "classified_sentences": [
+          {
+            "text": "sj planet yg terletak kedua jauhnya dari matahari.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zuhrat",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "   Zuhrah.",
+        "classified_sentences": [
+          {
+            "text": "   *Zuhrah.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zuhud",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(bkn seseorang) soleh hidupnya dan tidak dikuasai oleh  kemewahan dan keseronokan dunia;",
+        "classified_sentences": [
+          {
+            "text": "(bkn seseorang) soleh hidupnya dan tidak dikuasai oleh  kemewahan dan keseronokan dunia",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 13
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berzuhud",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mengamalkan sifat zuhud:  perbanyaklah mengingati  mati kerana itu akan mengurangkan seseorang drpd melakukan  dosa dan menjadikannya ~   dlm urusan dunia;    menzuhudkan   menjadikan seseorang zuhud:  mereka hanya mahu  ~ diri kpd Allah;    kezuhudan  sifat zuhud:  cinta kpd IIahi terbit drpd ~ jiwanya.",
+            "classified_sentences": [
+              {
+                "text": "mengamalkan sifat zuhud",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "perbanyaklah mengingati  mati kerana itu akan mengurangkan seseorang drpd melakukan  dosa dan menjadikannya ~   dlm urusan dunia",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "*menzuhudkan*   menjadikan seseorang zuhud",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "mereka hanya mahu  ~ diri kpd Allah",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "*kezuhudan*  sifat zuhud",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "cinta kpd IIahi terbit drpd ~ jiwanya.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "zuhur",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  waktu ~  waktu tergelincir matahari ke arah barat hingga  bayang-bayang kayu dsb sama panjang dgn kayu dsb yg menjadi  pengukurnya;",
+        "classified_sentences": [
+          {
+            "text": "= waktu ~",
+            "classification": "Sample Term",
+            "original_text": "=  waktu ~  waktu tergelincir matahari ke arah barat hingga  bayang-bayang kayu dsb sama panjang dgn kayu dsb yg menjadi  pengukurnya"
+          },
+          {
+            "text": "waktu tergelincir matahari ke arah barat hingga bayang-bayang kayu dsb sama panjang dgn kayu dsb yg menjadi pengukurnya",
+            "classification": "Sample Term Definition",
+            "original_text": "=  waktu ~  waktu tergelincir matahari ke arah barat hingga  bayang-bayang kayu dsb sama panjang dgn kayu dsb yg menjadi  pengukurnya",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 21
+      },
+      {
+        "sense": "2",
+        "original_definition": "=  sembahyang ~  sembahyang fardu pd waktu  zuhur.",
+        "classified_sentences": [
+          {
+            "text": "= sembahyang ~",
+            "classification": "Sample Term",
+            "original_text": "=  sembahyang ~  sembahyang fardu pd waktu  zuhur."
+          },
+          {
+            "text": "sembahyang fardu pd waktu zuhur.",
+            "classification": "Sample Term Definition",
+            "original_text": "=  sembahyang ~  sembahyang fardu pd waktu  zuhur.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zulhijah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bulan ke-12 (mengikut perhitungan tahun Hijrah).",
+        "classified_sentences": [
+          {
+            "text": "bulan ke-12 (mengikut perhitungan tahun Hijrah).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Zulkaedah",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(zulkaédah) Ar bulan yg kesebelas (mengikut perhitungan  tahun Hijrah).",
+        "classified_sentences": [
+          {
+            "text": "(zulkaédah) Ar bulan yg kesebelas (mengikut perhitungan  tahun Hijrah).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 10
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zulmat",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "gelap (kerana ribut), kegelapan;",
+        "classified_sentences": [
+          {
+            "text": "gelap (kerana ribut), kegelapan",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      },
+      {
+        "sense": "2",
+        "original_definition": "keadaan sesat tanpa  hidayah.",
+        "classified_sentences": [
+          {
+            "text": "keadaan sesat tanpa  hidayah.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zum",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kaedah menukar jarak tumpu subjek utk mendapatkan saiz imej yg  besar atau kecil dgn menggunakan kanta zum;    ~ dekat  zum yg dibuat dgn menggerakkan kanta zum ke hadapan  utk mendapatkan imej yg lebih besar dan jelas;  ~ jauh  zum yg  dibuat dgn menggerakkan kanta zum ke belakang utk  mendapatkan imej yg lebih kecil dan jauh;  lensa ~  kanta zum.",
+        "classified_sentences": [
+          {
+            "text": "kaedah menukar jarak tumpu subjek utk mendapatkan saiz imej yg  besar atau kecil dgn menggunakan kanta zum",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ dekat",
+            "classification": "Sample Term",
+            "original_text": "~ dekat  zum yg dibuat dgn menggerakkan kanta zum ke hadapan  utk mendapatkan imej yg lebih besar dan jelas"
+          },
+          {
+            "text": "zum yg dibuat dgn menggerakkan kanta zum ke hadapan utk mendapatkan imej yg lebih besar dan jelas",
+            "classification": "Sample Term Definition",
+            "original_text": "~ dekat  zum yg dibuat dgn menggerakkan kanta zum ke hadapan  utk mendapatkan imej yg lebih besar dan jelas",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ jauh",
+            "classification": "Sample Term",
+            "original_text": "~ jauh  zum yg  dibuat dgn menggerakkan kanta zum ke belakang utk  mendapatkan imej yg lebih kecil dan jauh"
+          },
+          {
+            "text": "zum yg dibuat dgn menggerakkan kanta zum ke belakang utk mendapatkan imej yg lebih kecil dan jauh",
+            "classification": "Sample Term Definition",
+            "original_text": "~ jauh  zum yg  dibuat dgn menggerakkan kanta zum ke belakang utk  mendapatkan imej yg lebih kecil dan jauh",
+            "lettered_parts": []
+          },
+          {
+            "text": "lensa ~",
+            "classification": "Sample Term",
+            "original_text": "lensa ~  kanta zum."
+          },
+          {
+            "text": "kanta zum.",
+            "classification": "Sample Term Definition",
+            "original_text": "lensa ~  kanta zum.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 59
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "zuriat",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "keturunan, benih, baka, anak atau anak cucu;  meninggalkan  (menurunkan) ~  mempunyai atau menghasilkan keturunan,  mempunyai anak (anak cucu), meninggalkan baka;",
+        "classified_sentences": [
+          {
+            "text": "keturunan, benih, baka, anak atau anak cucu",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "(menurunkan) ~",
+            "classification": "Sample Term",
+            "original_text": "meninggalkan  (menurunkan) ~  mempunyai atau menghasilkan keturunan,  mempunyai anak (anak cucu), meninggalkan baka"
+          },
+          {
+            "text": "meninggalkan mempunyai atau menghasilkan keturunan, mempunyai anak (anak cucu), meninggalkan baka",
+            "classification": "Sample Term Definition",
+            "original_text": "meninggalkan  (menurunkan) ~  mempunyai atau menghasilkan keturunan,  mempunyai anak (anak cucu), meninggalkan baka",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 30
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "sezuriat",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "sama zuriat:  antara definisi saudara yg  dimaksudkan  mengikut akta itu termasuk keturunan ~;",
+            "classified_sentences": [
+              {
+                "text": "sama zuriat",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "antara definisi saudara yg  dimaksudkan  mengikut akta itu termasuk keturunan ~",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 21
+          }
+        ]
+      },
+      {
+        "sub_term": "berzuriat",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mempunyai zuriat:  orang yg tidak ~.",
+            "classified_sentences": [
+              {
+                "text": "mempunyai zuriat",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "orang yg tidak ~.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 7
+          }
+        ]
+      }
+    ]
+  }
+]

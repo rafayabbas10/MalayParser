@@ -1,0 +1,2097 @@
+[
+  {
+    "term": "q",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "huruf ke-17 abjad Rumi.",
+        "definition_metadata": [
+          {
+            "word": "huruf",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ke-17",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "abjad",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Rumi.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qada I;",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "~ hajat (besar)  buang air (besar).",
+        "definition_metadata": [
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "hajat",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "(besar)",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "buang",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "air",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(besar).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qada",
+    "roman_numeral": "II",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "menggantikan (mencukupkan, membayar) fardu yg ketinggalan;  ~ puasa  berpuasa utk mencukupkan (membayar) puasa yg tertinggal;  ~  sembahyang   bersembahyang  utk  mengganti  (membayar)  sembahyang yg tertinggal;",
+        "definition_metadata": [
+          {
+            "word": "qada",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "II",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "menggantikan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(mencukupkan,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "membayar)",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "fardu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ketinggalan;",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "puasa",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "berpuasa",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "utk",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "mencukupkan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(membayar)",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "puasa",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tertinggal;",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "sembahyang",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "bersembahyang",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "utk",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "mengganti",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(membayar)",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sembahyang",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tertinggal;",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "mengqada",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "melakukan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "qada:",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kalau",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "sakit",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "dibolehkan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "tidak",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "berpuasa,",
+            "italic": true,
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengqada",
+        "definitions": [
+          {
+            "sense": "1",
+            "definition": "melakukan qada:  kalau sakit dibolehkan tidak berpuasa,  tetapi mesti ~nya pd hari yg lain.",
+            "definition_metadata": [
+              {
+                "word": "mengqada",
+                "italic": false,
+                "bold": true
+              },
+              {
+                "word": "melakukan",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "qada:",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "kalau",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "sakit",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "dibolehkan",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "tidak",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "berpuasa,",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "tetapi",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "mesti",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "~nya",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "pd",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "hari",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "yg",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "lain.",
+                "italic": true,
+                "bold": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qadak",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "hukum atau takdir Allah:  ~ dan qadar.",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "hukum",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "atau",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "takdir",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Allah:",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "qadar.",
+            "italic": true,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qadar",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "keputusan (ketentuan) Tuhan, takdir, untung:  orang Islam mesti  percaya akan ~ baik dan jahat.",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "keputusan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(ketentuan)",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Tuhan,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "takdir,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "untung:",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "orang",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "Islam",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "mesti",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "percaya",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "akan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "baik",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "jahat.",
+            "italic": true,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qadim",
+    "roman_numeral": "I",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "tiada permulaan dan tiada pengakhirannya:  Tuhan yg ~;",
+        "definition_metadata": [
+          {
+            "word": "qadim",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "I",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tiada",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "permulaan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tiada",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pengakhirannya:",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Tuhan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~;",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "keqadiman",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "keadaan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "atau",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "perihal",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "qadim:",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "alam.",
+            "italic": true,
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "keqadiman",
+        "definitions": [
+          {
+            "sense": "1",
+            "definition": "keadaan atau perihal qadim:  ~   alam .",
+            "definition_metadata": [
+              {
+                "word": "keadaan",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "atau",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "perihal",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "qadim:",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "~",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "word": "alam.",
+                "italic": true,
+                "bold": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qadim",
+    "roman_numeral": "II",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "masa yg akan datang, kemudian hari;",
+        "definition_metadata": [
+          {
+            "word": "qadim",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "II",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "masa",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "akan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "datang,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kemudian",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "hari;",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "mengqadimkan",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "menelah,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "meramalkan.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengqadimkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "definition": "menelah, meramalkan.",
+            "definition_metadata": [
+              {
+                "word": "menelah,",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "meramalkan.",
+                "italic": false,
+                "bold": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qaf",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "huruf ke-21 abjad Arab (mempunyai nilai 100);",
+        "definition_metadata": [
+          {
+            "word": "huruf",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ke-21",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "abjad",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Arab",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(mempunyai",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "nilai",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "100);",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "sense": "2",
+        "definition": "huruf ke-24 abjad  Jawi.",
+        "definition_metadata": [
+          {
+            "word": "huruf",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ke-24",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "abjad",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Jawi.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qalqalah",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "bunyi akhir huruf (qaf, ta (tO), ba, jim, dal) dgn nyata dan  melantun ketika wakaf.",
+        "definition_metadata": [
+          {
+            "word": "ah",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bunyi",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "akhir",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "huruf",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(qaf,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ta",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(tO),",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ba,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "jim,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dal)",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dgn",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "nyata",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "melantun",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ketika",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "wakaf.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qanaah",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "sikap berpada-pada, iaitu berpuas hati dgn apa yg ada.",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sikap",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berpada-pada,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "iaitu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berpuas",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "hati",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dgn",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "apa",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ada.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qari",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "pembaca Quran (lelaki).",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pembaca",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Quran",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(lelaki).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qariah",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "pembaca Quran (wanita).",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pembaca",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Quran",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(wanita).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qasar",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "kelonggaran yg dibenarkan bagi musafir utk memendekkan solat  fardu yg empat rakaat kpd dua rakaat (dgn syarat yg dibolehkan):  sembahyang ~;",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kelonggaran",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dibenarkan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bagi",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "musafir",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "utk",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "memendekkan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "solat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "fardu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "empat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "rakaat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kpd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dua",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "rakaat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(dgn",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "syarat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dibolehkan):",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sembahyang",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~;",
+            "italic": true,
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengqasarkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "definition": "memendekkan solat fardu empat rakaat kpd dua  rakaat dgn syarat yg dibolehkan.",
+            "definition_metadata": [
+              {
+                "word": "mengqasarkan",
+                "italic": false,
+                "bold": true
+              },
+              {
+                "word": "memendekkan",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "solat",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "fardu",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "empat",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "rakaat",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "kpd",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "dua",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "rakaat",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "dgn",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "syarat",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "yg",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "dibolehkan.",
+                "italic": false,
+                "bold": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qasidah",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "sj syair Arab yg dilagukan;",
+        "definition_metadata": [
+          {
+            "word": "qasidah",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sj",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "syair",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Arab",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dilagukan;",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berqasidah",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "menyanyikan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "qasidah",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berqasidah",
+        "definitions": [
+          {
+            "sense": "1",
+            "definition": "menyanyikan qasidah.",
+            "definition_metadata": [
+              {
+                "word": "menyanyikan",
+                "italic": false,
+                "bold": false
+              },
+              {
+                "word": "qasidah.",
+                "italic": false,
+                "bold": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qiamullail",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "berjaga pd waktu malam utk beribadat (spt bersembahyang  sunat, berzikir, berdoa).",
+        "definition_metadata": [
+          {
+            "word": "llail",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berjaga",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "waktu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "malam",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "utk",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "beribadat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(spt",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bersembahyang",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sunat,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berzikir,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berdoa).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qidam",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "tiada permulaan dan tiada pengakhirannya (bkn sifat Allah).",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tiada",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "permulaan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tiada",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pengakhirannya",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(bkn",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sifat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Allah).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qiraah, qiraat",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "bacaan:  al-Quran disempurnakan dgn ~ yg berlainan.",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bacaan:",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "al-Quran",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "disempurnakan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "dgn",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "berlainan.",
+            "italic": true,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qiran",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "=  haji ~  ibadah haji dan umrah yg dikerjakan serentak dlm bulan  haji, dan dikenakan dam.",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "=",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "haji",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "ibadah",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "haji",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "umrah",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dikerjakan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "serentak",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dlm",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bulan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "haji,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dikenakan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dam.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qisas",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "=  hukum ~  hukuman bunuh (sbg pembalasan).",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "=",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "hukum",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "hukuman",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bunuh",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(sbg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pembalasan).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qunut",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "=  doa ~  doa supaya dijauhkan sesuatu bala atau memohon sesuatu  pertolongan drpd Allah yg dibaca pd waktu tertentu (pd rakaat kedua  sembahyang subuh, bermula pd malam ke-15 bertarawih pd bulan  Ramadan, dll).",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "=",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "doa",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "doa",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "supaya",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dijauhkan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sesuatu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bala",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "atau",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "memohon",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sesuatu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pertolongan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "drpd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Allah",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dibaca",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "waktu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tertentu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(pd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "rakaat",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kedua",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sembahyang",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "subuh,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bermula",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "malam",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "ke-15",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bertarawih",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "pd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bulan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Ramadan,",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dll).",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Quraisy",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "suku bangsa Arab.",
+        "definition_metadata": [
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "suku",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "bangsa",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Arab.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Quran",
+    "origin": "Ar",
+    "definitions": [
+      {
+        "sense": "1",
+        "definition": "=  al-~  kitab suci yg diturunkan oleh Allah kpd Nabi Muhammad  SAW utk menjadi panduan hidup manusia (utk dunia dan akhirat):   membaca dan menghafaz ~; ~ buruk  ki sesuatu yg tidak boleh  diharapkan atau tidak berguna lagi tetapi masih dihormati kerana  sebab-sebab tertentu.",
+        "definition_metadata": [
+          {
+            "word": "Quran",
+            "italic": false,
+            "bold": true
+          },
+          {
+            "word": "Ar",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "=",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "al-~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "kitab",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "suci",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "diturunkan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "oleh",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Allah",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kpd",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Nabi",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "Muhammad",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "SAW",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "utk",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "menjadi",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "panduan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "hidup",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "manusia",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "(utk",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dunia",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "akhirat):",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "membaca",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "dan",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "menghafaz",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~;",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "~",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "buruk",
+            "italic": true,
+            "bold": false
+          },
+          {
+            "word": "ki",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sesuatu",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "yg",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tidak",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "boleh",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "diharapkan",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "atau",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tidak",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "berguna",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "lagi",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tetapi",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "masih",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "dihormati",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "kerana",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "sebab-sebab",
+            "italic": false,
+            "bold": false
+          },
+          {
+            "word": "tertentu.",
+            "italic": false,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  }
+]

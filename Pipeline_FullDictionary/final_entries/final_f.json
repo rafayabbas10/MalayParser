@@ -1,0 +1,8378 @@
+[
+  {
+    "term": [
+      "f"
+    ],
+    "origin": [
+      "I"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huruf keenam abjad Rumi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "F"
+    ],
+    "origin": [
+      "II"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Fahrenheit (ukuran suhu)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "80°~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "F"
+    ],
+    "origin": [
+      "III"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "simbol kimia bagi fluorin.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fa"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huruf ke-20 abjad Arab (mempunyai nilai 80)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "huruf ke-22 abjad  Jawi.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "*I*  Ar alamat (sesuatu yg akan terjadi), tanda-tanda",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "membuka ~",
+              "defination": "melihat tenung (utk meramalkan sesuatu)"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfaalkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "meramalkan (dgn melihat tanda-tanda)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faal"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perbuatan, kerja",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ iman (taubat)",
+              "defination": "doa menyatakan iman (taubat)"
+            }
+          ]
+        },
+        {
+          "definition": "Id kerja atau fungsi alat tubuh (spt jantung dll).",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fabel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cerita pendek yg bertujuan utk menyampaikan pengajaran moral,  biasanya berwatakkan binatang",
+          "sense_number": "1"
+        },
+        {
+          "definition": "cerita atau legenda tentang  watak atau peristiwa sakti atau mitos.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fabrik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kain yg dibuat drpd benang dgn cara menenun dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fadihat"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "aib, cela, nista",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfadihatkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mengaibkan, mencela, menistakan",
+            "sample_sentences": [
+              {
+                "sentence": "jikalau  sebagaimana sekalipun besar dosanya, tiada diikatnya dan  digantungnya dan difadihatkannya dgn kata yg jahat."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fadil"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "mulia, berpangkat tinggi, terkemuka (kerana berilmu)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ulama yg  ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fadilat"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kemuliaan, ketinggian, kelebihan (dlm beribadah)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~   sembahyang sunat subuh ."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faedah"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(faédah)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "guna, manfaat",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "apa ~nya mencintai orang yg tidak  mencintai kita"
+            }
+          ]
+        },
+        {
+          "definition": "bayaran yg dikenakan atas pinjaman atau kredit,  bunga",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "~ terakru",
+              "defination": "faedah terkumpul yg belum dijelaskan"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "kakitangan kerajaan diberi pinjaman perumahan atas  kadar ~ 4% setahun"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfaedah",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berguna,  bermanfaat,  memberi  keuntungan",
+            "sample_sentences": [
+              {
+                "sentence": "nampaknya tidaklah ~ negara yg berjiran menentang satu sama  lain."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fagosit"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj sel, spt sel darah putih, yg dapat memusnahkan  mikroorganisma atau benda asing spt bakteria utk melindungi  tubuh drpd terkena jangkitan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faham"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        },
+        {
+          "definition": "=  fahaman  pengetahuan dlm fikiran mengenai sesuatu,  pengertian; ~nya mengenai soal-soal politik negara agak cetek",
+          "sense_number": "1"
+        },
+        {
+          "definition": "fikiran atau anggapan dsb yg menjadi pegangan seseorang,  pendapat",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "~ mereka saling bercanggah"
+            }
+          ]
+        },
+        {
+          "definition": "tahu dan mengerti  benar akan sesuatu",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "aku tidak ~ macam mana perkara itu mahu  diselesaikan"
+            }
+          ]
+        },
+        {
+          "definition": "kepercayaan (pegangan) individu atau masyarakat  tentang sesuatu",
+          "sense_number": "4",
+          "sample_terms": [
+            {
+              "term": "~ kapitalis",
+              "defination": "faham yg menganjurkan supaya faktor pengeluaran berada di tangan orang perseorangan, kapitalisme"
+            },
+            {
+              "term": "~ kapitalis laissez-faire",
+              "defination": "faham yg menganjurkan kegiatan ekonomi yg bebas sepenuhnya (tanpa campur tangan kerajaan)"
+            },
+            {
+              "term": "~ sosialis",
+              "defination": "faham yg menganjurkan pemilikan dan pengusahaan bersama faktor-faktor pengeluaran (biasanya oleh kerajaan)"
+            },
+            {
+              "term": "~ sosialis Marx",
+              "defination": "faham sosialis yg disebarkan oleh Karl Marx"
+            },
+            {
+              "term": "~ taakul",
+              "defination": "faham yg menganggap pemikiran yg dapat diterima, yg merupakan asas ilmu pengetahuan (kepercayaan dll)"
+            },
+            {
+              "term": "~nya bagai getah cair",
+              "defination": "prb Mn tidak tetap pendirian"
+            },
+            {
+              "term": "lalu ~ tertumbuk",
+              "defination": "angan prb Mn kemahuan ada tetapi tidak berdaya"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "~   komunisme"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "sefaham, sefahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "sependapat, sekeyakinan; mereka  sehaluan dan sefahaman"
+          },
+          {
+            "sense": 2,
+            "defination": "setuju (dgn)"
+          }
+        ]
+      },
+      {
+        "subterm": "bersefahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "bersatu faham (pendapat, keyakinan), bermuafakat,  bersetuju",
+            "sample_sentences": [
+              {
+                "sentence": "setiap pasangan suami isteri harus ~ dan berkasih- kasihan antara satu sama lain"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "kesefahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "keadaan sefaham",
+            "sample_terms": [
+              {
+                "term": "dan",
+                "defination": "pembentukan sifat toleransi, kerjasama, ~"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "persefahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal bersefahaman, permuafakatan, persetujuan",
+            "sample_sentences": [
+              {
+                "sentence": "dgn perundingan begini, mungkin dapat dicapai ~"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "berfaham",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "=  *berfahaman*  mempunyai faham (pendapat,  keyakinan, dll)",
+            "sample_sentences": [
+              {
+                "sentence": "rakyat tempat itu lebih ~ kedaerahan drpd ~  kenegaraan"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "bijaksana, berbudi, berakal",
+            "sample_sentences": [
+              {
+                "sentence": "ia sangat ~ dan sangat  disegani oleh masyarakat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memahami",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "tahu dan mengerti benar akan sesuatu",
+            "sample_sentences": [
+              {
+                "sentence": "dia dapat ~  setiap pelajaran yg diajarkan oleh gurunya dgn baik"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "menyelami perasaan seseorang",
+            "sample_sentences": [
+              {
+                "sentence": "ibunya amat ~nya"
+              }
+            ]
+          },
+          {
+            "sense": 3,
+            "defination": "memandang,  menganggap",
+            "sample_sentences": [
+              {
+                "sentence": "dia ~ lawatan para menteri kerajaan pusat ke  Singapura sbg suatu kebengisan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memahamkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memberitahu (supaya difahami)",
+            "sample_sentences": [
+              {
+                "sentence": "Mingguan  Malaysia difahamkan bahawa sidang penting itu akan turut  mengkaji segala masalah"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "mengecamkan (supaya difahami)",
+            "sample_sentences": [
+              {
+                "sentence": "lihat peta ini dan perhatikan serta fahamkan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "kefahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "keupayaan (kemampuan) memahami, faham tidaknya  (seseorang) akan sesuatu yg dipelajari (dibaca dsb)",
+            "sample_sentences": [
+              {
+                "sentence": "oleh itu, ujian  keberkesanan pengajaran guru yg sebenarnya ialah ~ pelajar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "ketidakfahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal tidak memahami (sesuatu), kegagalan  memahami",
+            "sample_sentences": [
+              {
+                "sentence": "itu menunjukkan ~ mereka terhadap media itu sendiri"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemahaman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal memahami, apa yg difahami tentang sesuatu  atau sejauh mana sesuatu itu difahami, tanggapan",
+            "sample_sentences": [
+              {
+                "sentence": "kesan yg paling  ketara yg saya peroleh drpd kursus ini ialah ~ saya tentang  hakikat Islam sbg tatacara hidup yg lengkap."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faharasat"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Parsi) (nombor) senarai (daftar), katalog.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Fahrenheit"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fahrenhait) skala suhu yg menunjukkan takat sejuk beku air  pd 32",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fail"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kotak, sampul surat besar, kad berlipat, tempat surat dsb disimpan  secara tersusun",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "surat-surat itu disimpannya hati-hati dlm ~"
+            }
+          ]
+        },
+        {
+          "definition": "2 .  maklumat atau dokumen tentang sesuatu perkara, seseorang, dsb",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "3.",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "(Komp) sekumpulan data atau maklumat yg berkaitan dsb yg  mempunyai nama tertentu dan dianggap sbg suatu unit storan"
+          }
+        ]
+      },
+      {
+        "subterm": "berfail-fail",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "beberapa banyak fail",
+            "sample_sentences": [
+              {
+                "sentence": "dia perlu menyemak ~ surat yg  ada di atas mejanya sebelum pergi bercuti"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memfailkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memasukkan ke dlm fail, menyimpan dlm fail",
+            "sample_sentences": [
+              {
+                "sentence": "tiap-tiap baucar itu dinombori dan difailkan"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "mengemukakan  sesuatu (permohonan, aduan dsb) secara rasmi supaya dapat  didaftarkan",
+            "sample_sentences": [
+              {
+                "sentence": "kami akan ~ notis utk mendapatkan satu tarikh  perbicaraan"
+              },
+              {
+                "sentence": "dia sudah ~ saman ganti rugi terhadap syarikat itu  di Mahkamah Shah Alam"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemfailan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "proses (perbuatan dsb) memfailkan",
+            "sample_sentences": [
+              {
+                "sentence": "sistem ~ juga lebih  baik kerana semuanya tersimpan di dlm komputer"
+              },
+              {
+                "sentence": "~ surat penting  harus dibuat secara sistematik."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fajar"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "dinihari, subuh",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ sidik",
+              "defination": "dinihari benar, menjelang pagi"
+            }
+          ]
+        },
+        {
+          "definition": "cahaya  kemerah-merahan di langit timur menjelang matahari terbit",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "~ menyingsing (merekah)",
+              "defination": "mulai pagi hari."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fajir"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "lelaki yg jahat pekerti yg suka melakukan maksiat (spt penzina  dan tukang sihir).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fajirah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perempuan yg jahat pekerti yg suka melakukan maksiat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fakir"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(orang yg) berpendapatan kurang drpd pendapatan orang  miskin (tidak mencukupi keperluan asas harian)",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "kpd ~ dan",
+              "defination": "tiap-tiap hari Jumaat, baginda mengurniakan sedekah miskin"
+            }
+          ]
+        },
+        {
+          "definition": "sl  saya (yg miskin ini)",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "apa kerja tuan datang ke rumah ~?"
+            }
+          ]
+        },
+        {
+          "definition": "orang  yg sengaja atau dgn kerelaan sendiri mengalami atau menanggung  serba kekurangan dalam hidupnya utk mendapat kesempurnaan  batin",
+          "sense_number": "3",
+          "sample_terms": [
+            {
+              "term": "~ miskin",
+              "defination": "golongan yg sangat berkurangan (sangat miskin)"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "baginda memakai pakaian ~ dan meninggalkan istana"
+            },
+            {
+              "sentence": "bantuan makanan juga akan diberikan kpd ~ miskin"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "kefakiran",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal (keadaan) fakir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faks"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "dokumen dsb yg dihantar melalui sistem pengimbasan secara  elektronik melalui talian telefon dsb",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfakskan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menghantar faks",
+            "sample_sentences": [
+              {
+                "sentence": "mesej penting ini akan difakskan  kpd semua pemimpin parti."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faksimile"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(faksimilé) salinan yg betul-betul menyerupai yg asal, spt  gambar atau teks.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fakta"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "1.",
+        "definations": [
+          {
+            "sense": 2,
+            "defination": "sesuatu yg benar dan boleh  dibuktikan"
+          },
+          {
+            "sense": 3,
+            "defination": "maklumat tentang seseorang atau sesuatu",
+            "sample_terms": [
+              {
+                "term": "~ adjudikasi",
+                "defination": "(Udg) perkara fakta berkaitan dgn pihak-pihak dlm prosiding pentadbiran berbanding dgn fakta-fakta perundangan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faktografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin)   proses merakamkan data tentang semua aktiviti  peristilahan spt orang perseorangan, organisasi, kegiatan, pusat  pengajian tinggi, dan statistik utk tujuan dokumentasi dan rujukan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faktor"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "unsur atau sebab yg menyumbang kpd sesuatu hasil",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kekuasaan  ekonomi British di negeri ini ialah ~ terbesar yg menyebabkan  bahasa Inggeris mempunyai kedudukan yg kukuh"
+            }
+          ]
+        },
+        {
+          "definition": "(Mat)  nombor yg menjadi pembahagi kpd sesuatu nombor lain dgn tepat  atau tanpa baki, mis 2 dan 3 adalah faktor bagi 6, atau 3 dan 5  adalah faktor bagi 15",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "~ pengeluaran",
+              "defination": "(Eko) faktor fizikal yg digunakan utk mengeluarkan barang dan perkhidmatan, iaitu tanah, buruh, modal dan pengusaha"
+            },
+            {
+              "term": "~ pertengahan pengeluaran",
+              "defination": "faktor yg menghasilkan barang-barang (selain tanah dan buruh)"
+            },
+            {
+              "term": "~ utama pengeluaran",
+              "defination": "dua faktor (tanah dan buruh) yg menghasilkan barang-barang"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "pemfaktoran",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "(Eko) kaedah mengambil alih risiko hutang yg  belum dibayar dgn mengenakan bayaran perkhidmatan tertentu  (biasanya oleh institusi kewangan)"
+          },
+          {
+            "sense": 2,
+            "defination": "(Mat) perbuatan mencari  faktor kpd sesuatu nombor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faktual"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "berdasarkan kenyataan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "bersedia memberikan pendapat yg ~ dan  ilmiah agar kebenaran dapat ditegakkan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faktur"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "senarai nama barang yg dijual (dikirim) dgn butir tertentu (spt  harga, banyaknya, dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fakula"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Ast) kawasan cerah pd permukaan matahari, yakni kawasan yg  10 peratus lebih cerah pd sekeliling permukaan matahari.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fakultas"
+    ],
+    "origin": [
+      "Id"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "fakulti.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fakultatif"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tidak diwajibkan (pelajaran dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fakulti"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sesuatu cabang atau jurusan pengajian atau ilmu pengetahuan  di universiti",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ perubatan"
+            },
+            {
+              "sentence": "~ sains"
+            }
+          ]
+        },
+        {
+          "definition": "wakil fakulti utk sesuatu  pertandingan dll",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "pertandingan bola sepak yg akan diadakan  minggu depan ialah antara ~ perubatan dgn ~ pertanian"
+            }
+          ]
+        },
+        {
+          "definition": "kemampuan (keupayaan) semula jadi otak atau jasad",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "hanya  manusia sahajalah yg mempunyai kesemua ~ ini"
+            },
+            {
+              "sentence": "manusia itu  ialah sejenis makhluk bermasyarakat yg selalu menggunakan ~  pemikiran yg kritis utk meneliti dan mendalami masalah  masyarakatnya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "falah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kemenangan, kejayaan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "falak"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bulatan langit, lengkung langit, cakerawala",
+          "sense_number": "1"
+        },
+        {
+          "definition": "=  ilmu ~  kajian saintifik tentang bintang, matahari, bulan, dan planet yg  terdapat dlm alam semesta;  ahli ~  orang yg ahli dlm ilmu falak.",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "= ilmu ~",
+              "defination": "kajian saintifik tentang bintang, matahari, bulan, dan planet yg terdapat dlm alam semesta"
+            },
+            {
+              "term": "ahli ~",
+              "defination": "orang yg ahli dlm ilmu falak."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "falkon"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj burung pemangsa drpd famili Falconidae yg terbang pantas dan  boleh dilatih utk memburu burung dan haiwan kecil lain.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "falsafah"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pengetahuan tentang pengertian yg dianggap sbg ilmu yg  tertinggi yg menjadi dasar ilmu-ilmu lain",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "ahli ~",
+              "defination": "orang yg ahli dlm falsafah, ahli fikir"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfalsafah",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memikirkan secara mendalam tentang sesuatu",
+            "sample_sentences": [
+              {
+                "sentence": "sekarang ia pandai ~ dan berbicara tentang manusia dan  kemanusiaan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "kefalsafahan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "segala hal (sifat, ciri) yg berkaitan dgn falsafah",
+            "sample_sentences": [
+              {
+                "sentence": "yg  penting, adanya nada ~ di dalamnya."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "FAM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  Football Association of Malaysia  (Persatuan Bolasepak  Malaysia).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FAMA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  Federal Agricultural Marketing Authority   (Lembaga Pemasaran Pertanian Persekutuan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "famili"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "keluarga",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "dlm ~ saya, anak yg diharapkan saya seorang"
+            }
+          ]
+        },
+        {
+          "definition": "kerabat, sanak saudara; 3 . salah satu kategori pengelasan benda hidup antara  order dgn genus",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "hampir tiap bulan datang ~ku dr  kampung"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfamili",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berkeluarga, berkerabat, bersanak saudara",
+            "sample_sentences": [
+              {
+                "sentence": "aku  sekarang telah kenal hidup ~."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fana"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tidak kekal, lwn baqa",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "yg ~ ke negeri yg baqa",
+              "defination": "berpindah dr negeri meninggal"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfanakan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "sl meniadakan, memusnahkan",
+            "sample_sentences": [
+              {
+                "sentence": "maha suci bagi  Allah yg tinggi ketuhanan-Nya dan tiada sekutu bagi-Nya dan lagi  akan difanakan-Nya segala makhluk kemudian dijadikan-Nya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "kefanaan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal (keadaan) tidak kekal ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fanatik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(orang yg) keterlaluan pd sesuatu pegangan atau pendirian  (biasanya berkaitan dgn keagamaan)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "Hj. Samad sangat ~ dlm hal  agama"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "kefanatikan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal fanatik",
+            "sample_sentences": [
+              {
+                "sentence": "seniman pernah ditindas dan  dipatahkan oleh hukum, ideologi, dan ~ manusia."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fanatisisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "keyakinan (kepercayaan) yg amat kuat terhadap sesuatu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fani"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ", sl dapat musnah (rosak, mati); *fana.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fantasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "imaginasi yg tidak dibatasi oleh kenyataan, angan-angan,  khayalan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "utk dapat mencipta cerita yg baik, diperlukan ~"
+            }
+          ]
+        },
+        {
+          "definition": "ciptaan imaginasi yg tidak terbatas, sama ada dinyatakan atau  semata-mata dibayangkan",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "pd kesimpulannya, semua drama  adalah ~"
+            }
+          ]
+        },
+        {
+          "definition": "sesuatu yg dibuat (dipakai) utk perhiasan (bukan utk  kegunaan sebenarnya)",
+          "sense_number": "3",
+          "sample_terms": [
+            {
+              "term": "tangan ~",
+              "defination": "sapu sapu tangan utk perhiasan"
+            },
+            {
+              "term": "saku ~",
+              "defination": "saku yg tidak digunakan (hanya utk perhiasan sahaja)"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfantasi",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berkhayal, berangan-angan"
+          }
+        ]
+      },
+      {
+        "subterm": "memfantasikan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mengkhayalkan,mengangan-angankan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fantastik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penuh fantasi, bukan kenyataan atau alam nyata",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "tidak  ketinggalan juga unsur ~, satira, simbolik, dan alegori"
+            },
+            {
+              "sentence": "drama  sejarah, drama masyarakat, drama ~ dan berbagai-bagai lagi"
+            }
+          ]
+        },
+        {
+          "definition": "2 .  bagus sekali, hebat sekali, sangat mengagumkan.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FAO"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  Food and Agricultural Organisation  (Pertubuhan Makanan  dan Pertanian).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faqih"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "orang yg ahli dlm ilmu fiqah atau bidang-bidang lain yg  diiktiraf dlm pengajian Islam",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "seorang ulama adalah seorang ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farad"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) SI unit bagi kapasiti arus elektrik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faraid"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ";  hukum (ilmu) ~  hukum (ilmu) berkenaan dgn pembahagian  pusaka (dlm agama Islam).",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "(ilmu) ~",
+              "defination": "hukum hukum (ilmu) berkenaan dgn pembahagian pusaka (dlm agama Islam)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faraj"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kemaluan perempuan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faraq"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perbezaan, kelainan; *fariq.*",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "jauh ~",
+              "defination": "jauh bezanya"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fardu"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kewajiban yg dituntut (ditentukan) oleh agama",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ ain",
+              "defination": "fardu bagi orang perseorangan (iaitu yg wajib bagi tiap-tiap orang Islam, spt sembahyang lima waktu, puasa, dll)"
+            },
+            {
+              "term": "~ kifayah",
+              "defination": "tuntutan bersama bagi orang Islam, yg apabila dilaksanakan oleh seseorang antara mereka, yg lain bebas drpd tanggungjawab itu, mis mengebumikan mayat"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfardukan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan fardu, mewajibkan",
+            "sample_sentences": [
+              {
+                "sentence": "sesungguhnya  Allah SWT telah ~ ibadat puasa pd bulan Ramadan, bukan pd  bulan-bulan lain ."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faringitis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "radang pd farinks.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farinks"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahagian salur makanan yg terletak di antara mulut dan  esofagus.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fariq"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "berbeza, berlainan, terpisah; *faraq.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Farisi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penganut aliran agama Yahudi zaman dahulu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farmakologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sains atau kajian tentang ubat-ubatan, termasuk sifat,  tindakan, dan kegunaannya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farmakopeia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(farmakopéia) buku yg mengandungi senarai ubat, disertai  dgn maklumat tentang kegunaan, kaedah penyediaan, dos, dan  formula setiap ubat yg disenaraikan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farmaseutikal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(farmaséutikal) berkaitan dgn ubat-ubatan atau farmasi",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "industri ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farmasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kemahiran dan kegiatan (kerja) membancuh dan menyediakan  ubat-ubatan",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "ahli ~",
+              "defination": "orang yg terlatih dlm bidang farmakologi, juruubat"
+            }
+          ]
+        },
+        {
+          "definition": "tempat ubat dan bahan-bahan perubatan diberikan,  dispensari.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "farsakh"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ", sl ukuran panjang yg sama dgn 3 batu atau 4.8 kilometer.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Farsi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sl Persia, *Iran* *Parsi* *II.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasa"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "peringkat atau tahap dlm rangkaian sesuatu perkembangan  (gerakan, kegiatan, kemajuan, dll)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "projek tersebut dilaksanakan  dlm dua ~, dan ~ pertama dimulakan pd tahun 1984."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasad"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kerosakan, kebinasaan, keburukan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasakh"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pembatalan nikah apabila puncanya disedari akibat tidak  sahihnya nikah (spt perkahwinan adik-beradik seibu sebapa)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "pembatalan nikah menurut keputusan kadi kerana sebab tertentu  (spt suami gila, lemah tenaga batin, dsb) atas aduan isteri",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfasakhkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membatalkan  atau  membubarkan  ikatan  perkahwinan (oleh mahkamah atau kadi)",
+            "sample_sentences": [
+              {
+                "sentence": "seseorang isteri boleh  memohon perintah Mahkamah Syariah supaya ~ perkahwinan  mereka jika ada sebab-sebab yg diharuskan oleh syarak."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fasal"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahagian drpd bab seksyen tertentu dlm dokumen undang- undang",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "bab yg pertama terdiri drpd lima belas ~"
+            },
+            {
+              "sentence": "pd ~ 18  perkara (9), tiada ditentukan bahawa setiap ahli boleh dipilih  menjadi ketua"
+            }
+          ]
+        },
+        {
+          "definition": "pokok percakapan, tajuk perbincangan, hal,  perkara",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "yg dibincangkan itu ~ yg tidak penting"
+            },
+            {
+              "sentence": "apalah kakanda  gaduhkan ~ itu"
+            }
+          ]
+        },
+        {
+          "definition": "bkn hal, mengenai, perihal",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "~ itu, serahkan saja  pd aku"
+            }
+          ]
+        },
+        {
+          "definition": "kerana, sebab",
+          "sense_number": "4",
+          "sample_terms": [
+            {
+              "term": "~ timbang tara",
+              "defination": "(Udg) fasal yg dibuat dlm perjanjian utk membolehkan pihak yg terlibat merujuk kpd penyelesaian timbang tara."
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "terkenalnya nama Raden Awang bukan ~  kuat"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faset"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fasét)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "permukaan yg diasah rata (pd permata atau kaca)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "segi,  sudut (drpd sesuatu perkara).",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasid"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "rosak, binasa",
+          "sense_number": "1"
+        },
+        {
+          "definition": "batil (tidak sah)",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "walaupun kandungan itu  hasil drpd nikah ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasih"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "lancar dan baik sebutannya (ketika bercakap-cakap), petah",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ lidah",
+              "defination": "= berlidah ~ lancar dan mudah bercakap, pandai berkata- kata"
+            }
+          ]
+        },
+        {
+          "definition": "lancar dan baik sebutannya (apabila bertutur dlm sesuatu  bahasa lain), petah",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "~ berbahasa Perancis"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfasihkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan fasih (berkata-kata atau bertutur dlm  sesuatu bahasa), memetahkan"
+          }
+        ]
+      },
+      {
+        "subterm": "kefasihan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal fasih, kepetahan",
+            "sample_sentences": [
+              {
+                "sentence": "~nya bertutur dlm bahasa  Melayu membanggakan kami"
+              },
+              {
+                "sentence": "~ berkata-kata."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fasik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasilitator"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "orang yg membimbing (memandu) sesuatu program  pembelajaran dan pengajaran",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "guru harus berperanan sbg ~  supaya pelajar dapat dipimpin utk menghasilkan sesebuah  karangan yg baik."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasilitet"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fasilitét) IB kemudahan (utk mengerjakan sesuatu dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasiq"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tidak mempedulikan perintah Allah",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "golongan yg ~"
+            }
+          ]
+        },
+        {
+          "definition": "berdosa besar, buruk (jahat) perangai",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "jangan gila hendak  membuat kerja yg ~ itu"
+            }
+          ]
+        },
+        {
+          "definition": "orang yg berdosa besar (buruk  kelakuan, jahat)",
+          "sense_number": "3"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfasiqkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menganggap (mengira, mengatakan, dll) fasiq"
+          }
+        ]
+      },
+      {
+        "subterm": "kefasiqan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal fasiq, kejahatan, kegilaan",
+            "sample_sentences": [
+              {
+                "sentence": "hijrah drpd  kemiskinan, kemungkaran, dan ~ kpd ketaatan, kemakrufan, dan  kesolehan ."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fasis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penganut faham nasional yg didasarkan pd pemerintahan yg  bertindak atas kekuasaan drpd hak-hak demokratik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fasisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sistem (pandangan) politik puak pelampau yg berhaluan kanan  yg bersifat diktator (spt yg kelihatan di Itali buat pertama kali  antara 1922 hingga 1943).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatal"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "celaka, untung malang (kemalangan) yg tidak dapat dielakkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatalis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "orang yg berserah atau bergantung sepenuhnya pd nasib.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatalisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kepercayaan bahawa perjalanan hidup manusia itu ditentukan  oleh nasib dan di luar kawalan manusia",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kejujuran Moleire  terhadap  pembetulan  masyarakat  Perancis  ialah  dgn  membetulkan ~ dan anarkisme yg terdapat dlm masyarakat."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatalistik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cenderung, percaya atau berpegang kpd nasib",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "sbg khalifah  Allah, masyarakat Islam tidak boleh bersikap ~, sebaliknya harus  aktif, dinamik, kreatif dan produktif."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatamorgana"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sesuatu yg bersifat khayalan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sj logamaya.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatan"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cerdik, pandai.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatanah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bijaksana (salah satu sifat Rasulullah SAW yg wajib  dipercayai).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fathah"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fat.hah) Ar tanda bacaan huruf Arab yg menandakan bunyi /a/,  baris di atas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatimah;"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akar (kacip, kunci, selusuh) ~  sj tumbuhan (pokok), pokok  pinggang, tadah matahari,  Labisia pothoina; pokok ~  sj tumbuhan  (pokok), akar seru malam, bawal hutan,  Phyllagathis rotundifolia.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "selusuh) ~",
+              "defination": "akar (kacip, kunci, sj tumbuhan (pokok), pokok pinggang, tadah matahari, Labisia pothoina"
+            },
+            {
+              "term": "pokok ~",
+              "defination": "sj tumbuhan (pokok), akar seru malam, bawal hutan, Phyllagathis rotundifolia."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatir"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ark tidak beragi (roti).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatom"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "unit utk mengukur kedalaman sesuatu (spt laut, lombong dsb) yg  bersamaan dgn 1.83 meter (atau 6 kaki).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Fattah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ";  ya ~ alkulub  ya Pembuka segala hati (Allah).",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "ya ~ alkulub",
+              "defination": "ya Pembuka segala hati (Allah)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fatwa"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "keputusan tentang sesuatu hukum agama (yg belum pernah  diputuskan lagi) berdasarkan nas al-Quran, hadis, dan sumber  hukum lain, termasuk ijtihad oleh mufti (atau mereka yg  berwenang tentang keputusan hukum syarak)",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfatwa",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memberikan (mengeluarkan) fatwa",
+            "sample_sentences": [
+              {
+                "sentence": "pemimpin yg jahil  itupun ~lah dgn tiada berilmu pengetahuan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memfatwakan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memberikan fatwa."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "faul"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perbuatan, tindakan dsb yg melanggar sesuatu peraturan dlm  permainan atau sukan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "setiap ~ yg dilakukan oleh pemain akan  dicatatkan oleh pengadil"
+            },
+            {
+              "sentence": "pemain itu telah melakukan banyak ~"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "2.",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "batal kerana   tidak mematuhi peraturan dlm permainan atau  sukan   (bkn pukulan, dll)",
+            "sample_terms": [
+              {
+                "term": "pukulan ~",
+                "defination": "pukulan yg menyalahi peraturan sukan atau permainan spt badminton, tae kwan do dsb."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fauna"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "seluruh binatang yg hidup di sesuatu daerah tertentu",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "hutan  lembap tropika mengandungi setengah drpd hidupan liar, flora,  dan ~ di dunia ini."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "faundri"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Kej) tempat logam atau kaca dileburkan dan dijadikan benda yg  mempunyai bentuk tertentu",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ besi."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FBI"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  Federal Bureau of Investigation  (sebuah agensi pengadilan di  Amerika Syarikat yg bertanggungjawab dgn penyiasatan kes  jenayah).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Fe"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "simbol kimia bagi ferum.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Feb"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Februari.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Februari"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fébruari) bulan kedua dlm tahun Masihi yg biasanya  mengandungi 28 hari (dlm tahun lompat ada 29 hari).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "federal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féderal) IB yg bersekutu (negeri-negeri dll)",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "kaum ~",
+              "defination": "orang yg menganut (menghendaki) faham negara yg berbentuk persekutuan"
+            },
+            {
+              "term": "negara ~",
+              "defination": "negara yg dibentuk drpd negeri- negeri yg bersekutu."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "federasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féderasi) IB",
+          "sense_number": "1"
+        },
+        {
+          "definition": "gabungan badan-badan perhimpunan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "persekutuan (negeri-negeri).",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FELCRA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(félcra) akronim bagi  Federal Land Consolidation and  Rehabilitation Authority  (Lembaga Penyatuan dan Pemulihan  Tanah Persekutuan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FELDA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(félda) akronim bagi  Federal Land Development Authority   (Lembaga Kemajuan Tanah Persekutuan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feldspar"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féldspar) batu berhablur yg berwarna putih atau merah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feloni"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féloni) (Udg) jenayah yg sangat berat di sisi undang-undang, spt  membunuh, merogol, merompak dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "felt"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(félt) sj fabrik yg agak tebal dan kuat, diperbuat drpd bulu biri-biri  dsb yg dimampatkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feminin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féminin)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "berkaitan dgn ciri-ciri wanita atau kewanitaan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "tugas-tugas seumpama itu amat sesuai dgn sifat mereka yg lemah  lembut dan ~"
+            }
+          ]
+        },
+        {
+          "definition": "(Lin) berkaitan dgn kata yg memiliki ciri yg  dikaitkan dgn keperempuanan.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feminis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féminis) penyokong feminisme.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feminisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féminisme) gerakan atau faham yg menuntut persamaan hak  wanita spt yg dinikmati oleh kaum lelaki.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "femur"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fémur) (Bio) tulang yg paling panjang dan paling besar di dlm  tubuh, yg bersendi dgn lutut di bawah dan pelvis di atas, tulang  paha.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feng syui"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(feng sui) seni (dlm tradisi masyarakat Cina) menentukan  kedudukan dan reka bentuk sesebuah kubur, bilik, bangunan dsb  agar dapat membawa tuah kpd penghuninya dsb",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "sbg seorang yg  pakar dlm bidang ~, perkara pertama yg dilakukannya adalah  meninjau persekitaran luar dan dalam hotel tersebut"
+            },
+            {
+              "sentence": "mengikut  amalan ~, pintu masuk apa-apa bangunan pun tidak elok  menghadap ke hospital."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fenobarbiton"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fénobarbiton) (Ubat) sj ubat penenang yg digunakan utk  merawat epilepsi dan penyakit sukar tidur.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fenol"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fénol) (Kim)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kumpulan sebatian organik aromatik yg  mempunyai satu atau lebih kumpulan hidroksil",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sebatian  organik aromatik, berbentuk hablur putih, dan digunakan utk  membuat minyak wangi, pencelup, dll.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fenologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fénologi) kajian tentang sesuatu fenomena pd organisma  berhubung dgn faktor iklim dan faktor lain, mis perpindahan  burung disebabkan oleh faktor iklim, dan pembungaan yg berlaku  pd masa tertentu dlm setahun atau sehari.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fenomena"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fénoména)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sesuatu kenyataan atau kejadian yg dapat  diperhatikan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ alam semula jadi"
+            },
+            {
+              "sentence": "~ sejarah"
+            }
+          ]
+        },
+        {
+          "definition": "sesuatu kenyataan  atau kejadian yg dapat diberikan dan dijelaskan secara saintifik.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fenomenon"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fénoménon)  *fenomena* .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fenotip"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fénotip) ciri yg kelihatan pd sesuatu organisma, yg terhasil drpd  saling tindakan antara gen organisma dgn sekitaran.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feret"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(férét) sj binatang kecil seakan-akan memerang yg dipelihara utk  membunuh tikus, menghalau arnab dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feri"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féri) sj bot atau kapal utk mengangkut penumpang, kenderaan, dll  menyeberangi sungai, selat, dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fermentasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(ferméntasi) penapaian",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "gas yg dikeluarkan akibat tindak  balas   ~  ."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fermi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) unit ukuran panjang yg bersamaan dgn 10 -15 meter, digunakan  utk mengukur jarak (dlm bidang fizik nuklear atau fizik atom).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feromon"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féromon) (Bio)   bahan spt hormon yg dirembeskan oleh haiwan  tertentu, yg mempengaruhi kelakuan haiwan lain dlm spesies yg  sama.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ferum"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(férum) (Kim)   unsur logam yg digunakan utk membuat keluli,  besi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ferus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(férus) (Kim) berkaitan dgn atau mengandungi besi",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ oksida."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "festival"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féstival)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kegiatan berupa kempen (promosi, pertandingan,  dll) secara bersiri, biasanya secara tahunan, dgn konsep dan tujuan  yg tersendiri, pesta",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "F~ Filem Malaysia ke-11"
+            }
+          ]
+        },
+        {
+          "definition": "perayaan  keagamaan (kebudayaan dsb) sesuatu kaum sempena menyambut  sesuatu peristiwa dsb, pesta",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "F~ Kuih Bulan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fesyen"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fésyen) gaya pakaian, kosmetik, tingkah laku, dll, (terutamanya  yg terbaru) yg menjadi kegemaran ramai",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "berbagai-bagai ~  rambut dapat kita lihat hari ini"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfesyen",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menunjukkan atau mengikut sesuatu fesyen (dlm cara  berpakaian dll)",
+            "sample_sentences": [
+              {
+                "sentence": "spt gadis-gadis lain, Rosnani gemar ~"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memfesyenkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membuat atau membentuk mengikut fesyen",
+            "sample_sentences": [
+              {
+                "sentence": "jangan sekali ~ rambut yg tidak sesuai dgn raut wajah, umur, atau  tempat."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fetisy"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fétisy) (Psi)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "objek yg sangat merangsang keinginan atau  keghairahan nafsu syahwat seseorang",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sesuatu, mis gambar  seseorang yg dipuja, dan barang tertentu, yg boleh menimbulkan  kegilaan atau perasaan yg tidak rasional pd seseorang.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fetisyisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fétisyisme) (Psi)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kesukaan atau kegemaran yg sangat kuat  terhadap sesuatu objek atau aktiviti yg dapat merangsang  keghairahan nafsu syahwat",
+          "sense_number": "1"
+        },
+        {
+          "definition": "pemujaan sesuatu objek spt kasut,  baju dan rambut, yg melambangkan seseorang yg dikasihi.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fetor"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fétor),  *fetur*  (fétur) (Portugis) sl kepala perwakilan syarikat  perdagangan,  orang yg ketiga  drpd perwakilan syarikat  perdagangan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fetus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fétus) (Bio) anak haiwan viviparus (haiwan yg melahirkan anak)  yg belum dilahirkan, iaitu selepas peringkat embrio (pd manusia  anak itu berumur antara tujuh minggu selepas persenyawaan  sehingga saat kelahiran).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feudal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féudal) berasaskan (bersifat, berkaitan dgn) feudalisme",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "kefeudalan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "keadaan feudalisme",
+            "sample_sentences": [
+              {
+                "sentence": "sifat ~ Tikus Rahmat semalam  jelas semasa dia menjadi pemimpin."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "feudalisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féudalisme)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sistem kemasyarakatan yg dikuasai oleh  kaum bangsawan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sistem pembahagian tanah kpd kaum  bangsawan di Eropah pd zaman dahulu (dgn kaum petani yg  mengusahakan tanah diwajibkan memberikan khidmat kpd kaum  bangsawan yg menjadi tuan punya tanah).",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "feudalistik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(féudalistik) berasaskan (bercorak, bersifat) feudalisme,  feudal",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "unsur-unsur budaya ~ harus ditinggalkan, termasuk  pendewaan seseorang tokoh."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Udg) bayaran yg dikenakan bagi sesuatu perkhidmatan atau nasihat  profesional, spt khidmat guaman, perancangan dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fai) huruf ke-21 abjad Yunani yg ditulis dgn simbol   ,   .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fibril"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "struktur bebenang halus yg terdapat pd gentian otot",
+          "sense_number": "1"
+        },
+        {
+          "definition": "serabut akar yg paling halus.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fibrin"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "protein tak larut yg terbentuk drpd fibrinogen semasa  penggumpalan darah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fibrinogen"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj protein globulin yg larut di dlm darah, bertukar  menjadi fibrin semasa proses penggumpalan darah oleh tindakan  enzim trombin.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fibroid"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj ketumbuhan yg tidak mengakibatkan barah (benigna).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fibrosis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pembentukan tisu berserat pd sesuatu struktur atau organ  akibat kecederaan, inflamasi dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fibula"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tulang betis yg terletak di sebelah luar (tulang) tibia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FIDA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  Federal Industrial Development Authority  (Lembaga Pembangunan Perindustrian Persekutuan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fidah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sl perak.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fidyah"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "denda sebab tidak mengerjakan sesuatu fardu",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ utk puasa"
+            }
+          ]
+        },
+        {
+          "definition": "denda atau ganti rugi yg mesti dibayar kerana melukai atau  membunuh orang, diat.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fidzah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "   *fidah* .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FIFA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi   Federation of International Football Associations   (Persekutuan Bola Sepak Antarabangsa).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "figura"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perwakilan (representasi) (terutamanya bentuk manusia) dlm  lukisan atau ukiran",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ini dilambangkan oleh ~ yg bersendirian  pulang, memikul sebuah bakul."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "figuratif"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "menunjukkan makna (perkataan, rangkai kata, dsb) yg lebih  abstrak atau imaginatif drpd makna biasanya, bersifat kiasan atau  lambang",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "sejauh mana keberhasilan seseorang penulis skrip itu  mengolah dialognya sbg bahasa kreatif yg sifatnya imaginatif,  dan ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fiil"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perbuatan, kerja",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "kata ~",
+              "defination": "ark perbuatan"
+            }
+          ]
+        },
+        {
+          "definition": "kelakuan, perangai",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "Sultan Mahmud terlalu baik ~nya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fikir"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ingatan, angan-angan, akal",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "daya ~",
+              "defination": "daya atau keupayaan (utk) berfikir"
+            },
+            {
+              "term": "~ sebelit",
+              "defination": "= kurang ~ tidak ingat-ingat (dipertimbangkan baik-baik)"
+            },
+            {
+              "term": "habis ~",
+              "defination": "tak tidak mengerti (hujung pangkalnya maka jadi begitu)"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "~ itu pelita hati"
+            },
+            {
+              "sentence": "ahli ~ ahli falsafah"
+            }
+          ]
+        },
+        {
+          "definition": "anggapan,  pendapat, sangka, kira",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "~ku",
+              "defination": "sangkaku, pd sangkaanku"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "pd ~nya, tidak akan kita datang"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfikir",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menggunakan akal (utk menyelesaikan sesuatu dsb),  mempertimbangkan (dlm ingatan)",
+            "sample_terms": [
+              {
+                "term": "~ panjang",
+                "defination": "mempertimbangkan baik-baik"
+              }
+            ],
+            "sample_sentences": [
+              {
+                "sentence": "ia ~ bahawa wang itu lebih  berharga drpd nyawanya"
+              },
+              {
+                "sentence": "ia pun ~ lalu berkata"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "berfikir-fikir",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berfikir dgn mengambil kira berbagai-bagai faktor  dgn agak lama, mis utk mendapatkan sesuatu jawaban, kepastian  dsb",
+            "sample_sentences": [
+              {
+                "sentence": "Mastura mencoret sesuatu di kertas sambil ~ siapa tokoh  agama yg harus dihubunginya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "berfikirkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berfikir mengenai sesuatu"
+          }
+        ]
+      },
+      {
+        "subterm": "memikir",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berfikir mengenai sesuatu, mengingati, merenung  sesuatu",
+            "sample_sentences": [
+              {
+                "sentence": "ia kelihatan mengerutkan kening seolah-olah ~ sesuatu"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "menyangka, menganggap",
+            "sample_sentences": [
+              {
+                "sentence": "apa yg kau fikir tidak aku tahu  persoalannya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memikiri",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memikir"
+          }
+        ]
+      },
+      {
+        "subterm": "memikirkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menggunakan akal (utk menyelesaikan sesuatu),  merenungkan, mempertimbangkan (dlm fikiran)",
+            "sample_sentences": [
+              {
+                "sentence": "Mariam berjanji  akan ~ pinangan orang itu"
+              },
+              {
+                "sentence": "mereka yg bertanggungjawab tentang  soal pendidikan masyarakat mestilah ~ dua perkara ini"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "mengenangkan",
+            "sample_sentences": [
+              {
+                "sentence": "aku banyak ~ masa depanku"
+              }
+            ]
+          },
+          {
+            "sense": 3,
+            "defination": "mengendahkan,  mempedulikan, memandang penting",
+            "sample_sentences": [
+              {
+                "sentence": "kalau jadi ia berkahwin dgn  gadis itu, akan bererti bahawa ia tidak ~ celaan orang"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memikir-mikirkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memikirkan sesuatu perkara dgn mengambil  kira berbagai-bagai faktor dgn agak lama, mis utk mendapatkan  sesuatu jawaban, kepastian dsb",
+            "sample_sentences": [
+              {
+                "sentence": "sedang aku ~ penyelesaian  masalah itu, timbul pula satu lagi masalah lain"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "terfikir",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "teringat, termasuk akal, tersangka",
+            "sample_sentences": [
+              {
+                "sentence": "tidak ~ pd diriku  kejadian spt ini akan menimpanya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "fikiran",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "daya berfikir, akal, ingatan",
+            "sample_terms": [
+              {
+                "term": "hilang ~",
+                "defination": "hilang akal"
+              },
+              {
+                "term": "tajam) ~",
+                "defination": "kurang (panjang, kurang (panjang, tajam) akal"
+              },
+              {
+                "term": "sakit ~",
+                "defination": "gila"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "hasil pemikiran, pendapat, pertimbangan akal, upaya,  muslihat",
+            "sample_terms": [
+              {
+                "term": "mendapat ~",
+                "defination": "mendapat muslihat"
+              }
+            ],
+            "sample_sentences": [
+              {
+                "sentence": "itu bukan ~nya sendiri"
+              },
+              {
+                "sentence": "apa ~mu sekarang ini, kita  sudah kena tipu"
+              }
+            ]
+          },
+          {
+            "sense": 3,
+            "defination": "niat, cita-cita,  angan-angan",
+            "sample_sentences": [
+              {
+                "sentence": "tidak ada ~ hendak bekerja"
+              }
+            ]
+          },
+          {
+            "sense": 4,
+            "defination": "perhatian, minat",
+            "sample_terms": [
+              {
+                "term": "menaruh ~",
+                "defination": "menaruh perhatian"
+              }
+            ],
+            "sample_sentences": [
+              {
+                "sentence": "sangat sedikit ~nya pd pelajaran"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "sefikiran",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "sependapat, sefaham"
+          }
+        ]
+      },
+      {
+        "subterm": "berfikiran",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mempunyai fikiran (akal dll)"
+          }
+        ]
+      },
+      {
+        "subterm": "pemikiran",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal berfikir (memikir)",
+            "sample_terms": [
+              {
+                "term": "~ lateral",
+                "defination": "cara menyelesaikan masalah dgn menggunakan daya imaginasi (bukan dgn menggunakan logik atau cara-cara pemikiran yg biasa) sehingga dapat menghasilkan pelbagai pendekatan yg kelihatan luar biasa (kadang-kadang agak gila-gila sedikit) tetapi berkesan"
+              }
+            ],
+            "sample_sentences": [
+              {
+                "sentence": "bahasa Melayu sejak lama  telah berkembang sbg alat perkembangan ~ bangsa Melayu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemikir",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "orang yg berfikir, ahli fikir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fikologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cabang botani yg berkaitan dgn kajian tentang alga.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fikrah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "daya berfikir, pemikiran",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "hubungan ~nya dgn realiti sejarah  sosial dan politik."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fiksyen"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "karya sastera yg dicipta drpd imaginasi spt novel dan cerita  pendek, cereka",
+          "sense_number": "1"
+        },
+        {
+          "definition": "cerita yg diada-adakan",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfiksyenkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan fiksyen, menjadikan hasil imaginasi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "filamen"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tangkai stamen yg mempunyai cepu debunga",
+          "sense_number": "1"
+        },
+        {
+          "definition": "dawai halus  (biasanya tungsten) dlm mentol lampu elektrik.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filantropi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "rasa kasih sayang terhadap manusia, kedermawanan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filaria"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj cacing parasit drpd famili Filariidae   yg hidup di dlm  darah dan tisu haiwan vertebrat yg mengakibatkan penyakit  filariasis, biasanya disebarkan oleh serangga tertentu spt nyamuk  dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filariasis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj penyakit yg menjejaskan sistem limfa akibat serangan  cacing filaria.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filateli"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kegemaran mengumpul dan mengkaji setem (pos).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filem"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "1.",
+        "definations": [
+          {
+            "sense": 2,
+            "defination": "gambar bergerak yg ditayangkan pd  layar, biasanya di pawagam, wayang gambar",
+            "sample_terms": [
+              {
+                "term": "~ bicara",
+                "defination": "wayang bersuara (wayang gambar yg pelakon- pelakonnya berkata-kata)"
+              },
+              {
+                "term": "~ berwarna",
+                "defination": "wayang gambar dlm warna- warni"
+              },
+              {
+                "term": "~ bisu",
+                "defination": "wayang gambar yg pelakon-pelakonnya tidak berkata-kata tetapi hanya beraksi"
+              },
+              {
+                "term": "~ dokumentari",
+                "defination": "filem yg memaparkan kisah sebenar tentang sesuatu perkara (peristiwa, aktiviti dsb) tertentu"
+              },
+              {
+                "term": "~ lucah",
+                "defination": "filem yg banyak menayangkan adegan seks"
+              }
+            ],
+            "sample_sentences": [
+              {
+                "sentence": "mereka selalu  berbicara tentang cerita ~"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memfilemkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan filem, membuat cerita dlm bentuk  *filem*",
+            "sample_sentences": [
+              {
+                "sentence": "syarikat perfileman itu akan ~ kisah hidup P. Ramlee"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "perfileman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "(segala hal) mengenai filem (wayang gambar)",
+            "sample_sentences": [
+              {
+                "sentence": "perusahaan ~ itu dibiayai oleh orang Jepun"
+              },
+              {
+                "sentence": "masalah ~."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "filet"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(filé) potongan atau kepingan isi ikan, atau daging (lembu, ayam  dsb) yg tidak bertulang",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ ikan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filharmonik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "berkaitan dgn persembahan, penghayatan dsb orkestra,  muzik dsb",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "dewan ~"
+            },
+            {
+              "sentence": "orkestra ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fil marsyal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pegawai yg berpangkat tertinggi dlm angkatan tentera British  dan beberapa angkatan tentera negara lain.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filogeni"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(filogéni) (Lin) kajian tentang sejarah dan perkembangan bahasa  berdasarkan beberapa tahap.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian ke atas bahan-bahan bertulis (biasanya karya sastera)  dan penentuan kebenaran atau ketulenan (keaslian) bentuknya dan  maknanya",
+          "sense_number": "1"
+        },
+        {
+          "definition": "istilah  lama  bagi  linguistik  sejarah  dan  perbandingan, terutamanya yg berdasarkan bahan tulisan dan  kesusasteraan.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filsafat"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "*falsafah.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filsuf"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ahli fikir, ahli falsafah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "filum"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kategori utama dlm pengelasan haiwan dan tumbuhan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FIMA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  Food Industries of Malaysia  (Industri Makanan  Malaysia).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "finale"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(finalé) bahagian terakhir sesebuah lagu, muzik, lakonan dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "finalis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bp peserta dlm peringkat akhir sesuatu pertandingan, peserta  akhir",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "dlm acara perseorangan lelaki, bekas juara dan ~ 1997  tersungkur awal."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "finansul"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bp perihal wang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fiord"
+    ],
+    "origin": [
+      "(Geog)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "teluk yg kecil, sempit dan panjang serta bertebing tinggi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fiqah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  ilmu ~  pengetahuan tentang hukum dlm agama Islam.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= ilmu ~",
+              "defination": "pengetahuan tentang hukum dlm agama Islam."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fir"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj pokok tirus yg daunnya spt jarum,  Abies spp.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "firajullah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hiburan Allah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "firasat"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  ilmu ~  pengetahuan mengenai tanda-tanda pd muka (badan  dll) utk mengetahui kelakuan atau nasib orang:  maka diketahui  oleh sultan dgn ilmu ~ baginda bahawa budak itu keturunan raja- raja;",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= ilmu ~",
+              "defination": "pengetahuan mengenai tanda-tanda pd muka (badan dll) utk mengetahui kelakuan atau nasib orang"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "maka diketahui  oleh sultan dgn ilmu ~ baginda bahawa budak itu keturunan raja- raja"
+            }
+          ]
+        },
+        {
+          "definition": "perasaan hati bahawa akan terjadi sesuatu sesudah melihat  tanda tertentu",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "saya mendapat ~ bahawa ia akan mendapat  kemalangan"
+            }
+          ]
+        },
+        {
+          "definition": "tanda-tanda pd muka (badan dll) yg dapat  menggambarkan kelakuan orang",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "menurut ~nya, ia orang yg  tinggi hati"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfirasat",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berasa sesuatu akan terjadi berdasarkan tanda  tertentu yg ada",
+            "sample_sentences": [
+              {
+                "sentence": "aku ~ bahawa dia akan dikenakan oleh ibu  mentuanya"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "meramal atau menduga bahawa sesuatu akan terjadi  berdasarkan tanda tertentu yg ada",
+            "sample_sentences": [
+              {
+                "sentence": "kawan pasangannya harus  pandai ~."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "firaun"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "raja Mesir (pd zaman purbakala).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "firdaus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "syurga kedua",
+          "sense_number": "1"
+        },
+        {
+          "definition": "taman kesenangan (tempat Adam dan Hawa).",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "firdausi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sl spt taman firdaus (sangat indah).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "firma"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "syarikat perniagaan atau perusahaan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "firman"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "amaran, kata perintah (terutamanya Tuhan)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ Allah kita  ingatkan"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfirman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "bersabda, bertitah memberi amaran",
+            "sample_sentences": [
+              {
+                "sentence": "Tuhan telah ~  “Berdoalah kamu kepada-Ku, nescaya Aku istijabkan.”"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "difirmankan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "diberi amaran, disabdakan, dititahkan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "firus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  batu ~  sj batu permata yg warnanya kebiru-biruan.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= batu ~",
+              "defination": "sj batu permata yg warnanya kebiru-biruan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fisiognomi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "roman muka yg dapat menggambarkan kelakuan atau  keperibadian  seseorang",
+          "sense_number": "1"
+        },
+        {
+          "definition": "seni  menilai  kelakuan  atau  keperibadian seseorang drpd roman mukanya.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fisiologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cabang ilmu sains bkn fungsi organisma",
+          "sense_number": "1"
+        },
+        {
+          "definition": "proses dan fungsi  keseluruhan atau sebahagian drpd sesuatu organisma",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "perlu juga  disebutkan tentang kajian beliau berkenaan dgn ~ mata dan  masalah pelihatan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fisioterapi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fisiotérapi) rawatan terhadap seseorang yg mengalami  kelumpuhan atau gangguan saraf (otot) secara senaman, urut, atau  dgn menggunakan cahaya, haba, dll.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fiskal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "1.",
+        "definations": [
+          {
+            "sense": 2,
+            "defination": "bkn kewangan  atau hasil pendapatan kerajaan (spt cukai dll)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fitnah"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tuduhan (khabar, kisah, dll) yg diada-adakan (dibuat-buat) utk  memburukkan atau membencanakan seseorang dll",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ia bercerai  kerana ~ orang"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfitnah, memfitnahkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membuat fitnah terhadap, mengada- adakan sesuatu utk memburuk-burukkan atau membencanakan  sesuatu pihak",
+            "sample_sentences": [
+              {
+                "sentence": "wartawan itu bertanggungjawab terhadap berita  yg ~ dan memburukkan kerajaan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "fitnah-memfitnah",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "saling memfitnah",
+            "sample_sentences": [
+              {
+                "sentence": "~ dlm masyarakat yg akan  membawa kpd porak-peranda"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemfitnahan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal atau perbuatan memfitnah"
+          }
+        ]
+      },
+      {
+        "subterm": "pemfitnah",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "orang (pihak) yg membuat fitnah",
+            "sample_sentences": [
+              {
+                "sentence": "orang yg mengaku  beragama Islam boleh diperangi kalau mereka menjadi ~, munafik  dan zindik kerana mereka telah menentang Islam sendiri."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fito"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "-  awalan asing  berkaitan dgn atau menunjukkan tumbuhan, mis  fitopatologi  dan  fitogenesis.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitoekologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fitoékologi) cabang ekologi yg berkaitan dgn hubungan  antara tumbuh-tumbuhan dgn persekitarannya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitogenesis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fitogénésis) cabang botani yg berkaitan dgn asal usul dan  evolusi tumbuh-tumbuhan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitogeografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fitogéografi) kajian tentang taburan tumbuh-tumbuhan dr  segi geografi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitokimia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cabang kimia yg berkaitan dgn tumbuhan-tumbuhan,  termasuklah komposisi dan proses kimianya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitopatologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian tentang penyakit tumbuh-tumbuhan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitososiologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian tentang komuniti tumbuh-tumbuhan, termasuk asal  usul dan perkembangannya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitotoksin"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "toksin yg diperoleh drpd tumbuhan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bahan yg boleh  merosakkan atau memudaratkan tumbuhan, terutamanya yg  dihasilkan oleh parasit.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitrah"
+    ],
+    "origin": [
+      "I"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  zakat ~   Ar zakat (berupa beras, wang, dll) yg diwajibkan ke  atas setiap umat Islam menyumbangkannya dlm bulan puasa  (sebelum 1 Syawal);",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= zakat ~",
+              "defination": "Ar zakat (berupa beras, wang, dll) yg diwajibkan ke atas setiap umat Islam menyumbangkannya dlm bulan puasa (sebelum 1 Syawal)"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfitrah",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membayar (mengeluarkan) fitrah"
+          }
+        ]
+      },
+      {
+        "subterm": "memfitrahkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mengeluarkan fitrah utk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fitrah II, fitrat"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tabii, bakat, pembawaan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "memang ~ manusia untuk  berkasih sayang antara satu sama lain, terutamanya pd ahli  keluarga sendiri"
+            }
+          ]
+        },
+        {
+          "definition": "perasaan keagamaan.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitratullah"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kejadian yg termeterai dlm ketetapan Allah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitri"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(yg) berkaitan dgn fitrah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fitur"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ciri (bentuk, sifat) yg tertentu",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kita tidak peka kpd ~ alam  kebendaan ini."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fius"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "peranti utk menyekat arus elektrik yg mengalir melalui sesuatu  litar apabila arus melebihi nilai tertentu",
+          "sense_number": "1"
+        },
+        {
+          "definition": "peranti mekanikal atau  elektronik utk mencetuskan sesuatu letupan.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fiuslaj"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Kej) badan kapal terbang, roket, peluru berpandu dsb .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fizik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cabang ilmu sains yg mengkaji sifat-sifat jirim dan tenaga (spt haba,  cahaya, bunyi, graviti, magnetisme) dan perkaitan antara semua  unsur ini.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fizikal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bkn badan, jasmani",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "latihan ~"
+            }
+          ]
+        },
+        {
+          "definition": "bkn kebendaan atau keadaan  alam semula jadi",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "geografi ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flaks"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tumbuhan herba atau pokok renik drpd genus  Linum  yg ditanam  utk mendapatkan biji dan gentiannya yg dijadikan benang dan  ditenun menjadi kain linen.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flamingo"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj burung tropika drpd famili Phoenicopteridae, berkaki kurus  panjang, berparuh lengkung, berleher panjang dan berbulu merah  jambu, biasanya hidup di kawasan berair.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flanel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(pakaian drpd) kain bulu yg ringan dan lembut",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "aku memakai ~  putih dan pergi ke tamannya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flanelet"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(flanélét) (Tks) kain flanel tiruan yg diperbuat drpd kapas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flebitis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(flébitis) (Ubat) radang pd vena.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fleksi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fléksi) (Lin)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "perubahan bentuk kata mengikut perbezaan waktu,  jantina, jumlah, dsb, spt yg berlaku pd bahasa Inggeris (mis  try   dan  tried )",
+          "sense_number": "1"
+        },
+        {
+          "definition": "(proses) penambahan imbuhan pd kata akar atau  dasar.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fleksibel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fléksibel)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "boleh diubah atau disesuaikan (dgn mudah)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ini  merupakan suatu proses yg ~"
+            }
+          ]
+        },
+        {
+          "definition": "mudah berubah (sikap,  keputusan, dll) mengikut keadaan baru dll, luwes",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "pemimpin yg  baik haruslah mempunyai nilai yg ~ dlm dirinya, iaitu sanggup  menyesuaikan diri dgn perubahan keadaan."
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "kefleksibelan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "keadaan fleksibel, keluwesan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fleksibiliti"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fléksibiliti)  perihal  (keadaan  atau  sifat)  fleksibel,  kefleksibelan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "keadaan itu bukan sahaja menggambarkan  ketiadaan ~ dlm pelaksanaan projek."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flo"
+    ],
+    "origin": [
+      "(Geog)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kepingan ais yg berapung di permukaan laut dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "floem"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tisu tumbuhan yg berfungsi mengangkut makanan yg  dihasilkan oleh tumbuhan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flora"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "keseluruhan tumbuh-tumbuhan yg terdapat di sesuatu daerah  atau pd sesuatu masa.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "floret"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(florét) sj pedang penusuk yg dipakai dlm permainan anggar.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "florin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bekas wang logam Inggeris yg bernilai dua syiling.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flos"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj benang yg berlilin utk membersihkan celah-celah gigi",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ gigi."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flotila"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kumpulan kecil kapal",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kumpulan kapal yg terdiri drpd kapal  yg kecil, terutamanya kapal perang.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flu"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bp   kep influenza, demam selesema.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fluorida"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sebatian yg mengandungi fluorin dgn unsur lain  (dicampurkan dgn ubat gigi untuk mencegah karies gigi)",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "pemfluoridaan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "proses memasukkan fluorida (ke dlm bekalan air  dll)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fluorin"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gas berwarna kuning pucat, yg menyerupai klorin, berbau  sengit, dan beracun.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "flut"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj seruling yg diperbuat drpd logam, kayu, dsb dlm bentuk tiub  panjang dan berlubang-lubang di tepinya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FMC"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  Federation of Malaya Certificate of Education  (Sijil Pelajaran  Persekutuan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fobia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ketakutan yg amat sangat akan sesuatu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fokus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) titik tempat sinar (cahaya, haba, bunyi) bertumpu atau  tempat ia mencapah selepas pembalikan atau pembiasan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "tumpuan (perhatian, perbincangan, dsb)",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "ada parti politik dan  persatuan yg cuba memberi ~ kpd masalah ini"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfokus",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berpusat, tertumpu",
+            "sample_sentences": [
+              {
+                "sentence": "bahasa yg kompleks yg kelihatan ~  pd isu atau tema semasa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memfokuskan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan (sinar cahaya, haba, bunyi)  bertumpu pd satu titik, menumpukan",
+            "sample_sentences": [
+              {
+                "sentence": "apabila bahagian depan  mata terlalu bujur dan tidak bulat, cahaya tidak dapat difokuskan  ke bahagian belakang mata"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "memberikan tumpuan (perhatian  dsb) kpd, menumpukan perhatian kpd, menonjolkan",
+            "sample_sentences": [
+              {
+                "sentence": "drama  sebabak ini ~ saat-saat terakhir pemberontakannya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "terfokus",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "terarah pd suatu tujuan (sasaran, perhatian dsb),  tertumpu",
+            "sample_sentences": [
+              {
+                "sentence": "mataku ~ pd sehelai sapu tangan merah yg kini berada  di genggaman pengetua"
+              },
+              {
+                "sentence": "komitmen yg lebih ~ terhadap  penggunaan sumber"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemfokusan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perbuatan memfokuskan",
+            "sample_sentences": [
+              {
+                "sentence": "~ kpd sasaran ini  ditinggalkan kpd para pengkritik."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "folikel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(folikél)  *I*  kantung kecil (rongga) yg sempit pd tubuh yg  mempunyai  fungsi  perkumuhan,  perkembangan,  atau  perlindungan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ rambut."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "folikel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(folikél)  *II*  buah kering berbiji banyak yg pecah pd satu sisi  bijinya utk melepaskan biji.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "folio"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Cetak)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sukatan besar buku (satu lembar kertas cetak yg dilipat  dua sehingga mempunyai empat muka)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "lembar yg terdiri drpd  muka kiri dan kanan yg mempunyai satu nombor",
+          "sense_number": "2"
+        },
+        {
+          "definition": "nombor  halaman yg tercetak.",
+          "sense_number": "3"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FOMCA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  The Federation of Malaysian Consumer  Association  (Gabungan Persatuan Pengguna Malaysia).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fomen"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fomén) pekerja kanan yg mengawasi pekerja-pekerja lain,  mandur.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fomes"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj cendawan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fon"
+    ],
+    "origin": [
+      "I"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kumpulan rupa bentuk set aksara yg terdiri drpd huruf pelbagai  rupa dan saiz yg boleh dicetak atau dipaparkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fon II;"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "~ telinga  a)   alat yg dilekapkan pd sebelah atau kedua-dua belah  telinga utk mendengar lagu, muzik dsb; b)   peranti (dgn satu  penerima) yg diselitkan pd telinga utk membantu pendengaran.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ telinga",
+              "defination": "a) alat yg dilekapkan pd sebelah atau kedua-dua belah telinga utk mendengar lagu, muzik dsb; b)   peranti (dgn satu  penerima) yg diselitkan pd telinga utk membantu pendengaran."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonem"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(foném) (Lin) unit bunyi yg terkecil yg boleh membezakan makna  kata.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonemik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fonémik) (Lin)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bkn fonem.",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kajian linguistik tentang  fonem.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonetik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fonétik) ilmu bahasa (linguistik) yg berkaitan dgn penyebutan  kata dan lambang yg menunjukkan sebutannya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin)  kaedah  mengajar  membaca  dgn  melatih  pelajar  menghubungkaitkan bunyi tertentu dgn lambang tertentu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sistem tulisan yg mewakili bunyi berdasarkan simbol tertentu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin) kajian tentang bunyi sebutan dlm sesuatu bahasa",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kata- kata drpd bahasa asing hendaklah disesuaikan dgn sistem ~  Melayu."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonometrik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fonométrik) (Lin) analisis dan huraian bahasa lisan yg  berdasarkan kaedah fonologi, fonetik dan statistik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonostilistik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin) cabang stilistik yg berkaitan dgn penyelidikan fungsi  pengungkapan bunyi, mis penggunaan onomatopeia dlm puisi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fonotaktik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin) kajian dan sistem penyusunan fonem dlm urutan bagi  sesuatu bahasa.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Foochow"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "suku kaum Cina yg berasal dr daerah Foochow dan Fukien,  China dan tinggal di merata tempat di dunia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "forensik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(forénsik) bkn pengetahuan perubatan yg diperlukan dlm  pengadilan (mis, utk menentukan punca sesuatu kematian).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "menurut peraturan (bentuk, ciri-ciri, cara, dsb) tertentu (yg sudah  diterima atau yg dianggap wajar dsb), menurut aturan, menurut  adat kebiasaan, rasmi",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "berpakaian ~"
+            },
+            {
+              "sentence": "mengajar nahu secara ~"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memformalkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan formal"
+          }
+        ]
+      },
+      {
+        "subterm": "keformalan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal (keadaan, sifat dsb) formal",
+            "sample_sentences": [
+              {
+                "sentence": "laras ialah  penggunaan bahasa yg ditentukan oleh beberapa faktor sosial,  antaranya ialah taraf ~ situasi sewaktu bahasa digunakan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemformalan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perbuatan (proses) memformalkan sesuatu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "formaldehid"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gas beracun, tidak berwarna, berbau sengit,  digunakan sbg pengawet dlm sintesis kimia dan dlm pembuatan  resin sintetik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formalin"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "larutan berair yg terdiri drpd 37% - 50% formaldehid, yg  digunakan sbg bahan pengawet",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "bau ~ yg tengik itu tidak lagi  mengganggu deria kelompok yg sedang membongkok rapat ke  abdomen mayat tersebut."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formalis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "individu atau golongan yg patuh kpd ketentuan (peraturan dll)  yg ditetapkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formalisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kepatuhan (sifat patuh) kpd ketentuan dan peraturan yg  ditetapkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formalistik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "terlalu berpegang kpd bentuk (ketentuan dsb) yg telah  ditetapkan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "pendekatan ~"
+            },
+            {
+              "sentence": "tinjauan ~ ."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formaliti"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tindakan (langkah dsb) yg perlu dipatuhi mengikut peraturan  (kelaziman) yg telah ditetapkan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "borang permohonan itu  hendaklah diserahkan kpd majikan sbg suatu ~ bagi setiap  pemohon pekerjaan baru."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "susunan (sekumpulan orang atau benda) dgn bentuk tertentu  sambil melakukan pergerakan",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ penerbangan",
+              "defination": "corak atau pola penerbangan yg terbentuk oleh dua buah pesawat udara atau lebih yg terbang bersama-sama, biasanya dilakukan sbg pertunjukan dsb."
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "selepas itu diperkenalkan pula ~ 4- 4-2 serta 3-3-4, sistem piramid   dsb"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "format"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bentuk dan rupa serta ukuran (saiz) tertentu sesebuah naskhah  yg dicetak",
+          "sense_number": "1"
+        },
+        {
+          "definition": "gaya atau susunan sesuatu rancangan penerbitan  (mis siri TV) yg dipersembahkan",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memformatkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menyediakan (mengatur dsb) mengikut sesuatu  format",
+            "sample_sentences": [
+              {
+                "sentence": "teks juga boleh diformatkan supaya lebih tersusun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemformatan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal (proses, perbuatan dsb) memformatkan",
+            "sample_sentences": [
+              {
+                "sentence": "para penterjemah banyak menghabiskan masa membuat kerja  penyuntingan, ~ dokumen, dan kerja yg berkaitan dgn  leksikografi."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "formatif"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "yg berpengaruh utk membentuk sesuatu (tabiat, budi pekerti,  dll)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "pertuturan orang dewasa mempunyai fungsi ~ yg penting dlm  memperkembang proses mental kanak-kanak."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formatir"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pembentuk (kabinet dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formika"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "lapisan penggilap perabot kayu, spt bahagian atas meja tulis, yg  dibuat drpd bahan plastik (dgn corak yg berwarna-warni).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "formula"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Kim) seperangkat simbol yg terdiri drpd huruf, atau huruf  dan angka yg menunjukkan komposisi unsur sesuatu bahan, mis  formula utk karbon monoksida ialah CO,   dan ammonia ialah NH 3,  rumus",
+          "sense_number": "1"
+        },
+        {
+          "definition": "(Mat) aturan, prinsip, hubungan dsb matematik yg  dinyatakan dlm bentuk simbol, rumus",
+          "sense_number": "2"
+        },
+        {
+          "definition": "kaedah (cara, tindakan,  rancangan dsb) utk mencapai sesuatu hasil (kejayaan dsb) atau  menyelesaikan sesuatu masalah dsb dgn sebaik-baiknya",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "negara- negara anggota berbincang utk mencari ~ paling mujarab utk  menyelesaikan masalah ekonomi yg sedang mencengkam dunia"
+            },
+            {
+              "sentence": "saya tidak ada ~ tertentu utk mencapai matlamat ini"
+            }
+          ]
+        },
+        {
+          "definition": "senarai  bahan, arahan dsb dlm menghasilkan sesuatu ubat dsb",
+          "sense_number": "4"
+        },
+        {
+          "definition": "pengelasan atau perlumbaan kereta lumba berdasarkan kapasiti  enjin, saiz enjin dsb",
+          "sense_number": "5",
+          "sample_terms": [
+            {
+              "term": "F~",
+              "defination": "Satu"
+            },
+            {
+              "term": "~ am",
+              "defination": "(Kim) formula yg melambangkan kumpulan sebatian organik secara umum, dgn menggunakan lambang sbg ganti bilangan atom (mis alkana dilambangkan sbg C n H 2n+2 )"
+            },
+            {
+              "term": "~ empirik",
+              "defination": "= ~ empiris (Kim) formula paling ringkas utk menyatakan bilangan relatif atom yg bergabung dlm satu molekul sebatian berdasarkan berat komposisi sebatian tersebut (mis CH bagi asetilena dan benzena)"
+            },
+            {
+              "term": "~ kimia",
+              "defination": "(Kim) perlambangan utk menyatakan binaan molekul atau perkaitan kimia dgn menggunakan simbol-simbol"
+            },
+            {
+              "term": "~ molekul",
+              "defination": "(Kim) formula yg menunjukkan bilangan sebenar atom dan jenis- jenis atom yg terdapat dlm sesuatu molekul (mis C 6 H 6 bagi benzena dan C 2 H 5 OH bagi etanol)"
+            },
+            {
+              "term": "F~ Satu",
+              "defination": "perlumbaan kereta profesional bertaraf dunia yg sangat berprestij"
+            },
+            {
+              "term": "~ struktur",
+              "defination": "(Kim) formula yg menyatakan bilangan sebenar, jenis, dan susunan atom- atom dlm sesuatu molekul sebatian"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "F~ Tiga"
+            },
+            {
+              "sentence": "F~ 2000"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berformulakan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berdasarkan atau mempunyai sesuatu sbg  formula",
+            "sample_sentences": [
+              {
+                "sentence": "penyelesaian sesuatu masalah mestilah ~ sikap tolak  ansur dan hormat-menghormati antara pihak yg terlibat."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "formulasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huraian atau penjelasan yg ringkas dan tepat, rumusan",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memformulasikan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menyatakan sesuatu dgn ringkas dan tepat,  merumuskan",
+            "sample_sentences": [
+              {
+                "sentence": "Manheim ~ suatu epistemologi yg bersesuaian dgn  pengetahuan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "formulir"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "borang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "forseps"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(forséps) penyepit (spt yg digunakan oleh doktor dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "forte"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(forté) (Muz)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kuat bunyinya (bersimbol  f )",
+          "sense_number": "1"
+        },
+        {
+          "definition": "rangkap lagu yg  dimainkan dgn kuat.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fortepiano"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fortépiano) piano jenis lama yg popular pd abad yg ke-18.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fortis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin) konsonan yg dihasilkan dgn otot yg tegang, mis bunyi /t/, /k/  dan /s/.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fortisimo"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Muz)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sangat kuat bunyinya (bersimbol  ff )",
+          "sense_number": "1"
+        },
+        {
+          "definition": "rangkap lagu  yg dimainkan dgn sangat kuat.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FORTRAN"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  formula translator  (penterjemah formula, iaitu  sj bahasa komputer yg kerap digunakan dlm bidang saintifik,  matematik, dan kejuruteraan yg dapat ditukarkan ke dalam bentuk  formula).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "forum"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perjumpaan utk perbincangan terbuka tentang perkara yg  menjadi kepentingan awam",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "Berita Harian akan menganjurkan  sebuah majlis ~ dlm bahasa Kebangsaan"
+            }
+          ]
+        },
+        {
+          "definition": "perantaraan utk  perbincangan terbuka, mis majalah",
+          "sense_number": "2"
+        },
+        {
+          "definition": "tempat perjumpaan umum  utk perbincangan terbuka.",
+          "sense_number": "3"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "forwad"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Suk) pemain atau kedudukan barisan penyerang (bkn permainan  bola sepak, hoki dsb).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fosfat"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "garam asid yg banyak mengandungi fosforus (digunakan  sbg baja).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fosfin"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gas mudah terbakar, tidak berwarna, larut sedikit dlm air,  dan berbau busuk, digunakan sbg racun perosak.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fosfor"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) cecair atau bahan hablur yg berpendar cahaya, dan  digunakan dlm pembuatan lampu pendar fluor, televisyen, radar,  tiub sinar katod, dll.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fosforus"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "unsur bukan logam yg berwarna kuning dan mudah  terbakar (kelihatan berkilat-kilat dlm gelap) yg digunakan utk  membuat racun tikus, baja, mancis, dll.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fosil"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tinggalan (sisa) jasad haiwan atau tumbuhan zaman purba  (prasejarah) yg kini mengeras dan tertanam di dlm bumi (batuan  dsb)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "mengenal dan menghuraikan hal purba drpd keterangan ~  dan bukti lain"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "terfosil",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "telah menjadi fosil",
+            "sample_sentences": [
+              {
+                "sentence": "rangka binatang yg ~."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fotalgia"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "rasa sakit yg kuat pd mata akibat pancaran cahaya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "foto"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gambar yg diambil dgn kamera",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ orang tuanya masih ada dlm  simpanannya"
+            }
+          ]
+        },
+        {
+          "definition": "Id kamera",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfoto",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mengambil gambar dgn kamera."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fotofit"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        },
+        {
+          "definition": "gambar seseorang, biasanya yg dikehendaki polis, yg terhasil  drpd cantuman beberapa potongan lukisan atau gambar foto yg  menggambarkan wajah orang berkenaan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "di atas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotofobia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perasaan takut atau tidak suka yg keterlaluan kpd cahaya  (tempat yg sangat terang dsb).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotogenik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fotogénik) menarik (cantik, manis, sesuai dsb) dlm gambar  foto (bkn seseorang), makan gambar",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "dia memang sangat ~  orangnya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotograf"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gambar yg diambil dgn kamera, gambar foto.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "seni, proses atau pekerjaan mengambil atau menghasilkan  fotograf.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotogravur"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "proses mengecap gambar dgn menggunakan plat yg  disediakan secara kaedah fotostat.",
+          "sense_number": "1"
+        },
+        {
+          "definition": "cetakan yg terhasil drpd  sesuatu plat.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotokimia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cabang kimia yg berkaitan dgn interaksi tenaga sinaran dgn  proses-proses kimia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotokopi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "salinan fotografi bahan bertulis, bercetak, atau grafik",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfotokopi",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menghasilkan fotokopi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fotolisis"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penguraian molekul oleh tindakan cahaya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotolitografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Cetak) proses atau teknik mencetak litograf dgn  menggunakan plat yg disediakan atau dibuat secara fotografi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotometer"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fotométer) (Fiz) alat utk mengukur keamatan cahaya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotometri"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fotométri) (Fiz) pengukuran keamatan cahaya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotomikrograf"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gambar foto sesuatu objek yg dibesarkan dgn  menggunakan mikroskop.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotomikrografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "seni (proses) menghasilkan fotomikrograf.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotomorfosis"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perubahan struktur tumbuhan selepas terdedah pd  cahaya yg kuat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "foton"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) seunit kuantum sinaran elektromagnet yg merupakan zarah  yg tidak berjisim dan yg tidak bercas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotopeka"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fotopéka) fotosensitif.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotosel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fotosél) peranti yg digunakan utk mengesan dan mengukur  cahaya (dan sinaran elektromagnet lain) dgn menukarkan cahaya  atau sinaran itu kpd arus elektrik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotosensitif"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fotosénsitif) (Fiz) peka terhadap sinaran elektromagnet,  terutamanya cahaya",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kertas ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fotosintesis"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sintesis sebatian organik drpd karbon dioksida dan air  dgn menggunakan tenaga suria yg diserap oleh klorofil",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfotosintesiskan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menukarkan karbon dan air menjadi  makanan melalui proses fotosintesis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fotostat"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "mesin yg digunakan utk membuat salinan foto bahan-bahan  bertulis (bercetak, grafik)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "salinan yg dibuat oleh fotostat",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfotostat",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membuat atau menghasilkan salinan (drpd bahan  bertaip, bercetak, dsb) dgn menggunakan fotostat",
+            "sample_sentences": [
+              {
+                "sentence": "kita boleh ~  rencana yg terdapat pd sebuah majalah yg baru sahaja  diterbitkan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fototaksis"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pergerakan organisma sbg gerak balas terhadap cahaya .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fototerapi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fototérapi) (Ubat) perawatan penyakit dgn menggunakan  cahaya, mis perawatan penyakit kuning pd bayi yg baru lahir.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fototipografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Cetak) proses pencetakan yg melibatkan penggunaan  fotografi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fototopografi"
+    ],
+    "origin": [
+      "(Geog)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "proses menyediakan atau membuat peta topografi  drpd gambar foto.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fototrof"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "organisma yg menggunakan cahaya suria sbg sumber  tenaga utk mensintesiskan sebatian organik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fototropisme"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pergerakan tumbuhan yg berlaku sbg gerak balas  terhadap rangsangan cahaya .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "foya; berfoya-foya, foya-foya"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bersuka-suka, beria-ria, berpesta-pesta  (dgn menghabiskan masa dan wang)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "bekerja itu dapat  membendung hawa nafsu ~ yg timbul jua sesekali dlm hatinya"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "kefoya-foyaan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "keadaan bersuka ria atau bersenang-senang",
+            "sample_sentences": [
+              {
+                "sentence": "pemerintahan tidak seharusnya berorientasikan kemewahan dan  ~."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "foyer"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ruang legar",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "pembayaran utk kad berkenaan sudah dibuat di ~  Dewan Syed Putra."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fragmen"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fragmén) bahagian drpd sesuatu (novel, lakonan, peristiwa,  dll), petikan, penggalan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ia hanya berhasrat memaparkan ~-~  drpd sesuatu peristiwa dan konflik."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fraksi"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kelompok yg terdiri drpd beberapa wakil rakyat dlm parlimen  (biasanya drpd satu parti).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fraktur"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "patah (retak, pecah) tulang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "franc"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(frangk) (Perancis) unit mata wang yg standard bagi Perancis,  Belgium, Switzerland, dan negara-negara yg bertutur dlm bahasa  Perancis.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "francais"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hak atau kebenaran istimewa yg diberikan (dgn syarat dan  bayaran tertentu) oleh syarikat induk (pemilik) kpd pengusaha utk  memasarkan sesuatu barangan atau perkhidmatan",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memfrancaiskan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memberikan francais sesuatu barangan atau  perkhidmatan kpd seseorang, syarikat dsb",
+            "sample_terms": [
+              {
+                "term": "utk ~ produk keluarannya kpd individu atau syarikat yg berminat.",
+                "defination": "syarikat itu merancang"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "francaisi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "orang (syarikat, firma dsb) yg diberi francais, pemegang  francais",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ berpeluang menjalankan perniagaan dgn kaedah  pengurusan yg terbukti kejayaannya"
+            },
+            {
+              "sentence": "syarikat itu menawarkan  peluang kpd mereka yg berminat menjadi ~ pasar raya mini  ikannya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "francaisor"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "syarikat induk yg memberikan francais sesuatu barangan atau  perkhidmatan kpd pengusaha",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ itu benar-benar ingin melihat  kejayaan semua francaisinya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "frankfurter"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj sosej salai yg dibuat drpd daging kisar, biasanya  dihidangkan bersama-sama roti ban.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "frasa"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kumpulan kata yg membentuk unit sintaksis sesuatu klausa.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fraseologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fraséologi) (Lin)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "cara menggunakan kata atau frasa dlm  tulisan atau lisan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "ungkapan yg digunakan oleh orang atau  kelompok tertentu spt nelayan atau pedagang.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fraud"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Udg) pernyataan palsu yg dibuat utk mendapatkan faedah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fraude"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penipuan, terutamanya dgn memalsukan sesuatu urusan  supaya dapat menggelapkan wang dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Freemason"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ahli pertubuhan rahsia (disebut  Free and Accepted Masons )  yg berikrar utk menjalinkan persaudaraan dan sikap saling  membantu antara sesama ahli dan menggunakan lambang tertentu  utk mengenali satu sama lain.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "frekuensi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(frékuensi)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "perihal berulang-ulang (sesuatu gejala dll),  kekerapan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ penggunaan kata tersebut dlm sistem korpus DBP  adalah tinggi"
+            }
+          ]
+        },
+        {
+          "definition": "(Fiz) kadar getaran, ayunan, kitaran dsb yg  berlaku pd setiap saat bagi sesuatu fenomena yg berkala, biasanya  diukur dlm unit hertz",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "~ ambang",
+              "defination": "(Fiz) frekuensi cahaya yg paling rendah, yg dapat mencetuskan kesan fotoelektrik pd permukaan logam tertentu"
+            },
+            {
+              "term": "~ audio",
+              "defination": "(Fiz) frekuensi yg dapat didengar oleh telinga manusia (dlm julat 20 - 20 000 hertz)"
+            },
+            {
+              "term": "~ radio",
+              "defination": "(Fiz) frekuensi yg digunakan utk komunikasi atau siaran radio (dlm julat 10 kilohertz - 300 000 megahertz)"
+            },
+            {
+              "term": "~ rendah",
+              "defination": "(Fiz) frekuensi, terutamanya frekuensi radio, dlm julat 30 - 300 kilohertz, dgn jarak gelombang 1 - 10 meter"
+            },
+            {
+              "term": "~ tinggi",
+              "defination": "(Fiz) frekuensi, terutamanya frekuensi radio, dlm julat 3 - 30 megahertz, dgn jarak gelombang 10 - 100 meter"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "rangkaian PCN beroperasi menggunakan ~  rendah 1800 MHz ke atas"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfrekuensi",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mempunyai  atau  menggunakan  frekuensi",
+            "sample_sentences": [
+              {
+                "sentence": "penggunaan alat perhubungan ~ tinggi membolehkan mereka  menghubungi kementerian atau polis."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "frenologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(frénologi) kajian tentang bentuk dan saiz tengkorak seseorang  utk mengetahui perlakuan, kelakuan, kebolehan dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Freon"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fréon) kumpulan (jenama) sebatian yg digunakan sbg bahan  penyejuk dlm peti sejuk dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fresko"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(frésko) (S.Lukis)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "",
+          "sense_number": "1"
+        },
+        {
+          "definition": "teknik membuat lukisan pd dinding atau  siling yg diplaster, dgn menggunakan cat air sebelum plaster itu  mengering",
+          "sense_number": "1"
+        },
+        {
+          "definition": "di atas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fret"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(frét) (Muz) bilah penentu ruang nada pd alat muzik bertali, spt gitar  dan mandolin, utk mengawal nada bunyi yg dihasilkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "frigat"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kapal perang peronda laju yg sederhana besarnya (biasanya  digunakan utk melindungi kapal-kapal lain).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "frikatif"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin) konsonan yg dihasilkan dgn bunyi geseran apabila udara  dipaksa keluar melalui saluran udara yg sempit, mis penghasilan  bunyi huruf  S, Z  dan  F .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "FRIM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  Forest Research Institute Malaysia  (Institut  Penyelidikan Perhutanan Malaysia).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "friz"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(S.bina) jaluran reka bentuk, ukiran dsb yg terdapat di bahagian atas  dinding.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fros"
+    ],
+    "origin": [
+      "(Geog)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "keadaan yg wujud apabila suhu permukaan bumi jatuh di  bawah takat beku (0  C atau 32  F) sehingga terbentuknya hablur  air yg halus-halus, ibun",
+          "sense_number": "1"
+        },
+        {
+          "definition": "hablur ais yg halus-halus berwarna  putih yg melitupi permukaan tanah, objek dsb, yg terbentuk drpd  embun atau wap air yg beku, terutamanya pd waktu malam, ibun  beku",
+          "sense_number": "2"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfros",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "dilitupi atau diselaputi fros",
+            "sample_sentences": [
+              {
+                "sentence": "cermin tingkap rumahnya ~  kerana cuaca di luar sangat sejuk."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "frugivor"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "haiwan yg makanan utamanya terdiri drpd buah-buahan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fruktosa"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gula yg terdapat di dlm madu dan buah-buahan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fuad"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hati, kalbu",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ al-zakiah",
+              "defination": "hati yg jernih (dipakai dlm surat dll)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fucuk"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tauhu kering yg nipis.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fulkrum"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) suatu tempat (titik) pd palang, jasad dll (sbg pengimbang,  penyokong dsb), sangga tuas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fulus"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kepingan wang tembaga",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bp wang.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fundamental"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fundaméntal) bersifat dasar, sangat penting, asas, pokok",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "menaruh perhatian pd hubungan yg lebih ~ drpd hubungan yg  banyak nampak pd kulitnya."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fundamentalis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fundaméntalis) individu atau kumpulan, biasanya  pergerakan keagamaan yg berjuang mengembalikan cara hidup yg  asal menurut tuntutan agama.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fundamentalisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(fundaméntalisme) keakuran yg kuat terhadap sesuatu  ajaran (tuntutan agama atau tuntutan beragama)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ Islam."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fungisid"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "racun kulat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fungivor"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "haiwan yg makanan utamanya terdiri drpd kulat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fungsi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tugas, jawatan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kalau Pengarah sakit, Timbalan Pengarah  menjalankan ~ Pengarah"
+            }
+          ]
+        },
+        {
+          "definition": "kerja (bahagian tubuh dll), tugas,  peranan",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "apakah ~ paru-paru dlm tubuh manusia?"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "berfungsi",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mempunyai fungsi, melaksanakan *fungsi,* bertugas",
+            "sample_sentences": [
+              {
+                "sentence": "JPM mesti selalu meninjau semula bidang ilmunya utk terus maju  dan ~ kpd masyarakat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "fungsian",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "yg dilihat dr segi fungsi",
+            "sample_sentences": [
+              {
+                "sentence": "rangka rujukan teorinya yg bkn  analisis ~ itu amat berkesan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "fungsional"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "yg mempunyai atau diberi tugas-tugas tertentu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fungsionalisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "prinsip dlm seni bina, reka bentuk dsb yg menekankan  bahawa bentuk sesuatu bangunan dsb hendaklah ditentukan oleh  fungsi dan kegunaannya",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "falsafah ~ boleh dikatakan berasal drpd  ungkapan Louis Sullivan, yakni reka bentuk mengikut kegunaan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fungus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kulat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fuqaha"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(jamak bagi faqih) orang yg ahli dlm ilmu fiqah",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kebanyakan  ~ Islam mengatakan bahawa tidak gugur cerai orang yg mabuk."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fur"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep furlong.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "furlong"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ukuran panjang yg bersamaan dgn 220 ela (1/8 batu atau 201  meter).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "furqan"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hal (benda) yg membezakan kebenaran drpd kepalsuan",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "al-F~",
+              "defination": "nama lain bagi al-Quran."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "furuk"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "persoalan cabang dlm kewajiban agama",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "perbezaan pendapat  tentang jumlah rakaat solat tarawih itu bukanlah mengenai  ajaran pokok tetapi mengenai masalah ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "furun"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "dapur (tempat membakar roti dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fusi"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gabungan drpd beberapa pertubuhan (parti dll)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "campuran  drpd larutan bermacam-macam benda yg menjadi satu.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fusili"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(ERT) sj mi Itali yg bentuknya berpintal-pintal.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "fusta"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sl perahu (kapal); *pusta.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "futsal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Suk) sj permainan bola sepak yg terdiri drpd lima orang pemain  sepasukan, yg gelanggangnya sebesar gelanggang bola keranjang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "futur"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sarapan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "futuris"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "individu atau golongan yg cenderung melihat impian dan  pengertian masa depan melalui ciri-ciri kemajuan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ Islam mesti  menjadi golongan yg setanding dgn pejuang Islam klasik ."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "futurisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gerakan seni yg muncul di Itali pd tahun 1909 utk  menggantikan nilai estetik tradisional dgn ciri yg menekankan  penggunaan teknologi moden.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "futuristik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bkn idea yg mengarah (menuju) ke masa depan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "rancangan  pembangunan itu haruslah lebih ~."
+            }
+          ]
+        }
+      ]
+    ]
+  }
+]

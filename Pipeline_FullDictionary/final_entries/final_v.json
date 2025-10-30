@@ -1,0 +1,2911 @@
+[
+  {
+    "term": [
+      "v"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huruf ke-22 abjad Rumi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "V"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "simbol kimia bagi vanadium.  *va*  huruf ke-31 abjad Jawi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vadei"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vadéi)     *wade.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vagina"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "liang peranakan, faraj.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vaginitis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "radang pd faraj yg ditandai rasa sakit dan keluarnya  sejenis lelehan yg biasanya bernanah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vak"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "mata pelajaran",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kecekapan yg khusus tentang sesuatu  (pekerjaan dll), kejuruan, kemahiran.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vakbond"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kesatuan sekerja.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vaksin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sediaan bakteria, virus, dll yg sudah mati atau dilemahkan utk  disuntik atau ditanam ke dlm badan supaya menghasilkan daya  tahan terhadap penyakit tertentu",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memvaksin",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menyuntik vaksin ke dlm tubuh seseorang atau  haiwan utk melindunginya drpd sesuatu penyakit",
+            "sample_sentences": [
+              {
+                "sentence": "baru-baru ini,  Kementerian Kesihatan telah melakukan kempen ~ penduduk di  kampung itu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemvaksinan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "proses (tindakan atau perbuatan) memvaksin,  vaksinasi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "vaksinasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "proses menyuntikkan vaksin ke dlm tubuh seseorang sbg  langkah perlindungan mencegah sesuatu penyakit, pemvaksinan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vaksinologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian tentang vaksin.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vakum"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ruang yg tidak mengandungi jirim (terutamanya ruang yg  udaranya telah dikeluarkan), hampa gas",
+          "sense_number": "1"
+        },
+        {
+          "definition": "ruang yg gasnya wujud  pd tekanan yg rendah",
+          "sense_number": "2"
+        },
+        {
+          "definition": "ki kekosongan (bkn perasaan dsb)",
+          "sense_number": "3"
+        },
+        {
+          "definition": "=  pembersih ~  alat elektrik yg digunakan utk membersihkan lantai  (permaidani, perabot, dsb) dgn cara sedutan, pembersih hampa  gas;",
+          "sense_number": "4",
+          "sample_terms": [
+            {
+              "term": "= pembersih ~",
+              "defination": "alat elektrik yg digunakan utk membersihkan lantai (permaidani, perabot, dsb) dgn cara sedutan, pembersih hampa gas"
+            }
+          ]
+        },
+        {
+          "definition": "bkn (mengandungi, menghasilkan, dijalankan dgn, dsb)  tekanan gas yg rendah",
+          "sense_number": "5",
+          "sample_sentences": [
+            {
+              "sentence": "pengering ~"
+            },
+            {
+              "sentence": "pam ~"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memvakum",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membersihkan lantai (permaidani, perabot, dsb) dgn  menggunakan pembersih vakum (hampa gas)",
+            "sample_sentences": [
+              {
+                "sentence": "ibu sedang ~ bilik  tidurnya."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "valensi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(valénsi) (Kim) kuasa berpadu suatu atom, jumlah atom hidrogen  yg berpadu dgn (dapat menggantikan) satu atom sesuatu unsur.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "valium"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ubat penenteram.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "valkani"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ark vulkan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "valuta"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "mata wang (yg terjamin dgn persediaan emas atau perak), nilai  wang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "valvulitis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "radang pd sesuatu injap, terutamanya injap jantung.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "van"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj kenderaan bermotor (biasanya bertutup) utk mengangkut barang  dll.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vanadium"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj unsur logam yg keras dan berwarna kelabu  (digunakan utk menguatkan keluli).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vandalisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perbuatan membinasakan atau merosakkan harta benda  awam atau persendirian",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ yg berleluasa beberapa bulan yg lalu  haruslah dikikis ."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vanila"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "1 . sj tumbuhan tropika,  Vanilla planifolia,  yg buahnya  menghasilkan biji harum yg dijadikan pengharum makanan; 2 .  bahan perisa (pengharum) makanan yg diperoleh drpd biji  tumbuhan ini.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vanilin"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj sebatian berhablur yg berwarna putih atau kekuningan  yg didapati dlm buah vanila dan resin (digunakan sbg bahan perisa  dan penyedap bau).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "varia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "beraneka, berbagai-bagai, atau bermacam-macam (terutamanya  karya sastera).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "variabel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sesuatu faktor (unsur, ciri, angka, dsb) yg tidak tetap (yg perlu  diambil kira dlm sesuatu perhitungan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "varian"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sesuatu yg menyimpang atau berlainan drpd yg lazim atau  standard, kelainan",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bentuk atau ejaan yg berlainan bagi  perkataan yg sama.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "variasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penyimpangan atau sesuatu yg menyimpang drpd keadaan  (sifat, ciri-ciri, dsb) yg lazim atau standard, kelainan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~ bahasa"
+            }
+          ]
+        },
+        {
+          "definition": "bentuk dll yg tidak seragam atau berbeza-beza, kelainan atau  pelbagaian (dlm bentuk, reka cipta, dll)",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "~ reka bentuk kraftangan  tempatan terhad dan tidak banyak berubah"
+            }
+          ]
+        },
+        {
+          "definition": "penyimpangan pd  ciri-ciri organisma drpd yg biasa bagi kumpulannya",
+          "sense_number": "3"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "bervariasi",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "berlainan atau berbeza-beza keadaaan (bentuk, ciri atau  sifatnya dsb)",
+            "sample_sentences": [
+              {
+                "sentence": "kehidupan kesusasteraan mulai beragam dan ~"
+              },
+              {
+                "sentence": "latihan selalunya dijalankan dlm bentuk permainan kecil yg ~  supaya pemain tidak merasa bosan semasa menjalani latihan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memvariasikan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan bervariasi",
+            "sample_sentences": [
+              {
+                "sentence": "~ teknik pengajaran dan  pemelajaran  dapat  mengelakkan  perasaan  jemu  dan  meningkatkan kemahiran berfikir pelajar."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "variola"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cacar.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "variometer"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(variométer) (Fiz)   sj alat utk mengukur perubahan dlm  medan magnet, digunakan terutamanya bagi mengkaji medan  magnet bumi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "varnis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj cat berminyak yg terdiri drpd campuran pelarut dan bahan  perekat (digunakan utk memelihara dan mengilatkan perabot kayu  dan rotan)",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "bervarnis",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "disalut, disapu, atau digilap dgn varnis",
+            "sample_sentences": [
+              {
+                "sentence": "lantai yg ~"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memvarnis",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menyapu varnis pd sesuatu",
+            "sample_sentences": [
+              {
+                "sentence": "tukang kayu itu sedang ~  almari"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemvarnisan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perbuatan (proses, kerja dsb) memvarnis",
+            "sample_sentences": [
+              {
+                "sentence": "~ perabot  itu memerlukan ketelitian dan kemahiran utk memperoleh hasil  kerja yg baik"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemvarnis",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "orang yg memvarnis"
+          },
+          {
+            "sense": 2,
+            "defination": "sesuatu (alat) yg digunakan  utk memvarnis",
+            "sample_sentences": [
+              {
+                "sentence": "berus lembut ~ perabot."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "varsiti"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bp singkatan bagi universiti.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vas"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bekas yg digunakan utk mengisi bunga sbg hiasan dan dipamerkan  sbg barang perhiasan, jambangan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vasektomi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vaséktomi) (Ubat) pembedahan utk membuang sebahagian  atau seluruh salur mani, sbg satu cara merancang keluarga.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vaselin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahan spt lemak (kuning) yg dibuat drpd minyak tanah dan tar.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vaskulitis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "radang pd pembuluh darah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "VAT"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi  value added tax  (cukai nilai tambah, iaitu cukai yg  ditambah pd harga barang atau perkhidmatan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vatikan"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "daerah dan tempat kediaman Paus di Rom.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "VB"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  Veskigings-Bewijs  (surat kebenaran mendiami rumah, yg  diberikan oleh pejabat perumahan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "VCD"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  video compact disc  (cakera padat video, iaitu  cakera yg boleh  menyimpan filem atau muzik secara digital ).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "VCR"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  video cassette recorder  (perakam kaset video, iaitu alat yg  digunakan utk merakamkan rancangan televisyen atau filem di dlm  pita video yg boleh dimainkannya semula dgn menggunakan skrin  televisyen).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "VD"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  venereal disease  (penyakit berjangkit spt siflis dan gonorea yg  dijangkiti melalui persetubuhan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Veda"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véda) kitab suci Hindu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Vedda"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(védda) sj bangsa primitif yg tinggal di hutan-hutan Sri Lanka.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vegetarian"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(végétarian) orang yg tidak makan daging, ikan, dsb tetapi  hanya memakan sayur-sayuran atas sebab-sebab peribadi,  kepercayaan, dll.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vegetarianisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(végétarianisme) amalan tidak memakan daging, ikan,  dsb berdasarkan kepercayaan agama, kepentingan kesihatan, dll  tetapi sebaliknya memakan sayur-sayuran sahaja.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vegetasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(végétasi)   semua tumbuhan hidup di sesuatu kawasan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vektor"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véktor)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "(Bio) haiwan (mis serangga) yg mengandungi parasit  berbahaya yg memindahkan parasit tersebut kpd organisma lain  (manusia dsb) sehingga mengakibatkan jangkitan (penyakit) kpd  organisma lain itu",
+          "sense_number": "1"
+        },
+        {
+          "definition": "(Bio) serangga, unggas, angin, dll yg  membawa debunga dr stamen ke stigma bunga",
+          "sense_number": "2"
+        },
+        {
+          "definition": "(Mat) kuantiti  yg dapat berubah (mis daya) yg mempunyai magnitud dan arah.",
+          "sense_number": "3"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "velar"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vélar) (Lin) bkn bunyi suara yg keluar apabila bahagian belakang  lidah mengenai langit-langit lembut spt dlm penyebutan bunyi  k ,  kh ,  g  dan  ng",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "bunyi ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "velkro"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vélkro) kancing utk pakaian, kasut, langsir dsb yg berupa dua  jalur fabrik nilon yg melekat pd satu sama lain apabila ditekan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "velodrom"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vélodrom) gelanggang (arena) yg balapannya dimiringkan  utk perlumbaan basikal.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vena"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véna) (Bio) salur darah yg membawa darah (terutamanya darah yg  rendah kandungan oksigennya) dr pelbagai tisu dan organ badan  ke jantung",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ kava",
+              "defination": "satu drpd dua vena yg membawa darah (yg rendah kandungan oksigennya) ke jantung"
+            },
+            {
+              "term": "~ portal",
+              "defination": "vena yg menghubungkan dua rangkaian salur kapilari (terutama dlm hati)"
+            },
+            {
+              "term": "~ pulmonari",
+              "defination": "vena yg membawa darah (yg kaya dgn oksigen) dr paru-paru ke jantung."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vendor"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véndor) penjual atau pembekal barangan (perkhidmatan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "venereologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vénéréologi) cabang ilmu perubatan yg berkaitan dgn  kajian tentang semua jenis penyakit kelamin.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "venir"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vénir)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "lapisan kayu atau plastik tipis yg digunakan utk melapisi  permukaan sesuatu supaya kelihatan kemas, halus atau cantik",
+          "sense_number": "1"
+        },
+        {
+          "definition": "lapisan dlm papan lapis.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "venoklisis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vénoklisis) (Ubat) penyuntikan cecair ke dlm vena.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ventilasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véntilasi)  1 . sistem (proses) peredaran atau pertukaran udara  bersih di dlm sesebuah ruang (bilik, bangunan, dsb); 2 . lubang (spt  tingkap dsb) yg membolehkan udara keluar masuk secara bebas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ventilator"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véntilator) alat utk menyegarkan udara (dlm ruangan dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ventral"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véntral) (Bio) berkaitan dgn bahagian depan atau bahagian  anterior tubuh atau sesuatu struktur tubuh.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ventrikel"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véntrikel) (Bio) rongga kecil spt yg terdapat pd otak dan di  bahagian bawah jantung.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ventrilokuisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véntrilokuisme) seni atau kemahiran bercakap tanpa  menggerak-gerakkan bibir sehingga bunyi suara kedengaran  seolah-olah datang dr tempat lain.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "verba"
+    ],
+    "origin": [
+      "Id"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kata kerja.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "verbal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bp secara lisan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ramai yg menguasai bahasa isyarat dan dapat  berinteraksi dgn baik walaupun tidak banyak interaksi ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "verbatim"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kata demi kata (mengikut betul-betul apa yg dituturkan atau  dituliskan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "verifikasi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vérifikasi) pemeriksaan tentang kebenaran laporan (kira-kira  wang dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vernakular"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin)   bkn penggunaan bahasa atau dialek yg dipertuturkan  oleh sesuatu golongan atau kaum dlm masyarakat",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "bahasa ~",
+              "defination": "bahasa yg dipertuturkan oleh golongan atau kaum tertentu."
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "sistem  pendidikan ~"
+            },
+            {
+              "sentence": "sekolah ~"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vernakularisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penggunaan bahasa vernakular",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "Sabah dan Sarawak yg  terpisah drpd Malaya dr segi politik, ekonomi dan pentadbiran  juga mempunyai dasar polarisasi Inggeris serta ~ yg hampir  sama."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vernier"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(verniér) (Fiz) alat utk mengukur dgn tepat pecahan senggatan  skala (jangka tekanan, barometer, dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "versatil"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "berkeupayaan atau dapat disesuaikan utk pelbagai kegunaan  (tujuan, fungsi, dll), serba boleh",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ini menjadikan seni Islam  sesuatu yg padu serta mantap namun tetap kreatif dan ~ pd setiap  masa."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "versi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "buku dll yg diterjemahkan ke dlm bahasa lain, terjemahan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "buku  Sebelum Dan Selepas 13 Mei ~ bahasa Inggeris"
+            }
+          ]
+        },
+        {
+          "definition": "corak atau  bentuk tertentu (sesuatu karya, cerita, dll)",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "hikayat Inderaputera  juga terdapat dlm satu ~ lain yg lebih pendek."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "verso"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Cetak)   halaman (buku) di sebelah kiri.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vertebra"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vertébra) ruas tulang belakang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vertebrat"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vertébrat)   (Bio) =  haiwan ~  haiwan yg bertulang belakang  (termasuk ikan, amfibia, reptilia, burung, dan mamalia).",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "haiwan ~",
+              "defination": "(vertébrat) (Bio) = haiwan yg bertulang belakang (termasuk ikan, amfibia, reptilia, burung, dan mamalia)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Vertebrata"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vertébrata) (Bio) kumpulan haiwan yg bertulang belakang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vertikal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tegak lurus dr atas ke bawah atau sebaliknya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vestibul"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véstibul)   (Bio) rongga atau ruang yg berhampiran dgn bukaan  pd sesuatu rongga lain, misalnya hidung, telinga dalam, faraj, dll.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "veteran"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véteran)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bekas askar (perajurit, pejuang)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "jaguh lama  (sukan dll)",
+          "sense_number": "2"
+        },
+        {
+          "definition": "orang yg telah banyak pengalamannya (dlm sesuatu  perkara)",
+          "sense_number": "3",
+          "sample_terms": [
+            {
+              "term": "~ perang",
+              "defination": "askar yg pernah terlibat dlm sesuatu peperangan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "veterinar"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véterinar) bkn dgn rawatan penyakit atau kecederaan pd  haiwan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "daging lembu Australia disediakan di bawah pengawasan  kesihatan dan ~ yg bertaraf tinggi"
+            },
+            {
+              "sentence": "pakar ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "veto"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(véto) pernyataan menolak (membatalkan) keputusan",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "(kuasa) ~",
+              "defination": "hak hak (kuasa) menolak keputusan (undang-undang)"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memveto",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menolak (membatalkan) keputusan"
+          }
+        ]
+      },
+      {
+        "subterm": "pemvetoan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal (perbuatan atau tindakan) memveto",
+            "sample_sentences": [
+              {
+                "sentence": "~  keputusan itu akan dibuat tidak berapa lama lagi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "pemveto",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "pihak (negara, orang dsb) yg memveto",
+            "sample_sentences": [
+              {
+                "sentence": "negara-negara ~."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "via"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bp   melalui, menerusi",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "berbicara ~ telefon"
+            },
+            {
+              "sentence": "ke Johor Baharu ~  Melaka."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "viagra"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj ubat berbentuk pil yg dikatakan berupaya mengatasi masalah  lemah syahwat atau mati pucuk.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vibrato"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Muz) kecepatan turun naik nada (pic) muzik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vide"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidé) (Latin) lihat (supaya merujuk kpd tempat tertentu dlm teks  dsb).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "video"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidéo)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "=  alat ~  alat utk merakamkan dan menayangkan filem  dgn menggunakan pita video (disalurkan melalui peti televisyen);",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= alat ~",
+              "defination": "alat utk merakamkan dan menayangkan filem dgn menggunakan pita video (disalurkan melalui peti televisyen)"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "2.",
+        "definations": [
+          {
+            "sense": 3,
+            "defination": "=  filem ~  filem yg telah  dirakamkan pd pita video dan hanya sesuai utk ditayangkan dgn  menggunakan alat video;",
+            "sample_terms": [
+              {
+                "term": "= filem ~",
+                "defination": "filem yg telah dirakamkan pd pita video dan hanya sesuai utk ditayangkan dgn menggunakan alat video"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memvideokan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "merakamkan sesuatu (peristiwa, adegan, dsb) dlm  pita video",
+            "sample_sentences": [
+              {
+                "sentence": "filem-filem Melayu telah divideokan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "videofon"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidéofon) sj peranti telefon yg dapat menghantar dan  menerima suara dan juga imej visual antara pihak yg  berkomunikasi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "videografi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidéografi) seni atau proses membuat filem video.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "videografik"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidéografik) imej visual yg dihasilkan dgn menggunakan  teknologi komputer.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "videogram"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidéogram) video yg dirakamkan terlebih dahulu tentang  sebuah filem komersial atau program televisyen.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "videoteks"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vidéotéks) sistem maklumat elektronik interaktif yg  mengandungi perkhidmatan spt berita, mel elektronik, perbankan,  cuaca dan laporan saham.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Vietkong"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(viétkong) barisan pembebasan rakyat Vietnam (organisasi  politik di Vietnam Selatan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vikariat"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "jawatan atau daerah uskup (Roman Katolik).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vila"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "rumah yg besar dan mewah yg terletak di luar kota atau di tempat  peranginan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vilus"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "cuaran pd dinding bahagian dalam usus kecil yg berfungsi  utk menyerap nutrien dan cecair.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vinil"
+    ],
+    "origin": [
+      "(Kim)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahan plastik yg boleh dilentur, berkilat, dan kuat  (digunakan sbg bahan utk membuat perabot dll, dan ada juga yg  digunakan utk membuat pakaian).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vinometer"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vinométer) (Fiz)   hidrometer yg digunakan utk menentukan  peratus alkohol di dlm wain.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vintaj"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "dibuat antara tahun 1917 dan 1930 (bkn kereta)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kereta ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "viola"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj alat muzik bertali empat yg bentuknya spt biola tetapi lebih  besar.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "violet"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(violét) lembayung (warna).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "VIP"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  Very Important Person  (orang penting atau orang kenamaan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "viremia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(virémia) (Ubat) adanya virus dlm darah, biasanya dicirikan  oleh keletihan, demam dan lenguh serta sakit di belakang tubuh  dan anggota.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "virginia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj tembakau yg berasal dr Virginia, Amerika Syarikat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Virgo"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "lambang keenam dlm zodiak, yg berlambangkan perempuan  muda.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "virilisme"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "perkembangan sifat kelelakian yg muncul pd  perempuan, biasanya akibat aruhan hormon seks lelaki.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "virologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian tentang virus dan penyakit-penyakit yg disebabkan virus.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "virus"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "1.",
+        "definations": [
+          {
+            "sense": 2,
+            "defination": "(Komp) atur cara  asing yg menerobosi sesuatu   sistem komputer sehingga dapat  mengganggu,  mengubah,  merosakkan,  atau  memusnahkan  maklumat yg tersimpan di dlm sistem berkenaan"
+          },
+          {
+            "sense": 3,
+            "defination": "ki pengaruh  yg buruk, jahat, atau merosakkan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "virusid"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "agen yg memusnahkan pertumbuhan virus.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vis-a-vis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vizavi) (Perancis) dlm hubungannya (pertaliannya) dgn,  berbanding dgn",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "budaya Baba (dan Nyonya) ini ~ budaya Cina."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "visa"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kebenaran yg berupa cap pengesahan rasmi pd pasport seseorang yg  membolehkannya memasuki atau melalui negara asing yg  memberikan kebenaran itu.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "visi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tanggapan dan pandangan yg jauh dan mendalam, terutamanya yg  berkaitan dgn perkembangan masa depan dsb, wawasan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "pemimpin  yg mempunyai keperibadian yg utuh serta ~ dlm kepimpinan"
+            },
+            {
+              "sentence": "Pak  Arena menganggap ~ itu penting dlm penulisan sebab tanpa ~  seseorang tidak boleh menjadi penyair, tidak boleh menjadi  seniman"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "bervisi",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mempunyai visi",
+            "sample_sentences": [
+              {
+                "sentence": "pemimpin negara yg ~ tinggi dan jauh."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "visiun"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "wahyu, wahi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "viskometer"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(viskométer) alat utk mengukur kelikatan bendalir.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "visual"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bkn atau berdasarkan pelihatan, dapat dilihat",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "dlm penulisan kata  serapan ini, bentuk ~ diutamakan"
+            },
+            {
+              "sentence": "keistimewaan yg memberikan  kesan ~ yg menggunakan teknologi yg semakin hari semakin baik."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vital"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penting atau perlu sekali utk hidup, tidak dapat tidak mesti ada, yg  amat penting atau amat diperlukan",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "perusahaan ~",
+              "defination": "perusahaan yg sangat penting utk orang ramai."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vitalitas"
+    ],
+    "origin": [
+      "Id"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "daya hidup, tenaga hidup.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vitalitet"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vitalitét)     *vitalitas.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vitamin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahan organik yg sangat penting yg diperlukan oleh badan dgn  jumlah yg kecil dan berperanan dlm pertumbuhan normal,  pengawalan kesihatan, dan pencegahan penyakit; jenis-jenisnya; A, B kompleks, B 1 , B 2 , C, dll",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ A",
+              "defination": "sj vitamin larut lemak yg diperlukan utk pertumbuhan normal, pencegahan penyakit rabun malam, dll (banyak terdapat dlm minyak ikan, hati, telur, susu, dll)"
+            },
+            {
+              "term": "~",
+              "defination": "B 1 salah satu vitamin B kompleks yg kekurangannya menyebabkan penyakit beriberi"
+            },
+            {
+              "term": "~",
+              "defination": "B 2 salah satu vitamin B kompleks yg kekurangannya menyebabkan penyakit pelagra"
+            },
+            {
+              "term": "~",
+              "defination": "B 12 salah satu vitamin B kompleks yg kekurangannya menyebabkan sj penyakit anemia."
+            },
+            {
+              "term": "~ B kompleks",
+              "defination": "sekumpulan vitamin larut air yg terdiri drpd vitamin B 1 , B 2 , B 6 , B 12 , dll (banyak terdapat dlm bijirin, yis, hati, dll)"
+            },
+            {
+              "term": "~ C",
+              "defination": "sj vitamin larut air yg kekurangannya boleh menyebabkan penyakit skurvi (banyak terdapat dlm buah-buahan sitrus spt oren dan sesetengah sayuran)"
+            },
+            {
+              "term": "~ D",
+              "defination": "sj vitamin larut lemak yg kekurangannya boleh menyebabkan penyakit riket pd kanak-kanak dan kelembutan tulang pd orang dewasa (banyak terdapat dlm minyak ikan, mentega, kuning telur, dll)"
+            },
+            {
+              "term": "~ K",
+              "defination": "sj vitamin larut lemak yg yg diperlukan utk meningkatkan daya penggumpalan(pembekuan) darah semasa berlakunya perdarahan (terdapat dlm kubis, bayam, dll)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vitikultur"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian atau sains tentang penanaman pokok anggur.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "viva"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "peperiksaan lisan yg berkaitan dgn penyelidikan atau tesis yg  dibuat, yg dilalui oleh seseorang utk memperoleh kelayakan  akademik, biasanya pd peringkat universiti.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vivarium"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tempat buatan yg menyerupai lingkungan semula jadi binatang  (utk tujuan penyelidikan dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "viviparus"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bkn haiwan yg melahirkan anak (spt kebanyakan  mamalia).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vodka"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj arak yg berasal dr Rusia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voil"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj kain yg halus, nipis, dan agak jarang yg diperbuat drpd kapas,  sutera, dsb.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vokal"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  ~ tulen  (Lin)   huruf hidup atau huruf saksi (a, e, é, i, o, u);",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= ~ tulen",
+              "defination": "(Lin) huruf hidup atau huruf saksi (a, e, é, i, o, u)"
+            }
+          ]
+        },
+        {
+          "definition": "lantang bersuara, berani menyuarakan pendapat, perasaan, dsb dgn  terus terang",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "suara beberapa orang drpd golongan minoriti yg ~  boleh mempengaruhi majoriti yg berdiam diri"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "bervokalkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mempunyai sbg vokal",
+            "sample_sentences": [
+              {
+                "sentence": "saya menganggap suku-suku  kata yg ~ a,i,u merupakan asas utama dlm mengenali lambang  bacaan bahasa Inggeris."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "vokalis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "penyanyi, terutamanya yg biasa muncul bersama dgn  pancaragam jaz atau kumpulan pop.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vokasional"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bkn pekerjaan (profesion dsb) yg tertentu",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bkn kursus  (latihan, dsb) pendidikan amali yg menitikberatkan kemahiran yg  diperlukan utk sesuatu pekerjaan (profesion dsb)",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "bimbingan ~"
+            },
+            {
+              "sentence": "sekolah ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "volenter"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(volentér) IB sukarelawan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voli"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Suk) tendangan atau pukulan balik (dlm bola sepak, tenis dsb) yg  dilakukan sebelum bola menyentuh tanah",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "seseorang pemain  dikira membuat ~ jika ia memukulnya sebelum bola itu menyentuh  gelanggangnya setelah dipukul oleh pihak lawan."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "volkano"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "gunung berapi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "volt"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz)   unit tenaga elektrik yg diperlukan utk mengalirkan satu ampere  arus elektrik melalui rintangan satu ohm.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voltan"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Fiz) beza keupayaan elektrik atau daya gerak elektrik (diukur  dlm unit volt)",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ rendah",
+              "defination": "voltan yg tidak melebihi 250 volt, digunakan utk membekalkan kuasa elektrik ke bangunan (kilang, rumah dsb)"
+            },
+            {
+              "term": "~ tinggi",
+              "defination": "voltan yg melebihi 650 volt, digunakan utk membekalkan kuasa elektrik dr pencawang ke pencawang."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voltmeter"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(voltméter) (Fiz) alat utk mengukur voltan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "volum"
+    ],
+    "origin": [
+      "(Eko)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "banyaknya atau kuantiti sesuatu",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "pd hujung tahun, ~ jualan  sebenar akan dibandingkan dgn apa yg ternyata dlm belanjawan"
+            },
+            {
+              "sentence": "satu drpd caranya adalah melalui carta harga dan ~ sesuatu  saham."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "volumeter"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(voluméter) alat utk mengukur isi padu sesuatu pepejal,  cecair atau gas.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "volumetri"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(volumétri) (Kim) kaedah penyukatan mengikut isi padu",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "analisis ~",
+              "defination": "(Kim) kaedah analisis cecair atau gas mengikut isi padu."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voluntari"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "dikawal oleh kemahuan (bkn otot)",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "otot ~",
+              "defination": "otot yg dapat dikawal oleh kemahuan atau otak."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vonis"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hukuman, keputusan (hakim).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voodoo"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(vudu)   kepercayaan yg melibatkan ilmu sihir yg diamalkan oleh  sesetengah penduduk di Hindia Barat, terutamanya di Haiti.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vot"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "amaun wang yg diperuntukkan bagi sesuatu projek atau aktiviti.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "votum"
+    ],
+    "origin": [
+      "IB"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "suara (dlm pengundian)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "hari mengundi, hari pengundian",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "~ kepercayaan",
+              "defination": "Id penyataan percaya kpd kebijaksanaan atau kemampuan dsb (pemerintah, kerajaan)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "voyeurisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(voyéurisme) amalan mengintai orang lain bertelanjang,  melakukan aktiviti seks dsb utk memperoleh keseronokan atau  kepuasan seks.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vs"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep  versus  (iaitu lawan, terutamanya dlm undang-undang dan sukan,  melawan, menentang)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "kes Mariam ~  Muhammad Ariff."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vulkan;"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "loji ~  loji tempat memasak getah;",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "loji ~",
+              "defination": "loji tempat memasak getah"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "memvulkankan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "memasak getah dgn sulfur (belerang) utk  membuat tayar dll"
+          }
+        ]
+      },
+      {
+        "subterm": "pemvulkanan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "proses pengolahan getah dgn sulfur (belerang) pd  tekanan dan suhu tinggi utk menghasilkan getah yg lebih kuat dan  kenyal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "vulkanisme"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "proses pembentukan (fenomena, letusan dsb) gunung berapi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vulkanologi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kajian tentang gunung berapi dan fenomenanya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vulva"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahagian luar alat jantina perempuan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "vulvitis"
+    ],
+    "origin": [
+      "(Ubat)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "radang pd vulva.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  }
+]

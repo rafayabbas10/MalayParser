@@ -1,0 +1,73 @@
+{
+  "total_entries": 2059,
+  "total_processing_time": 108.19946575164795,
+  "total_chunks": 7,
+  "failed_chunks": 0,
+  "success_rate": 100.0,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "start_page": 2306,
+      "end_page": 2350,
+      "entries_count": 263,
+      "processing_time": 15.977073431015015,
+      "pages_processed": 45,
+      "status": "success"
+    },
+    {
+      "chunk_id": 2,
+      "start_page": 2351,
+      "end_page": 2395,
+      "entries_count": 262,
+      "processing_time": 15.909010410308838,
+      "pages_processed": 45,
+      "status": "success"
+    },
+    {
+      "chunk_id": 3,
+      "start_page": 2396,
+      "end_page": 2440,
+      "entries_count": 323,
+      "processing_time": 16.452880859375,
+      "pages_processed": 45,
+      "status": "success"
+    },
+    {
+      "chunk_id": 4,
+      "start_page": 2441,
+      "end_page": 2485,
+      "entries_count": 313,
+      "processing_time": 15.8195481300354,
+      "pages_processed": 45,
+      "status": "success"
+    },
+    {
+      "chunk_id": 5,
+      "start_page": 2486,
+      "end_page": 2530,
+      "entries_count": 351,
+      "processing_time": 16.087676525115967,
+      "pages_processed": 45,
+      "status": "success"
+    },
+    {
+      "chunk_id": 6,
+      "start_page": 2531,
+      "end_page": 2575,
+      "entries_count": 399,
+      "processing_time": 16.05091619491577,
+      "pages_processed": 45,
+      "status": "success"
+    },
+    {
+      "chunk_id": 7,
+      "start_page": 2576,
+      "end_page": 2597,
+      "entries_count": 148,
+      "processing_time": 11.902360200881958,
+      "pages_processed": 22,
+      "status": "success"
+    }
+  ],
+  "optimization_notes": "Ultra-fast version with single PDF document per chunk"
+}

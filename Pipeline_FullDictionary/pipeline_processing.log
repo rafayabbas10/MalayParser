@@ -1,0 +1,304 @@
+2025-10-18 06:01:26,091 - MainProcess - INFO - Starting extraction for Letter A
+2025-10-18 06:01:26,091 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:01:26,358 - MainProcess - INFO - Chunk 1: pages 1-45 (adjusted from 45)
+2025-10-18 06:01:26,363 - MainProcess - INFO - Chunk 2: pages 46-90 (adjusted from 90)
+2025-10-18 06:01:26,366 - MainProcess - INFO - Chunk 3: pages 91-135 (adjusted from 135)
+2025-10-18 06:01:26,369 - MainProcess - INFO - Chunk 4: pages 136-180 (adjusted from 180)
+2025-10-18 06:01:26,371 - MainProcess - INFO - Chunk 5: pages 181-225 (adjusted from 225)
+2025-10-18 06:01:26,371 - MainProcess - INFO - Chunk 6: pages 226-254 (adjusted from 254)
+2025-10-18 06:01:40,305 - MainProcess - INFO - Letter A extraction: 14.21s, 1918 entries
+2025-10-18 06:01:40,335 - MainProcess - INFO - Starting parsing for Letter A
+2025-10-18 06:01:48,035 - MainProcess - INFO - Letter A parsing: 7.70s
+2025-10-18 06:01:48,189 - MainProcess - INFO - Starting restructuring for Letter A
+2025-10-18 06:01:48,199 - MainProcess - INFO - Letter A restructuring: 0.01s
+2025-10-18 06:01:48,335 - MainProcess - INFO - Starting extraction for Letter B
+2025-10-18 06:01:48,337 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:01:48,569 - MainProcess - INFO - Chunk 1: pages 255-299 (adjusted from 299)
+2025-10-18 06:01:48,576 - MainProcess - INFO - Chunk 2: pages 300-344 (adjusted from 344)
+2025-10-18 06:01:48,583 - MainProcess - INFO - Chunk 3: pages 345-389 (adjusted from 389)
+2025-10-18 06:01:48,667 - MainProcess - INFO - Chunk 4: pages 390-434 (adjusted from 434)
+2025-10-18 06:01:48,725 - MainProcess - INFO - Chunk 5: pages 435-479 (adjusted from 479)
+2025-10-18 06:01:48,734 - MainProcess - INFO - Chunk 6: pages 480-524 (adjusted from 524)
+2025-10-18 06:01:48,740 - MainProcess - INFO - Chunk 7: pages 525-569 (adjusted from 569)
+2025-10-18 06:01:48,740 - MainProcess - INFO - Chunk 8: pages 570-608 (adjusted from 608)
+2025-10-18 06:02:13,020 - MainProcess - INFO - Letter B extraction: 24.68s, 2395 entries
+2025-10-18 06:02:13,120 - MainProcess - INFO - Starting parsing for Letter B
+2025-10-18 06:02:24,660 - MainProcess - INFO - Letter B parsing: 11.54s
+2025-10-18 06:02:24,916 - MainProcess - INFO - Starting restructuring for Letter B
+2025-10-18 06:02:24,976 - MainProcess - INFO - Letter B restructuring: 0.06s
+2025-10-18 06:02:25,182 - MainProcess - INFO - Starting extraction for Letter C
+2025-10-18 06:02:25,182 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:02:25,285 - MainProcess - INFO - Chunk 1: pages 609-653 (adjusted from 653)
+2025-10-18 06:02:25,288 - MainProcess - INFO - Chunk 2: pages 654-698 (adjusted from 698)
+2025-10-18 06:02:25,291 - MainProcess - INFO - Chunk 3: pages 699-743 (adjusted from 743)
+2025-10-18 06:02:25,293 - MainProcess - INFO - Chunk 4: pages 744-788 (adjusted from 788)
+2025-10-18 06:02:25,293 - MainProcess - INFO - Chunk 5: pages 789-791 (adjusted from 791)
+2025-10-18 06:02:37,630 - MainProcess - INFO - Letter C extraction: 12.45s, 1499 entries
+2025-10-18 06:02:37,659 - MainProcess - INFO - Starting parsing for Letter C
+2025-10-18 06:02:40,833 - MainProcess - INFO - Letter C parsing: 3.17s
+2025-10-18 06:02:40,978 - MainProcess - INFO - Starting restructuring for Letter C
+2025-10-18 06:02:41,043 - MainProcess - INFO - Letter C restructuring: 0.06s
+2025-10-18 06:02:41,148 - MainProcess - INFO - Starting extraction for Letter D
+2025-10-18 06:02:41,148 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:02:41,250 - MainProcess - INFO - Chunk 1: pages 792-836 (adjusted from 836)
+2025-10-18 06:02:41,253 - MainProcess - INFO - Chunk 2: pages 837-881 (adjusted from 881)
+2025-10-18 06:02:41,255 - MainProcess - INFO - Chunk 3: pages 882-926 (adjusted from 926)
+2025-10-18 06:02:41,261 - MainProcess - INFO - Chunk 4: pages 927-974 (adjusted from 971)
+2025-10-18 06:02:41,261 - MainProcess - INFO - Chunk 5: pages 972-993 (adjusted from 993)
+2025-10-18 06:02:54,145 - MainProcess - INFO - Letter D extraction: 13.00s, 1321 entries
+2025-10-18 06:02:54,173 - MainProcess - INFO - Starting parsing for Letter D
+2025-10-18 06:02:58,360 - MainProcess - INFO - Letter D parsing: 4.19s
+2025-10-18 06:02:58,510 - MainProcess - INFO - Starting restructuring for Letter D
+2025-10-18 06:02:58,560 - MainProcess - INFO - Letter D restructuring: 0.05s
+2025-10-18 06:02:58,664 - MainProcess - INFO - Starting extraction for Letter E
+2025-10-18 06:02:58,664 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:02:58,751 - MainProcess - INFO - Chunk 1: pages 994-1038 (adjusted from 1038)
+2025-10-18 06:02:58,751 - MainProcess - INFO - Chunk 2: pages 1039-1065 (adjusted from 1065)
+2025-10-18 06:03:06,520 - MainProcess - INFO - Letter E extraction: 7.86s, 607 entries
+2025-10-18 06:03:06,535 - MainProcess - INFO - Starting parsing for Letter E
+2025-10-18 06:03:07,943 - MainProcess - INFO - Letter E parsing: 1.41s
+2025-10-18 06:03:07,992 - MainProcess - INFO - Starting restructuring for Letter E
+2025-10-18 06:03:07,997 - MainProcess - INFO - Letter E restructuring: 0.00s
+2025-10-18 06:03:08,069 - MainProcess - INFO - Starting extraction for Letter F
+2025-10-18 06:03:08,069 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:03:08,074 - MainProcess - INFO - Chunk 1: pages 1066-1104 (adjusted from 1104)
+2025-10-18 06:03:14,126 - MainProcess - INFO - Letter F extraction: 6.06s, 352 entries
+2025-10-18 06:03:14,167 - MainProcess - INFO - Starting parsing for Letter F
+2025-10-18 06:03:14,727 - MainProcess - INFO - Letter F parsing: 0.56s
+2025-10-18 06:03:14,747 - MainProcess - INFO - Starting restructuring for Letter F
+2025-10-18 06:03:14,749 - MainProcess - INFO - Letter F restructuring: 0.00s
+2025-10-18 06:03:14,784 - MainProcess - INFO - Starting extraction for Letter G
+2025-10-18 06:03:14,784 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:03:14,867 - MainProcess - INFO - Chunk 1: pages 1105-1149 (adjusted from 1149)
+2025-10-18 06:03:14,868 - MainProcess - INFO - Chunk 2: pages 1150-1194 (adjusted from 1194)
+2025-10-18 06:03:14,871 - MainProcess - INFO - Chunk 3: pages 1195-1240 (adjusted from 1239)
+2025-10-18 06:03:14,874 - MainProcess - INFO - Chunk 4: pages 1240-1284 (adjusted from 1284)
+2025-10-18 06:03:14,875 - MainProcess - INFO - Chunk 5: pages 1285-1300 (adjusted from 1300)
+2025-10-18 06:03:27,487 - MainProcess - INFO - Letter G extraction: 12.70s, 1744 entries
+2025-10-18 06:03:27,511 - MainProcess - INFO - Starting parsing for Letter G
+2025-10-18 06:03:30,961 - MainProcess - INFO - Letter G parsing: 3.45s
+2025-10-18 06:03:31,121 - MainProcess - INFO - Starting restructuring for Letter G
+2025-10-18 06:03:31,132 - MainProcess - INFO - Letter G restructuring: 0.01s
+2025-10-18 06:03:31,253 - MainProcess - INFO - Starting extraction for Letter H
+2025-10-18 06:03:31,253 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:03:31,338 - MainProcess - INFO - Chunk 1: pages 1301-1345 (adjusted from 1345)
+2025-10-18 06:03:31,340 - MainProcess - INFO - Chunk 2: pages 1346-1390 (adjusted from 1390)
+2025-10-18 06:03:31,342 - MainProcess - INFO - Chunk 3: pages 1391-1435 (adjusted from 1435)
+2025-10-18 06:03:31,342 - MainProcess - INFO - Chunk 4: pages 1436-1464 (adjusted from 1464)
+2025-10-18 06:03:42,232 - MainProcess - INFO - Letter H extraction: 10.98s, 756 entries
+2025-10-18 06:03:42,258 - MainProcess - INFO - Starting parsing for Letter H
+2025-10-18 06:03:47,157 - MainProcess - INFO - Letter H parsing: 4.90s
+2025-10-18 06:03:47,263 - MainProcess - INFO - Starting restructuring for Letter H
+2025-10-18 06:03:47,268 - MainProcess - INFO - Letter H restructuring: 0.01s
+2025-10-18 06:03:47,381 - MainProcess - INFO - Starting extraction for Letter I
+2025-10-18 06:03:47,381 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:03:47,461 - MainProcess - INFO - Chunk 1: pages 1465-1509 (adjusted from 1509)
+2025-10-18 06:03:47,463 - MainProcess - INFO - Chunk 2: pages 1510-1554 (adjusted from 1554)
+2025-10-18 06:03:47,464 - MainProcess - INFO - Chunk 3: pages 1555-1565 (adjusted from 1565)
+2025-10-18 06:03:56,377 - MainProcess - INFO - Letter I extraction: 9.00s, 638 entries
+2025-10-18 06:03:56,393 - MainProcess - INFO - Starting parsing for Letter I
+2025-10-18 06:03:58,665 - MainProcess - INFO - Letter I parsing: 2.27s
+2025-10-18 06:03:58,730 - MainProcess - INFO - Starting restructuring for Letter I
+2025-10-18 06:03:58,733 - MainProcess - INFO - Letter I restructuring: 0.00s
+2025-10-18 06:03:58,802 - MainProcess - INFO - Starting extraction for Letter J
+2025-10-18 06:03:58,802 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:03:58,891 - MainProcess - INFO - Chunk 1: pages 1566-1610 (adjusted from 1610)
+2025-10-18 06:03:58,893 - MainProcess - INFO - Chunk 2: pages 1611-1655 (adjusted from 1655)
+2025-10-18 06:03:58,895 - MainProcess - INFO - Chunk 3: pages 1656-1700 (adjusted from 1700)
+2025-10-18 06:03:58,895 - MainProcess - INFO - Chunk 4: pages 1701-1707 (adjusted from 1707)
+2025-10-18 06:04:09,434 - MainProcess - INFO - Letter J extraction: 10.63s, 1146 entries
+2025-10-18 06:04:09,456 - MainProcess - INFO - Starting parsing for Letter J
+2025-10-18 06:04:12,213 - MainProcess - INFO - Letter J parsing: 2.76s
+2025-10-18 06:04:12,336 - MainProcess - INFO - Starting restructuring for Letter J
+2025-10-18 06:04:12,347 - MainProcess - INFO - Letter J restructuring: 0.01s
+2025-10-18 06:04:12,588 - MainProcess - INFO - Starting extraction for Letter K
+2025-10-18 06:04:12,588 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:04:12,680 - MainProcess - INFO - Chunk 1: pages 1708-1752 (adjusted from 1752)
+2025-10-18 06:04:12,682 - MainProcess - INFO - Chunk 2: pages 1753-1797 (adjusted from 1797)
+2025-10-18 06:04:12,687 - MainProcess - INFO - Chunk 3: pages 1798-1842 (adjusted from 1842)
+2025-10-18 06:04:12,690 - MainProcess - INFO - Chunk 4: pages 1843-1887 (adjusted from 1887)
+2025-10-18 06:04:12,696 - MainProcess - INFO - Chunk 5: pages 1888-1932 (adjusted from 1932)
+2025-10-18 06:04:12,702 - MainProcess - INFO - Chunk 6: pages 1933-1977 (adjusted from 1977)
+2025-10-18 06:04:12,705 - MainProcess - INFO - Chunk 7: pages 1978-2022 (adjusted from 2022)
+2025-10-18 06:04:12,710 - MainProcess - INFO - Chunk 8: pages 2023-2067 (adjusted from 2067)
+2025-10-18 06:04:12,714 - MainProcess - INFO - Chunk 9: pages 2068-2112 (adjusted from 2112)
+2025-10-18 06:04:12,717 - MainProcess - INFO - Chunk 10: pages 2113-2157 (adjusted from 2157)
+2025-10-18 06:04:12,720 - MainProcess - INFO - Chunk 11: pages 2158-2202 (adjusted from 2202)
+2025-10-18 06:04:12,723 - MainProcess - INFO - Chunk 12: pages 2203-2247 (adjusted from 2247)
+2025-10-18 06:04:12,725 - MainProcess - INFO - Chunk 13: pages 2248-2292 (adjusted from 2292)
+2025-10-18 06:04:12,726 - MainProcess - INFO - Chunk 14: pages 2293-2305 (adjusted from 2305)
+2025-10-18 06:04:47,208 - MainProcess - INFO - Letter K extraction: 34.62s, 4308 entries
+2025-10-18 06:04:47,490 - MainProcess - INFO - Starting parsing for Letter K
+2025-10-18 06:05:00,831 - MainProcess - INFO - Letter K parsing: 13.34s
+2025-10-18 06:05:01,276 - MainProcess - INFO - Starting restructuring for Letter K
+2025-10-18 06:05:01,303 - MainProcess - INFO - Letter K restructuring: 0.03s
+2025-10-18 06:05:01,559 - MainProcess - INFO - Starting extraction for Letter L
+2025-10-18 06:05:01,559 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:05:01,645 - MainProcess - INFO - Chunk 1: pages 2306-2350 (adjusted from 2350)
+2025-10-18 06:05:01,647 - MainProcess - INFO - Chunk 2: pages 2351-2395 (adjusted from 2395)
+2025-10-18 06:05:01,649 - MainProcess - INFO - Chunk 3: pages 2396-2440 (adjusted from 2440)
+2025-10-18 06:05:01,650 - MainProcess - INFO - Chunk 4: pages 2441-2485 (adjusted from 2485)
+2025-10-18 06:05:01,652 - MainProcess - INFO - Chunk 5: pages 2486-2530 (adjusted from 2530)
+2025-10-18 06:05:01,657 - MainProcess - INFO - Chunk 6: pages 2531-2575 (adjusted from 2575)
+2025-10-18 06:05:01,657 - MainProcess - INFO - Chunk 7: pages 2576-2597 (adjusted from 2597)
+2025-10-18 06:05:19,373 - MainProcess - INFO - Letter L extraction: 17.81s, 2059 entries
+2025-10-18 06:05:19,413 - MainProcess - INFO - Starting parsing for Letter L
+2025-10-18 06:05:24,773 - MainProcess - INFO - Letter L parsing: 5.36s
+2025-10-18 06:05:24,969 - MainProcess - INFO - Starting restructuring for Letter L
+2025-10-18 06:05:25,047 - MainProcess - INFO - Letter L restructuring: 0.08s
+2025-10-18 06:05:25,213 - MainProcess - INFO - Starting extraction for Letter M
+2025-10-18 06:05:25,213 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:05:25,297 - MainProcess - INFO - Chunk 1: pages 2598-2642 (adjusted from 2642)
+2025-10-18 06:05:25,298 - MainProcess - INFO - Chunk 2: pages 2643-2687 (adjusted from 2687)
+2025-10-18 06:05:25,300 - MainProcess - INFO - Chunk 3: pages 2688-2732 (adjusted from 2732)
+2025-10-18 06:05:25,303 - MainProcess - INFO - Chunk 4: pages 2733-2777 (adjusted from 2777)
+2025-10-18 06:05:25,305 - MainProcess - INFO - Chunk 5: pages 2778-2822 (adjusted from 2822)
+2025-10-18 06:05:25,306 - MainProcess - INFO - Chunk 6: pages 2823-2843 (adjusted from 2843)
+2025-10-18 06:05:39,821 - MainProcess - INFO - Letter M extraction: 14.61s, 2095 entries
+2025-10-18 06:05:39,887 - MainProcess - INFO - Starting parsing for Letter M
+2025-10-18 06:05:46,828 - MainProcess - INFO - Letter M parsing: 6.94s
+2025-10-18 06:05:47,014 - MainProcess - INFO - Starting restructuring for Letter M
+2025-10-18 06:05:47,075 - MainProcess - INFO - Letter M restructuring: 0.06s
+2025-10-18 06:05:47,186 - MainProcess - INFO - Starting extraction for Letter N
+2025-10-18 06:05:47,187 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:05:47,268 - MainProcess - INFO - Chunk 1: pages 2844-2888 (adjusted from 2888)
+2025-10-18 06:05:47,268 - MainProcess - INFO - Chunk 2: pages 2889-2922 (adjusted from 2922)
+2025-10-18 06:05:54,696 - MainProcess - INFO - Letter N extraction: 7.51s, 674 entries
+2025-10-18 06:05:54,707 - MainProcess - INFO - Starting parsing for Letter N
+2025-10-18 06:05:56,795 - MainProcess - INFO - Letter N parsing: 2.09s
+2025-10-18 06:05:56,853 - MainProcess - INFO - Starting restructuring for Letter N
+2025-10-18 06:05:56,857 - MainProcess - INFO - Letter N restructuring: 0.00s
+2025-10-18 06:05:56,928 - MainProcess - INFO - Starting extraction for Letter O
+2025-10-18 06:05:56,928 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:05:56,935 - MainProcess - INFO - Chunk 1: pages 2923-2961 (adjusted from 2961)
+2025-10-18 06:06:03,243 - MainProcess - INFO - Letter O extraction: 6.31s, 353 entries
+2025-10-18 06:06:03,250 - MainProcess - INFO - Starting parsing for Letter O
+2025-10-18 06:06:06,173 - MainProcess - INFO - Letter O parsing: 2.92s
+2025-10-18 06:06:06,203 - MainProcess - INFO - Starting restructuring for Letter O
+2025-10-18 06:06:06,204 - MainProcess - INFO - Letter O restructuring: 0.00s
+2025-10-18 06:06:06,506 - MainProcess - INFO - Starting extraction for Letter P
+2025-10-18 06:06:06,506 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:06:06,591 - MainProcess - INFO - Chunk 1: pages 2962-3006 (adjusted from 3006)
+2025-10-18 06:06:06,594 - MainProcess - INFO - Chunk 2: pages 3007-3051 (adjusted from 3051)
+2025-10-18 06:06:06,596 - MainProcess - INFO - Chunk 3: pages 3052-3096 (adjusted from 3096)
+2025-10-18 06:06:06,598 - MainProcess - INFO - Chunk 4: pages 3097-3141 (adjusted from 3141)
+2025-10-18 06:06:06,600 - MainProcess - INFO - Chunk 5: pages 3142-3186 (adjusted from 3186)
+2025-10-18 06:06:06,602 - MainProcess - INFO - Chunk 6: pages 3187-3231 (adjusted from 3231)
+2025-10-18 06:06:06,603 - MainProcess - INFO - Chunk 7: pages 3232-3276 (adjusted from 3276)
+2025-10-18 06:06:06,606 - MainProcess - INFO - Chunk 8: pages 3277-3321 (adjusted from 3321)
+2025-10-18 06:06:06,611 - MainProcess - INFO - Chunk 9: pages 3322-3367 (adjusted from 3366)
+2025-10-18 06:06:06,611 - MainProcess - INFO - Chunk 10: pages 3367-3372 (adjusted from 3372)
+2025-10-18 06:06:33,908 - MainProcess - INFO - Letter P extraction: 27.40s, 2945 entries
+2025-10-18 06:06:34,019 - MainProcess - INFO - Starting parsing for Letter P
+2025-10-18 06:06:43,059 - MainProcess - INFO - Letter P parsing: 9.04s
+2025-10-18 06:06:43,378 - MainProcess - INFO - Starting restructuring for Letter P
+2025-10-18 06:06:43,436 - MainProcess - INFO - Letter P restructuring: 0.06s
+2025-10-18 06:06:43,629 - MainProcess - INFO - Starting extraction for Letter Q
+2025-10-18 06:06:43,629 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:06:43,634 - MainProcess - INFO - Chunk 1: pages 3373-3374 (adjusted from 3374)
+2025-10-18 06:06:47,007 - MainProcess - INFO - Letter Q extraction: 3.38s, 22 entries
+2025-10-18 06:06:47,009 - MainProcess - INFO - Starting parsing for Letter Q
+2025-10-18 06:06:47,029 - MainProcess - INFO - Letter Q parsing: 0.02s
+2025-10-18 06:06:47,031 - MainProcess - INFO - Starting restructuring for Letter Q
+2025-10-18 06:06:47,031 - MainProcess - INFO - Letter Q restructuring: 0.00s
+2025-10-18 06:06:47,051 - MainProcess - INFO - Starting extraction for Letter R
+2025-10-18 06:06:47,051 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:06:47,148 - MainProcess - INFO - Chunk 1: pages 3375-3419 (adjusted from 3419)
+2025-10-18 06:06:47,150 - MainProcess - INFO - Chunk 2: pages 3420-3464 (adjusted from 3464)
+2025-10-18 06:06:47,152 - MainProcess - INFO - Chunk 3: pages 3465-3509 (adjusted from 3509)
+2025-10-18 06:06:47,155 - MainProcess - INFO - Chunk 4: pages 3510-3554 (adjusted from 3554)
+2025-10-18 06:06:47,157 - MainProcess - INFO - Chunk 5: pages 3555-3599 (adjusted from 3599)
+2025-10-18 06:06:47,157 - MainProcess - INFO - Chunk 6: pages 3600-3635 (adjusted from 3635)
+2025-10-18 06:07:02,272 - MainProcess - INFO - Letter R extraction: 15.22s, 1741 entries
+2025-10-18 06:07:02,343 - MainProcess - INFO - Starting parsing for Letter R
+2025-10-18 06:07:08,081 - MainProcess - INFO - Letter R parsing: 5.74s
+2025-10-18 06:07:08,281 - MainProcess - INFO - Starting restructuring for Letter R
+2025-10-18 06:07:08,295 - MainProcess - INFO - Letter R restructuring: 0.01s
+2025-10-18 06:07:08,435 - MainProcess - INFO - Starting extraction for Letter S
+2025-10-18 06:07:08,435 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:07:08,549 - MainProcess - INFO - Chunk 1: pages 3636-3680 (adjusted from 3680)
+2025-10-18 06:07:08,551 - MainProcess - INFO - Chunk 2: pages 3681-3725 (adjusted from 3725)
+2025-10-18 06:07:08,553 - MainProcess - INFO - Chunk 3: pages 3726-3770 (adjusted from 3770)
+2025-10-18 06:07:08,555 - MainProcess - INFO - Chunk 4: pages 3771-3815 (adjusted from 3815)
+2025-10-18 06:07:08,557 - MainProcess - INFO - Chunk 5: pages 3816-3860 (adjusted from 3860)
+2025-10-18 06:07:08,560 - MainProcess - INFO - Chunk 6: pages 3861-3905 (adjusted from 3905)
+2025-10-18 06:07:08,563 - MainProcess - INFO - Chunk 7: pages 3906-3950 (adjusted from 3950)
+2025-10-18 06:07:08,567 - MainProcess - INFO - Chunk 8: pages 3951-3995 (adjusted from 3995)
+2025-10-18 06:07:08,568 - MainProcess - INFO - Chunk 9: pages 3996-4040 (adjusted from 4040)
+2025-10-18 06:07:08,571 - MainProcess - INFO - Chunk 10: pages 4041-4085 (adjusted from 4085)
+2025-10-18 06:07:08,574 - MainProcess - INFO - Chunk 11: pages 4086-4130 (adjusted from 4130)
+2025-10-18 06:07:08,574 - MainProcess - INFO - Chunk 12: pages 4131-4172 (adjusted from 4172)
+2025-10-18 06:07:40,768 - MainProcess - INFO - Letter S extraction: 32.33s, 3910 entries
+2025-10-18 06:07:40,974 - MainProcess - INFO - Starting parsing for Letter S
+2025-10-18 06:07:51,619 - MainProcess - INFO - Letter S parsing: 10.65s
+2025-10-18 06:07:51,978 - MainProcess - INFO - Starting restructuring for Letter S
+2025-10-18 06:07:52,003 - MainProcess - INFO - Letter S restructuring: 0.02s
+2025-10-18 06:07:52,304 - MainProcess - INFO - Starting extraction for Letter T
+2025-10-18 06:07:52,305 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:07:52,393 - MainProcess - INFO - Chunk 1: pages 4173-4217 (adjusted from 4217)
+2025-10-18 06:07:52,397 - MainProcess - INFO - Chunk 2: pages 4218-4262 (adjusted from 4262)
+2025-10-18 06:07:52,402 - MainProcess - INFO - Chunk 3: pages 4263-4309 (adjusted from 4307)
+2025-10-18 06:07:52,407 - MainProcess - INFO - Chunk 4: pages 4308-4353 (adjusted from 4352)
+2025-10-18 06:07:52,411 - MainProcess - INFO - Chunk 5: pages 4353-4397 (adjusted from 4397)
+2025-10-18 06:07:52,413 - MainProcess - INFO - Chunk 6: pages 4398-4442 (adjusted from 4442)
+2025-10-18 06:07:52,414 - MainProcess - INFO - Chunk 7: pages 4443-4487 (adjusted from 4487)
+2025-10-18 06:07:52,417 - MainProcess - INFO - Chunk 8: pages 4488-4532 (adjusted from 4532)
+2025-10-18 06:07:52,422 - MainProcess - INFO - Chunk 9: pages 4533-4577 (adjusted from 4577)
+2025-10-18 06:07:52,425 - MainProcess - INFO - Chunk 10: pages 4578-4622 (adjusted from 4622)
+2025-10-18 06:07:52,427 - MainProcess - INFO - Chunk 11: pages 4623-4667 (adjusted from 4667)
+2025-10-18 06:07:52,428 - MainProcess - INFO - Chunk 12: pages 4668-4673 (adjusted from 4673)
+2025-10-18 06:08:24,773 - MainProcess - INFO - Letter T extraction: 32.47s, 2663 entries
+2025-10-18 06:08:25,065 - MainProcess - INFO - Starting parsing for Letter T
+2025-10-18 06:08:41,971 - MainProcess - INFO - Letter T parsing: 16.91s
+2025-10-18 06:08:42,319 - MainProcess - INFO - Starting restructuring for Letter T
+2025-10-18 06:08:42,343 - MainProcess - INFO - Letter T restructuring: 0.02s
+2025-10-18 06:08:42,563 - MainProcess - INFO - Starting extraction for Letter U
+2025-10-18 06:08:42,563 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:08:42,648 - MainProcess - INFO - Chunk 1: pages 4674-4719 (adjusted from 4718)
+2025-10-18 06:08:42,650 - MainProcess - INFO - Chunk 2: pages 4719-4763 (adjusted from 4763)
+2025-10-18 06:08:42,650 - MainProcess - INFO - Chunk 3: pages 4764-4770 (adjusted from 4770)
+2025-10-18 06:08:52,450 - MainProcess - INFO - Letter U extraction: 9.89s, 514 entries
+2025-10-18 06:08:52,466 - MainProcess - INFO - Starting parsing for Letter U
+2025-10-18 06:08:55,207 - MainProcess - INFO - Letter U parsing: 2.74s
+2025-10-18 06:08:55,283 - MainProcess - INFO - Starting restructuring for Letter U
+2025-10-18 06:08:55,287 - MainProcess - INFO - Letter U restructuring: 0.00s
+2025-10-18 06:08:55,359 - MainProcess - INFO - Starting extraction for Letter V
+2025-10-18 06:08:55,359 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:08:55,367 - MainProcess - INFO - Chunk 1: pages 4771-4784 (adjusted from 4784)
+2025-10-18 06:08:59,778 - MainProcess - INFO - Letter V extraction: 4.42s, 143 entries
+2025-10-18 06:08:59,781 - MainProcess - INFO - Starting parsing for Letter V
+2025-10-18 06:09:00,191 - MainProcess - INFO - Letter V parsing: 0.41s
+2025-10-18 06:09:00,200 - MainProcess - INFO - Starting restructuring for Letter V
+2025-10-18 06:09:00,201 - MainProcess - INFO - Letter V restructuring: 0.00s
+2025-10-18 06:09:00,264 - MainProcess - INFO - Starting extraction for Letter W
+2025-10-18 06:09:00,264 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:09:00,271 - MainProcess - INFO - Chunk 1: pages 4785-4825 (adjusted from 4825)
+2025-10-18 06:09:06,757 - MainProcess - INFO - Letter W extraction: 6.49s, 293 entries
+2025-10-18 06:09:06,762 - MainProcess - INFO - Starting parsing for Letter W
+2025-10-18 06:09:08,116 - MainProcess - INFO - Letter W parsing: 1.35s
+2025-10-18 06:09:08,142 - MainProcess - INFO - Starting restructuring for Letter W
+2025-10-18 06:09:08,145 - MainProcess - INFO - Letter W restructuring: 0.00s
+2025-10-18 06:09:08,184 - MainProcess - INFO - Starting extraction for Letter X
+2025-10-18 06:09:08,185 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:09:08,191 - MainProcess - INFO - Chunk 1: pages 4826-4827 (adjusted from 4827)
+2025-10-18 06:09:11,712 - MainProcess - INFO - Letter X extraction: 3.53s, 19 entries
+2025-10-18 06:09:11,715 - MainProcess - INFO - Starting parsing for Letter X
+2025-10-18 06:09:11,765 - MainProcess - INFO - Letter X parsing: 0.05s
+2025-10-18 06:09:11,768 - MainProcess - INFO - Starting restructuring for Letter X
+2025-10-18 06:09:11,768 - MainProcess - INFO - Letter X restructuring: 0.00s
+2025-10-18 06:09:11,774 - MainProcess - INFO - Starting extraction for Letter Y
+2025-10-18 06:09:11,774 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:09:11,781 - MainProcess - INFO - Chunk 1: pages 4828-4836 (adjusted from 4836)
+2025-10-18 06:09:15,799 - MainProcess - INFO - Letter Y extraction: 4.03s, 71 entries
+2025-10-18 06:09:15,802 - MainProcess - INFO - Starting parsing for Letter Y
+2025-10-18 06:09:16,109 - MainProcess - INFO - Letter Y parsing: 0.31s
+2025-10-18 06:09:16,116 - MainProcess - INFO - Starting restructuring for Letter Y
+2025-10-18 06:09:16,117 - MainProcess - INFO - Letter Y restructuring: 0.00s
+2025-10-18 06:09:16,135 - MainProcess - INFO - Starting extraction for Letter Z
+2025-10-18 06:09:16,135 - MainProcess - INFO - Finding safe chunk boundaries...
+2025-10-18 06:09:16,143 - MainProcess - INFO - Chunk 1: pages 4837-4846 (adjusted from 4846)
+2025-10-18 06:09:20,641 - MainProcess - INFO - Letter Z extraction: 4.51s, 96 entries
+2025-10-18 06:09:20,645 - MainProcess - INFO - Starting parsing for Letter Z
+2025-10-18 06:09:20,838 - MainProcess - INFO - Letter Z parsing: 0.19s
+2025-10-18 06:09:20,848 - MainProcess - INFO - Starting restructuring for Letter Z
+2025-10-18 06:09:20,849 - MainProcess - INFO - Letter Z restructuring: 0.00s

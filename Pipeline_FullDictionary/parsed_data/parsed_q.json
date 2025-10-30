@@ -1,0 +1,594 @@
+[
+  {
+    "term": "q",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-17 abjad Rumi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-17 abjad Rumi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qada I;",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "~ hajat (besar)  buang air (besar).",
+        "classified_sentences": [
+          {
+            "text": "~ hajat (besar)",
+            "classification": "Sample Term",
+            "original_text": "~ hajat (besar)  buang air (besar)."
+          },
+          {
+            "text": "buang air (besar).",
+            "classification": "Sample Term Definition",
+            "original_text": "~ hajat (besar)  buang air (besar).",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qada",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "menggantikan (mencukupkan, membayar) fardu yg ketinggalan;  ~ puasa  berpuasa utk mencukupkan (membayar) puasa yg tertinggal;  ~  sembahyang   bersembahyang  utk  mengganti  (membayar)  sembahyang yg tertinggal;",
+        "classified_sentences": [
+          {
+            "text": "menggantikan (mencukupkan, membayar) fardu yg ketinggalan",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ puasa",
+            "classification": "Sample Term",
+            "original_text": "~ puasa  berpuasa utk mencukupkan (membayar) puasa yg tertinggal"
+          },
+          {
+            "text": "berpuasa utk mencukupkan (membayar) puasa yg tertinggal",
+            "classification": "Sample Term Definition",
+            "original_text": "~ puasa  berpuasa utk mencukupkan (membayar) puasa yg tertinggal",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ sembahyang",
+            "classification": "Sample Term",
+            "original_text": "~  sembahyang   bersembahyang  utk  mengganti  (membayar)  sembahyang yg tertinggal"
+          },
+          {
+            "text": "bersembahyang utk mengganti (membayar) sembahyang yg tertinggal",
+            "classification": "Sample Term Definition",
+            "original_text": "~  sembahyang   bersembahyang  utk  mengganti  (membayar)  sembahyang yg tertinggal",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 35
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengqada",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "melakukan qada:  kalau sakit dibolehkan tidak berpuasa,  tetapi mesti ~nya pd hari yg lain.",
+            "classified_sentences": [
+              {
+                "text": "melakukan qada",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "kalau sakit dibolehkan tidak berpuasa,  tetapi mesti ~nya pd hari yg lain.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qadak",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "hukum atau takdir Allah:  ~ dan qadar.",
+        "classified_sentences": [
+          {
+            "text": "hukum atau takdir Allah",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ dan qadar.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qadar",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "keputusan (ketentuan) Tuhan, takdir, untung:  orang Islam mesti  percaya akan ~ baik dan jahat.",
+        "classified_sentences": [
+          {
+            "text": "keputusan (ketentuan) Tuhan, takdir, untung",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "orang Islam mesti  percaya akan ~ baik dan jahat.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 15
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qadim",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tiada permulaan dan tiada pengakhirannya:  Tuhan yg ~;",
+        "classified_sentences": [
+          {
+            "text": "tiada permulaan dan tiada pengakhirannya",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "Tuhan yg ~",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 18
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "keqadiman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "keadaan atau perihal qadim:  ~   alam .",
+            "classified_sentences": [
+              {
+                "text": "keadaan atau perihal qadim",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "~   alam .",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qadim",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "masa yg akan datang, kemudian hari;",
+        "classified_sentences": [
+          {
+            "text": "masa yg akan datang, kemudian hari",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 12
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengqadimkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "menelah, meramalkan.",
+            "classified_sentences": [
+              {
+                "text": "menelah, meramalkan.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qaf",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-21 abjad Arab (mempunyai nilai 100);",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-21 abjad Arab (mempunyai nilai 100)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "huruf ke-24 abjad  Jawi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-24 abjad  Jawi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qalqalah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bunyi akhir huruf (qaf, ta (tO), ba, jim, dal) dgn nyata dan  melantun ketika wakaf.",
+        "classified_sentences": [
+          {
+            "text": "bunyi akhir huruf (qaf, ta (tO), ba, jim, dal) dgn nyata dan  melantun ketika wakaf.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 17
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qanaah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sikap berpada-pada, iaitu berpuas hati dgn apa yg ada.",
+        "classified_sentences": [
+          {
+            "text": "sikap berpada-pada, iaitu berpuas hati dgn apa yg ada.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 10
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qari",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pembaca Quran (lelaki).",
+        "classified_sentences": [
+          {
+            "text": "pembaca Quran (lelaki).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qariah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pembaca Quran (wanita).",
+        "classified_sentences": [
+          {
+            "text": "pembaca Quran (wanita).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qasar",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kelonggaran yg dibenarkan bagi musafir utk memendekkan solat  fardu yg empat rakaat kpd dua rakaat (dgn syarat yg dibolehkan):  sembahyang ~;",
+        "classified_sentences": [
+          {
+            "text": "kelonggaran yg dibenarkan bagi musafir utk memendekkan solat  fardu yg empat rakaat kpd dua rakaat (dgn syarat yg dibolehkan)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "sembahyang ~",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 22
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengqasarkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "memendekkan solat fardu empat rakaat kpd dua  rakaat dgn syarat yg dibolehkan.",
+            "classified_sentences": [
+              {
+                "text": "memendekkan solat fardu empat rakaat kpd dua  rakaat dgn syarat yg dibolehkan.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 13
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qasidah",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj syair Arab yg dilagukan;",
+        "classified_sentences": [
+          {
+            "text": "sj syair Arab yg dilagukan",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 10
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "berqasidah",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "menyanyikan qasidah.",
+            "classified_sentences": [
+              {
+                "text": "menyanyikan qasidah.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qiamullail",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "berjaga pd waktu malam utk beribadat (spt bersembahyang  sunat, berzikir, berdoa).",
+        "classified_sentences": [
+          {
+            "text": "berjaga pd waktu malam utk beribadat (spt bersembahyang  sunat, berzikir, berdoa).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 13
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qidam",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tiada permulaan dan tiada pengakhirannya (bkn sifat Allah).",
+        "classified_sentences": [
+          {
+            "text": "tiada permulaan dan tiada pengakhirannya (bkn sifat Allah).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qiraah, qiraat",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bacaan:  al-Quran disempurnakan dgn ~ yg berlainan.",
+        "classified_sentences": [
+          {
+            "text": "bacaan",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "al-Quran disempurnakan dgn ~ yg berlainan.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qiran",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  haji ~  ibadah haji dan umrah yg dikerjakan serentak dlm bulan  haji, dan dikenakan dam.",
+        "classified_sentences": [
+          {
+            "text": "= haji ~",
+            "classification": "Sample Term",
+            "original_text": "=  haji ~  ibadah haji dan umrah yg dikerjakan serentak dlm bulan  haji, dan dikenakan dam."
+          },
+          {
+            "text": "ibadah haji dan umrah yg dikerjakan serentak dlm bulan haji, dan dikenakan dam.",
+            "classification": "Sample Term Definition",
+            "original_text": "=  haji ~  ibadah haji dan umrah yg dikerjakan serentak dlm bulan  haji, dan dikenakan dam.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 17
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qisas",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  hukum ~  hukuman bunuh (sbg pembalasan).",
+        "classified_sentences": [
+          {
+            "text": "= hukum ~",
+            "classification": "Sample Term",
+            "original_text": "=  hukum ~  hukuman bunuh (sbg pembalasan)."
+          },
+          {
+            "text": "hukuman bunuh (sbg pembalasan).",
+            "classification": "Sample Term Definition",
+            "original_text": "=  hukum ~  hukuman bunuh (sbg pembalasan).",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "qunut",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  doa ~  doa supaya dijauhkan sesuatu bala atau memohon sesuatu  pertolongan drpd Allah yg dibaca pd waktu tertentu (pd rakaat kedua  sembahyang subuh, bermula pd malam ke-15 bertarawih pd bulan  Ramadan, dll).",
+        "classified_sentences": [
+          {
+            "text": "= doa ~",
+            "classification": "Sample Term",
+            "original_text": "=  doa ~  doa supaya dijauhkan sesuatu bala atau memohon sesuatu  pertolongan drpd Allah yg dibaca pd waktu tertentu (pd rakaat kedua  sembahyang subuh, bermula pd malam ke-15 bertarawih pd bulan  Ramadan, dll)."
+          },
+          {
+            "text": "doa supaya dijauhkan sesuatu bala atau memohon sesuatu pertolongan drpd Allah yg dibaca pd waktu tertentu (pd rakaat kedua sembahyang subuh, bermula pd malam ke-15 bertarawih pd bulan Ramadan, dll).",
+            "classification": "Sample Term Definition",
+            "original_text": "=  doa ~  doa supaya dijauhkan sesuatu bala atau memohon sesuatu  pertolongan drpd Allah yg dibaca pd waktu tertentu (pd rakaat kedua  sembahyang subuh, bermula pd malam ke-15 bertarawih pd bulan  Ramadan, dll).",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 34
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Quraisy",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "suku bangsa Arab.",
+        "classified_sentences": [
+          {
+            "text": "suku bangsa Arab.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Quran",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  al-~  kitab suci yg diturunkan oleh Allah kpd Nabi Muhammad  SAW utk menjadi panduan hidup manusia (utk dunia dan akhirat):   membaca dan menghafaz ~; ~ buruk  ki sesuatu yg tidak boleh  diharapkan atau tidak berguna lagi tetapi masih dihormati kerana  sebab-sebab tertentu.",
+        "classified_sentences": [
+          {
+            "text": "= al-~",
+            "classification": "Sample Term",
+            "original_text": "=  al-~  kitab suci yg diturunkan oleh Allah kpd Nabi Muhammad  SAW utk menjadi panduan hidup manusia (utk dunia dan akhirat)"
+          },
+          {
+            "text": "kitab suci yg diturunkan oleh Allah kpd Nabi Muhammad SAW utk menjadi panduan hidup manusia (utk dunia dan akhirat)",
+            "classification": "Sample Term Definition",
+            "original_text": "=  al-~  kitab suci yg diturunkan oleh Allah kpd Nabi Muhammad  SAW utk menjadi panduan hidup manusia (utk dunia dan akhirat)",
+            "lettered_parts": []
+          },
+          {
+            "text": "membaca dan menghafaz ~",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ buruk",
+            "classification": "Sample Term",
+            "original_text": "~ buruk  ki sesuatu yg tidak boleh  diharapkan atau tidak berguna lagi tetapi masih dihormati kerana  sebab-sebab tertentu."
+          },
+          {
+            "text": "ki sesuatu yg tidak boleh diharapkan atau tidak berguna lagi tetapi masih dihormati kerana sebab-sebab tertentu.",
+            "classification": "Sample Term Definition",
+            "original_text": "~ buruk  ki sesuatu yg tidak boleh  diharapkan atau tidak berguna lagi tetapi masih dihormati kerana  sebab-sebab tertentu.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 45
+      }
+    ],
+    "sub_terms": []
+  }
+]

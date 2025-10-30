@@ -1,0 +1,2512 @@
+[
+  {
+    "term": "y",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-25 abjad Rumi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-25 abjad Rumi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Y",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "simbol kimia bagi itrium.",
+        "classified_sentences": [
+          {
+            "text": "simbol kimia bagi itrium.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Y2K",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(Komp) gangguan pd sistem komputer disebabkan oleh kegagalan  komputer mengenal pasti data menjelang tahun 2000 sehingga  boleh menimbulkan pelbagai masalah kpd pengguna komputer,  pepijat alaf.",
+        "classified_sentences": [
+          {
+            "text": "(Komp) gangguan pd sistem komputer disebabkan oleh kegagalan  komputer mengenal pasti data menjelang tahun 2000 sehingga  boleh menimbulkan pelbagai masalah kpd pengguna komputer,  pepijat alaf.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 25
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ya",
+    "origin": "I",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-29 abjad Arab (mempunyai nilai 10);",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-29 abjad Arab (mempunyai nilai 10)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "huruf ke-34  abjad Jawi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-34  abjad Jawi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ya",
+    "origin": "II",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sr kata utk menyatakan benar (setuju), memang benar, betul:  ~ ,  saya ada dua orang anak; ~kah engkau ini yg bernama Tuanku  Malim Deman?; ~ tak ~ (juga)  bp memang benar (betul), benar  (betul) juga;",
+        "classified_sentences": [
+          {
+            "text": "sr kata utk menyatakan benar (setuju), memang benar, betul",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ ,  saya ada dua orang anak",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~kah engkau ini yg bernama Tuanku  Malim Deman?",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ tak ~ (juga)",
+            "classification": "Sample Term",
+            "original_text": "~ tak ~ (juga)  bp memang benar (betul), benar  (betul) juga"
+          },
+          {
+            "text": "bp memang benar (betul), benar (betul) juga",
+            "classification": "Sample Term Definition",
+            "original_text": "~ tak ~ (juga)  bp memang benar (betul), benar  (betul) juga",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 34
+      },
+      {
+        "sense": "2",
+        "original_definition": "sr kata utk menyatakan sanggup (melakukan  sesuatu dll), baiklah:  ~lah patik membawa Duli Yang Dipertuan  lari;",
+        "classified_sentences": [
+          {
+            "text": "sr kata utk menyatakan sanggup (melakukan  sesuatu dll), baiklah",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~lah patik membawa Duli Yang Dipertuan  lari",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 16
+      },
+      {
+        "sense": "3",
+        "original_definition": "kata utk menyahut panggilan orang, saya:  ~   pak cik;",
+        "classified_sentences": [
+          {
+            "text": "kata utk menyahut panggilan orang, saya",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~   pak cik",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "mengeyakan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mengatakan ya, membenarkan, menyungguhkan:  lebih baik engkau yakan saja akan kata-katanya;     ia II.",
+            "classified_sentences": [
+              {
+                "text": "mengatakan ya, membenarkan, menyungguhkan",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "lebih baik engkau yakan saja akan kata-katanya",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "   *ia* *II.*",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ya",
+    "origin": "III",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sr kata utk memanggil (menarik perhatian dll), hai, wahai:  ~   Allah,  ~ Rabbi, ~ Saidi.",
+        "classified_sentences": [
+          {
+            "text": "sr kata utk memanggil (menarik perhatian dll), hai, wahai",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~   Allah,  ~ Rabbi, ~ Saidi.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 15
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ya",
+    "origin": "IV",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kata yg digunakan pd hujung ayat sbg bertanya atau utk  mendapatkan kepastian, ... bukan?:  dia orang kaya ~?",
+        "classified_sentences": [
+          {
+            "text": "kata yg digunakan pd hujung ayat sbg bertanya atau utk  mendapatkan kepastian, ... bukan?",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "dia orang kaya ~?",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 18
+      },
+      {
+        "sense": "2",
+        "original_definition": "kata  tambahan yg merupakan atau menguatkan pertanyaan kpd diri  sendiri, agaknya, gerangan, tah:  siapa ~ yg berjalan itu?",
+        "classified_sentences": [
+          {
+            "text": "kata  tambahan yg merupakan atau menguatkan pertanyaan kpd diri  sendiri, agaknya, gerangan, tah",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "siapa ~ yg berjalan itu?",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 18
+      },
+      {
+        "sense": "3",
+        "original_definition": "kata  utk menguatkan maksud kata sebelumnya:  besok kita jumpa lagi  ~.",
+        "classified_sentences": [
+          {
+            "text": "kata  utk menguatkan maksud kata sebelumnya",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "besok kita jumpa lagi  ~.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 11
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YA",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Arif.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Arif.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YAA",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Amat Arif.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Amat Arif.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YAB",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Amat Berhormat.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Amat Berhormat.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yad",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tangan (orang);",
+        "classified_sentences": [
+          {
+            "text": "tangan (orang)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      },
+      {
+        "sense": "2",
+        "original_definition": "kaki yg di hadapan (bagi binatang yg  berkaki empat);",
+        "classified_sentences": [
+          {
+            "text": "kaki yg di hadapan (bagi binatang yg  berkaki empat)",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      },
+      {
+        "sense": "3",
+        "original_definition": "sayap (burung dll).",
+        "classified_sentences": [
+          {
+            "text": "sayap (burung dll).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YADIM",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "akronim bagi Yayasan Dakwah Islamiah Malaysia.",
+        "classified_sentences": [
+          {
+            "text": "akronim bagi Yayasan Dakwah Islamiah Malaysia.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Yahudi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  orang ~  bangsa yg berasal dr Israel (keturunan Yuda);  agama  ~  agama yg dianuti oleh orang Israel;",
+        "classified_sentences": [
+          {
+            "text": "= orang ~",
+            "classification": "Sample Term",
+            "original_text": "=  orang ~  bangsa yg berasal dr Israel (keturunan Yuda)"
+          },
+          {
+            "text": "bangsa yg berasal dr Israel (keturunan Yuda)",
+            "classification": "Sample Term Definition",
+            "original_text": "=  orang ~  bangsa yg berasal dr Israel (keturunan Yuda)",
+            "lettered_parts": []
+          },
+          {
+            "text": "agama ~",
+            "classification": "Sample Term",
+            "original_text": "agama  ~  agama yg dianuti oleh orang Israel"
+          },
+          {
+            "text": "agama yg dianuti oleh orang Israel",
+            "classification": "Sample Term Definition",
+            "original_text": "agama  ~  agama yg dianuti oleh orang Israel",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 26
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "meyahudikan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "menjadikan seseorang Yahudi:  setiap anak yg  dilahirkan adalah suci, tetapi ibu bapalah yg mencorakkannya  sama ada ~nya atau menasranikannya;",
+            "classified_sentences": [
+              {
+                "text": "menjadikan seseorang Yahudi",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "setiap anak yg  dilahirkan adalah suci, tetapi ibu bapalah yg mencorakkannya  sama ada ~nya atau menasranikannya",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 27
+          }
+        ]
+      },
+      {
+        "sub_term": "memperyahudikan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "ki memandang hina (rendah, keji, dll),  mengejikan.",
+            "classified_sentences": [
+              {
+                "text": "ki memandang hina (rendah, keji, dll),  mengejikan.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Yahudiah",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "golongan Yahudi, orang-orang Yahudi.",
+        "classified_sentences": [
+          {
+            "text": "golongan Yahudi, orang-orang Yahudi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yahum;",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "angin ~  angin yg berpuput dr buritan kapal dll.",
+        "classified_sentences": [
+          {
+            "text": "angin ~",
+            "classification": "Sample Term",
+            "original_text": "angin ~  angin yg berpuput dr buritan kapal dll."
+          },
+          {
+            "text": "angin yg berpuput dr buritan kapal dll.",
+            "classification": "Sample Term Definition",
+            "original_text": "angin ~  angin yg berpuput dr buritan kapal dll.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yais",
+    "origin": "Id",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "peringkat mulai tidak datang bulan lagi (bagi perempuan yg  berumur di antara 45 dgn 50 tahun), mati (habis, putus) haid.",
+        "classified_sentences": [
+          {
+            "text": "peringkat mulai tidak datang bulan lagi (bagi perempuan yg  berumur di antara 45 dgn 50 tahun), mati (habis, putus) haid.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 21
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Yakjuj wa Makjuj",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "dua suku bangsa yg dipercayai akan  membinasakan dunia apabila hampir kiamat.",
+        "classified_sentences": [
+          {
+            "text": "dua suku bangsa yg dipercayai akan  membinasakan dunia apabila hampir kiamat.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 15
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yak I;",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "belacak ~, melacak ~  terlalu banyak hingga bertimbun-timbun  (buah-buahan, ikan, dll);",
+        "classified_sentences": [
+          {
+            "text": "belacak ~, melacak ~",
+            "classification": "Sample Term",
+            "original_text": "belacak ~, melacak ~  terlalu banyak hingga bertimbun-timbun  (buah-buahan, ikan, dll)"
+          },
+          {
+            "text": "terlalu banyak hingga bertimbun-timbun (buah-buahan, ikan, dll)",
+            "classification": "Sample Term Definition",
+            "original_text": "belacak ~, melacak ~  terlalu banyak hingga bertimbun-timbun  (buah-buahan, ikan, dll)",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 17
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "beryak-yak, teryak-yak",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "terlalu banyak.",
+            "classified_sentences": [
+              {
+                "text": "terlalu banyak.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yak",
+    "origin": "II",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj lembu yg bertanduk panjang, berbulu tebal dan berjumbai- jumbai, yg terdapat terutamanya di kawasan pergunungan  Himalaya dan di Tibet,  Bos grunniens .",
+        "classified_sentences": [
+          {
+            "text": "sj lembu yg bertanduk panjang, berbulu tebal dan berjumbai- jumbai, yg terdapat terutamanya di kawasan pergunungan  Himalaya dan di Tibet,  Bos grunniens .",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 21
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yakin",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "betul-betul percaya (tentang kebenaran, kemampuan, dll sesuatu  atau seseorang), tidak ragu-ragu (syak-syak) lagi, pasti benar:  dia  masih tetap ~ bahawa jalan yg ditempuhnya bukanlah jalan yg  salah; mengetahui dgn ~ akan arah kiblat; kami ~ dia akan  berjaya dlm pertandingan itu; berkata dgn ~  berkata dgn  sungguh-sungguh;",
+        "classified_sentences": [
+          {
+            "text": "betul-betul percaya (tentang kebenaran, kemampuan, dll sesuatu  atau seseorang), tidak ragu-ragu (syak-syak) lagi, pasti benar",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "dia  masih tetap ~ bahawa jalan yg ditempuhnya bukanlah jalan yg  salah",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "mengetahui dgn ~ akan arah kiblat",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "kami ~ dia akan  berjaya dlm pertandingan itu",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "dgn ~",
+            "classification": "Sample Term",
+            "original_text": "berkata dgn ~  berkata dgn  sungguh-sungguh"
+          },
+          {
+            "text": "berkata berkata dgn sungguh-sungguh",
+            "classification": "Sample Term Definition",
+            "original_text": "berkata dgn ~  berkata dgn  sungguh-sungguh",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 47
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "meyakini",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "yakin (akan), mempercayai benar-benar (akan):  setelah ~ bahawa tidak ada orang yg mengintip, barulah dia  membuka peti itu; dia ~ kesanggupannya melawan musuh;",
+            "classified_sentences": [
+              {
+                "text": "yakin (akan), mempercayai benar-benar (akan)",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "setelah ~ bahawa tidak ada orang yg mengintip, barulah dia  membuka peti itu",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "dia ~ kesanggupannya melawan musuh",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 27
+          },
+          {
+            "sense": "2",
+            "original_definition": "=",
+            "classified_sentences": [
+              {
+                "text": "=",
+                "classification": "Unknown"
+              }
+            ],
+            "metadata_count": 27
+          }
+        ]
+      },
+      {
+        "sub_term": "meyakin-yakini",
+        "definitions": [
+          {
+            "sense": "3",
+            "original_definition": "menaruh  keyakinan pd;",
+            "classified_sentences": [
+              {
+                "text": "menaruh  keyakinan pd",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 16
+          }
+        ]
+      },
+      {
+        "sub_term": "meyakinkan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "menyaksikan sendiri supaya yakin, mengesahkan  sendiri, menentukan:  dia hendak ~ sendiri apakah adiknya ada  terlibat dlm perkara itu;",
+            "classified_sentences": [
+              {
+                "text": "menyaksikan sendiri supaya yakin, mengesahkan  sendiri, menentukan",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "dia hendak ~ sendiri apakah adiknya ada  terlibat dlm perkara itu",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 74
+          },
+          {
+            "sense": "2",
+            "original_definition": "menyebabkan yakin, menjadikan  yakin:  mereka tidak membawa apa-apa senjata utk ~ orang  Mekah bahawa kedatangan mereka bukanlah kerana hendak  berperang;",
+            "classified_sentences": [
+              {
+                "text": "menyebabkan yakin, menjadikan  *yakin*",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "mereka tidak membawa apa-apa senjata utk ~ orang  Mekah bahawa kedatangan mereka bukanlah kerana hendak  berperang",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 74
+          },
+          {
+            "sense": "3",
+            "original_definition": "dgn bersungguh-sungguh (membuat sesuatu), tidak  main-main, serius:  pelukisan masyarakat dlm kesusasteraan yg  bercorak sejarah kurang ~ kerana diselingi dongeng-dongeng  daerah;",
+            "classified_sentences": [
+              {
+                "text": "dgn bersungguh-sungguh (membuat sesuatu), tidak  main-main, serius",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "pelukisan masyarakat dlm kesusasteraan yg  bercorak sejarah kurang ~ kerana diselingi dongeng-dongeng  daerah",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 74
+          },
+          {
+            "sense": "4",
+            "original_definition": "menimbulkan keyakinan:  hujah yg ~;",
+            "classified_sentences": [
+              {
+                "text": "menimbulkan keyakinan",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "hujah yg ~",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 74
+          }
+        ]
+      },
+      {
+        "sub_term": "keyakinan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perihal yakin, kepercayaan yg sungguh-sungguh,  kepastian, kesungguhan, ketentuan:  kita akan menjalankan semula  kewajiban kita dgn penuh ~ bahawa Allah akan menjayakan cita- cita kita;",
+            "classified_sentences": [
+              {
+                "text": "perihal yakin, kepercayaan yg sungguh-sungguh,  kepastian, kesungguhan, ketentuan",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "kita akan menjalankan semula  kewajiban kita dgn penuh ~ bahawa Allah akan menjayakan cita- cita kita",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 29
+          }
+        ]
+      },
+      {
+        "sub_term": "berkeyakinan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "mempunyai keyakinan, mempercayai benar-benar:  ia ~ bahawa ayah dan ibunya selamat; ~ dlm apa jua bidang;",
+            "classified_sentences": [
+              {
+                "text": "mempunyai keyakinan, mempercayai benar-benar",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "ia ~ bahawa ayah dan ibunya selamat",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "~ dlm apa jua bidang",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 25
+          }
+        ]
+      },
+      {
+        "sub_term": "ketidakyakinan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "perihal (sikap, pendirian, dsb) tidak yakin:  ~   terhadap kemampuan bahasa Melayu wujud dlm masyarakat yg  mendapat pendidikan Inggeris.",
+            "classified_sentences": [
+              {
+                "text": "perihal (sikap, pendirian, dsb) tidak yakin",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "~   terhadap kemampuan bahasa Melayu wujud dlm masyarakat yg  mendapat pendidikan Inggeris.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yakis",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj kera besar yg hidup di tanah.",
+        "classified_sentences": [
+          {
+            "text": "sj kera besar yg hidup di tanah.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yakni",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "iaitu (diikuti oleh kalimat yg menjelaskan lagi maksud kalimat  sebelumnya):  majlis itu berhak bertindak dgn sendirinya, ~ dia  tidak semestinya mengikuti nasihat sesiapa.",
+        "classified_sentences": [
+          {
+            "text": "iaitu (diikuti oleh kalimat yg menjelaskan lagi maksud kalimat  sebelumnya)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "majlis itu berhak bertindak dgn sendirinya, ~ dia  tidak semestinya mengikuti nasihat sesiapa.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 23
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yakut",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj batu permata.",
+        "classified_sentences": [
+          {
+            "text": "sj batu permata.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yakuza",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pertubuhan jenayah Jepun yg terlibat dlm perjudian haram,  peras ugut dsb;",
+        "classified_sentences": [
+          {
+            "text": "pertubuhan jenayah Jepun yg terlibat dlm perjudian haram,  peras ugut dsb",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 11
+      },
+      {
+        "sense": "2",
+        "original_definition": "ahli kegiatan haram atau samseng Jepun.",
+        "classified_sentences": [
+          {
+            "text": "ahli kegiatan haram atau samseng Jepun.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yakyung",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj kumbang yg bertanduk, kumbang gajah, kumbang kelapa.",
+        "classified_sentences": [
+          {
+            "text": "sj kumbang yg bertanduk, kumbang gajah, kumbang kelapa.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YAM",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Amat Mulia.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Amat Mulia.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Yamtuan",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "Yang Dipertuan, baginda.",
+        "classified_sentences": [
+          {
+            "text": "Yang Dipertuan, baginda.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yamyuh",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj unggas kacukan ayam dan puyuh.",
+        "classified_sentences": [
+          {
+            "text": "sj unggas kacukan ayam dan puyuh.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yang",
+    "origin": "I",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(Lin) kata penghubung utk menyatakan bahawa kata  keterangan berikutnya dipentingkan atau menunjukkan kelainan:  rumah ~ besar itu; orang ~ sakit itu;",
+        "classified_sentences": [
+          {
+            "text": "(Lin) kata penghubung utk menyatakan bahawa kata  keterangan berikutnya dipentingkan atau menunjukkan kelainan",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "rumah ~ besar itu",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "orang ~ sakit itu",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 21
+      },
+      {
+        "sense": "2",
+        "original_definition": "(Lin) kata penghubung utk  menyatakan bahawa kata-kata (ayat) berikutnya ialah penjelasan  utk kata-kata sebelumnya:  banyak orang ~ ingin bersalam  dengannya;",
+        "classified_sentences": [
+          {
+            "text": "(Lin) kata penghubung utk  menyatakan bahawa kata-kata (ayat) berikutnya ialah penjelasan  utk kata-kata sebelumnya",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "banyak orang ~ ingin bersalam  dengannya",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 20
+      },
+      {
+        "sense": "3",
+        "original_definition": "kata yg digunakan sbg kata penyerta, kata yg  menentukan kata benda, kata sandang:  ~   penting bagi kita ialah  mengenai dasar; ~ kaya sama kaya;",
+        "classified_sentences": [
+          {
+            "text": "kata yg digunakan sbg kata penyerta, kata yg  menentukan kata benda, kata sandang",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~   penting bagi kita ialah  mengenai dasar",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "~ kaya sama kaya",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 24
+      },
+      {
+        "sense": "4",
+        "original_definition": "sl ada pun akan:  ~   hutang  tuan hamba sekati emas itu halallah dunia akhirat;",
+        "classified_sentences": [
+          {
+            "text": "sl ada pun akan",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~   hutang  tuan hamba sekati emas itu halallah dunia akhirat",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 14
+      },
+      {
+        "sense": "5",
+        "original_definition": "bp kata  penghubung utk menyatakan isi atau huraian kata (ayat)  sebelumnya, bahawa:  mengertilah cikgu itu ~ pandangan itu  bermaksud meminta nasihat;    Y~ Amat Arif  rujukan kehormat utk Ketua Hakim Negara (dlm  situasi formal, spt di mahkamah dsb);  Y~   Amat Berhormat  rujukan  kehormat yg digunakan utk Perdana Menteri, Timbalan Perdana  Menteri dan Menteri Besar;  Y~   Amat Berbahagia  rujukan  kehormat yg digunakan utk mereka yg bergelar Tun dan Toh Puan;  Y~ Amat Mulia  rujukan kehormat yg digunakan utk Undang (luak  di Negeri Sembilan);  Y~   Arif  rujukan kehormat yg digunakan utk  Hakim (pd situasi yg formal spt di mahkamah dsb);  Y~   Berbahagia  rujukan kehormat yg digunakan utk mereka yg  bergelar Tan Sri, Puan Sri, Datuk Seri, Datuk Paduka, Datin  Paduka, Dato', Datuk dan Datin (yg bukan wakil rakyat);  Y~   Berhormat  rujukan kehormat yg digunakan utk Menteri, Timbalan  Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan  Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli  Dewan Negara, dan Ahli Dewan Undangan Negeri;  Y~   Berhormat  Mulia  rujukan kehormat yg digunakan utk Menteri, Timbalan  Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan  Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli  Dewan Negara dan Ahli Dewan Undangan Negeri yg berketurunan  raja;  Y~   Dipertua  orang yg dilantik menjadi ketua sesuatu  persatuan (perkumpulan dll);  Y~   Dipertua Negeri  gelaran utk   ketua negeri bagi Melaka, Pulau Pinang, Sabah dan Sarawak;  Y~   Dipertuan  gelaran utk raja yg memerintah, sultan, tuanku;  Y~   di- Pertuan Agong  gelaran utk Ketua Negara Malaysia;  Y~   Maha  Kuasa  Tuhan, Allah;  Y~   Maha Mulia  rujukan kehormat utk sultan  atau raja yg memerintah;  Y~   Mulia  rujukan kehormat utk mereka  yg bergelar Tengku, Raja, Syed, Engku (Ungku) dan Datu;  Y~   Teramat Mulia  rujukan kehormat utk keluarga diraja yg terdekat.",
+        "classified_sentences": [
+          {
+            "text": "bp kata  penghubung utk menyatakan isi atau huraian kata (ayat)  sebelumnya, bahawa",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "mengertilah cikgu itu ~ pandangan itu  bermaksud meminta nasihat",
+            "classification": "Sample Sentence"
+          },
+          {
+            "text": "Y~ Amat Arif",
+            "classification": "Sample Term",
+            "original_text": "Y~ Amat Arif  rujukan kehormat utk Ketua Hakim Negara (dlm  situasi formal, spt di mahkamah dsb)"
+          },
+          {
+            "text": "rujukan kehormat utk Ketua Hakim Negara (dlm situasi formal, spt di mahkamah dsb)",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~ Amat Arif  rujukan kehormat utk Ketua Hakim Negara (dlm  situasi formal, spt di mahkamah dsb)",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Amat Berhormat",
+            "classification": "Sample Term",
+            "original_text": "Y~   Amat Berhormat  rujukan  kehormat yg digunakan utk Perdana Menteri, Timbalan Perdana  Menteri dan Menteri Besar"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk Perdana Menteri, Timbalan Perdana Menteri dan Menteri Besar",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Amat Berhormat  rujukan  kehormat yg digunakan utk Perdana Menteri, Timbalan Perdana  Menteri dan Menteri Besar",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Amat Berbahagia",
+            "classification": "Sample Term",
+            "original_text": "Y~   Amat Berbahagia  rujukan  kehormat yg digunakan utk mereka yg bergelar Tun dan Toh Puan"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk mereka yg bergelar Tun dan Toh Puan",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Amat Berbahagia  rujukan  kehormat yg digunakan utk mereka yg bergelar Tun dan Toh Puan",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Amat Mulia",
+            "classification": "Sample Term",
+            "original_text": "Y~ Amat Mulia  rujukan kehormat yg digunakan utk Undang (luak  di Negeri Sembilan)"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk Undang (luak di Negeri Sembilan)",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~ Amat Mulia  rujukan kehormat yg digunakan utk Undang (luak  di Negeri Sembilan)",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Arif",
+            "classification": "Sample Term",
+            "original_text": "Y~   Arif  rujukan kehormat yg digunakan utk  Hakim (pd situasi yg formal spt di mahkamah dsb)"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk Hakim (pd situasi yg formal spt di mahkamah dsb)",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Arif  rujukan kehormat yg digunakan utk  Hakim (pd situasi yg formal spt di mahkamah dsb)",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Berbahagia",
+            "classification": "Sample Term",
+            "original_text": "Y~   Berbahagia  rujukan kehormat yg digunakan utk mereka yg  bergelar Tan Sri, Puan Sri, Datuk Seri, Datuk Paduka, Datin  Paduka, Dato', Datuk dan Datin (yg bukan wakil rakyat)"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk mereka yg bergelar Tan Sri, Puan Sri, Datuk Seri, Datuk Paduka, Datin Paduka, Dato', Datuk dan Datin (yg bukan wakil rakyat)",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Berbahagia  rujukan kehormat yg digunakan utk mereka yg  bergelar Tan Sri, Puan Sri, Datuk Seri, Datuk Paduka, Datin  Paduka, Dato', Datuk dan Datin (yg bukan wakil rakyat)",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Berhormat",
+            "classification": "Sample Term",
+            "original_text": "Y~   Berhormat  rujukan kehormat yg digunakan utk Menteri, Timbalan  Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan  Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli  Dewan Negara, dan Ahli Dewan Undangan Negeri"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk Menteri, Timbalan Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli Dewan Negara, dan Ahli Dewan Undangan Negeri",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Berhormat  rujukan kehormat yg digunakan utk Menteri, Timbalan  Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan  Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli  Dewan Negara, dan Ahli Dewan Undangan Negeri",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Berhormat Mulia",
+            "classification": "Sample Term",
+            "original_text": "Y~   Berhormat  Mulia  rujukan kehormat yg digunakan utk Menteri, Timbalan  Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan  Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli  Dewan Negara dan Ahli Dewan Undangan Negeri yg berketurunan  raja"
+          },
+          {
+            "text": "rujukan kehormat yg digunakan utk Menteri, Timbalan Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli Dewan Negara dan Ahli Dewan Undangan Negeri yg berketurunan raja",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Berhormat  Mulia  rujukan kehormat yg digunakan utk Menteri, Timbalan  Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan  Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli  Dewan Negara dan Ahli Dewan Undangan Negeri yg berketurunan  raja",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Dipertua",
+            "classification": "Sample Term",
+            "original_text": "Y~   Dipertua  orang yg dilantik menjadi ketua sesuatu  persatuan (perkumpulan dll)"
+          },
+          {
+            "text": "orang yg dilantik menjadi ketua sesuatu persatuan (perkumpulan dll)",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Dipertua  orang yg dilantik menjadi ketua sesuatu  persatuan (perkumpulan dll)",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Dipertua Negeri",
+            "classification": "Sample Term",
+            "original_text": "Y~   Dipertua Negeri  gelaran utk   ketua negeri bagi Melaka, Pulau Pinang, Sabah dan Sarawak"
+          },
+          {
+            "text": "gelaran utk ketua negeri bagi Melaka, Pulau Pinang, Sabah dan Sarawak",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Dipertua Negeri  gelaran utk   ketua negeri bagi Melaka, Pulau Pinang, Sabah dan Sarawak",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Dipertuan",
+            "classification": "Sample Term",
+            "original_text": "Y~   Dipertuan  gelaran utk raja yg memerintah, sultan, tuanku"
+          },
+          {
+            "text": "gelaran utk raja yg memerintah, sultan, tuanku",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Dipertuan  gelaran utk raja yg memerintah, sultan, tuanku",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ di- Pertuan Agong",
+            "classification": "Sample Term",
+            "original_text": "Y~   di- Pertuan Agong  gelaran utk Ketua Negara Malaysia"
+          },
+          {
+            "text": "gelaran utk Ketua Negara Malaysia",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   di- Pertuan Agong  gelaran utk Ketua Negara Malaysia",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Maha Kuasa",
+            "classification": "Sample Term",
+            "original_text": "Y~   Maha  Kuasa  Tuhan, Allah"
+          },
+          {
+            "text": "Tuhan, Allah",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Maha  Kuasa  Tuhan, Allah",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Maha Mulia",
+            "classification": "Sample Term",
+            "original_text": "Y~   Maha Mulia  rujukan kehormat utk sultan  atau raja yg memerintah"
+          },
+          {
+            "text": "rujukan kehormat utk sultan atau raja yg memerintah",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Maha Mulia  rujukan kehormat utk sultan  atau raja yg memerintah",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Mulia",
+            "classification": "Sample Term",
+            "original_text": "Y~   Mulia  rujukan kehormat utk mereka  yg bergelar Tengku, Raja, Syed, Engku (Ungku) dan Datu"
+          },
+          {
+            "text": "rujukan kehormat utk mereka yg bergelar Tengku, Raja, Syed, Engku (Ungku) dan Datu",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Mulia  rujukan kehormat utk mereka  yg bergelar Tengku, Raja, Syed, Engku (Ungku) dan Datu",
+            "lettered_parts": []
+          },
+          {
+            "text": "Y~ Teramat Mulia",
+            "classification": "Sample Term",
+            "original_text": "Y~   Teramat Mulia  rujukan kehormat utk keluarga diraja yg terdekat."
+          },
+          {
+            "text": "rujukan kehormat utk keluarga diraja yg terdekat.",
+            "classification": "Sample Term Definition",
+            "original_text": "Y~   Teramat Mulia  rujukan kehormat utk keluarga diraja yg terdekat.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 278
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yang",
+    "origin": "II",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  yang-yang  dewa;",
+        "classified_sentences": [
+          {
+            "text": "=  *yang-yang*  dewa",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "beryang-yang",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "membaca mantera memanggil dewa-dewa, memuja  dewa-dewa:  maka tuan puteri pun mengambil gaharu cendana  janggi dibakarnya sambil ~; Tuanku Malim Deman pun  berangkatlah bersiram di dlm taman itu ~ mengamalkan sekalian  ilmu hikmat;",
+            "classified_sentences": [
+              {
+                "text": "membaca mantera memanggil dewa-dewa, memuja  dewa-dewa",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "maka tuan puteri pun mengambil gaharu cendana  janggi dibakarnya sambil ~",
+                "classification": "Sample Sentence"
+              },
+              {
+                "text": "Tuanku Malim Deman pun  berangkatlah bersiram di dlm taman itu ~ mengamalkan sekalian  ilmu hikmat",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 39
+          }
+        ]
+      },
+      {
+        "sub_term": "kayangan",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "tempat kediaman segala dewa, keinderaan.",
+            "classified_sentences": [
+              {
+                "text": "tempat kediaman segala dewa, keinderaan.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Yangki",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "orang Amerika umumnya;",
+        "classified_sentences": [
+          {
+            "text": "orang Amerika umumnya",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      },
+      {
+        "sense": "2",
+        "original_definition": "bp pemuda yg terikut-ikut dgn  gaya (yakni pakaian, kelakuan, dsb) pemuda Amerika;  seluar ~   seluar potongan seluar gembala lembu di Amerika.",
+        "classified_sentences": [
+          {
+            "text": "bp pemuda yg terikut-ikut dgn  gaya (yakni pakaian, kelakuan, dsb) pemuda Amerika",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "seluar ~",
+            "classification": "Sample Term",
+            "original_text": "seluar ~   seluar potongan seluar gembala lembu di Amerika."
+          },
+          {
+            "text": "seluar potongan seluar gembala lembu di Amerika.",
+            "classification": "Sample Term Definition",
+            "original_text": "seluar ~   seluar potongan seluar gembala lembu di Amerika.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 21
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yang-yang;",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "akar ~  sj tumbuhan (pokok memanjat), akar asam riang,  akar kerayung,  Vitis hastata.",
+        "classified_sentences": [
+          {
+            "text": "akar ~",
+            "classification": "Sample Term",
+            "original_text": "akar ~  sj tumbuhan (pokok memanjat), akar asam riang,  akar kerayung,  Vitis hastata."
+          },
+          {
+            "text": "sj tumbuhan (pokok memanjat), akar asam riang, akar kerayung, Vitis hastata.",
+            "classification": "Sample Term Definition",
+            "original_text": "akar ~  sj tumbuhan (pokok memanjat), akar asam riang,  akar kerayung,  Vitis hastata.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yarmulka",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj tutup kepala kecil bulat yg dipakai oleh lelaki Yahudi,  terutamanya apabila bersembahyang.",
+        "classified_sentences": [
+          {
+            "text": "sj tutup kepala kecil bulat yg dipakai oleh lelaki Yahudi,  terutamanya apabila bersembahyang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yas",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "hias.",
+        "classified_sentences": [
+          {
+            "text": "hias.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 1
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Yasin",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "=  surah (surat) ~  surah ke-27 di dlm Quran.",
+        "classified_sentences": [
+          {
+            "text": "= (surat) ~",
+            "classification": "Sample Term",
+            "original_text": "=  surah (surat) ~  surah ke-27 di dlm Quran."
+          },
+          {
+            "text": "surah surah ke-27 di dlm Quran.",
+            "classification": "Sample Term Definition",
+            "original_text": "=  surah (surat) ~  surah ke-27 di dlm Quran.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yatim",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "anak yg kematian ibu atau bapanya;",
+        "classified_sentences": [
+          {
+            "text": "anak yg kematian ibu atau bapanya",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      },
+      {
+        "sense": "2",
+        "original_definition": "=  ~   piatu  anak yg  kematian kedua-dua ibu bapanya;",
+        "classified_sentences": [
+          {
+            "text": "= ~ piatu",
+            "classification": "Sample Term",
+            "original_text": "=  ~   piatu  anak yg  kematian kedua-dua ibu bapanya"
+          },
+          {
+            "text": "anak yg kematian kedua-dua ibu bapanya",
+            "classification": "Sample Term Definition",
+            "original_text": "=  ~   piatu  anak yg  kematian kedua-dua ibu bapanya",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "keyatiman",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "keadaan yatim (kematian ibu atau bapa).",
+            "classified_sentences": [
+              {
+                "text": "keadaan yatim (kematian ibu atau bapa).",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yaum",
+    "origin": "Ar",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "hari;  ~uddin  hari dipertimbangkan kebaikan dan kejahatan  (dosa dan pahala) seseorang;  ~   ul-akhir  hari yg kemudian;  ~   ul- kiamati  hari kiamat;  ~   ul-Mahsyar  hari dikumpulkan segala  manusia (utk diperhitungkan segala dosa dan pahalanya).",
+        "classified_sentences": [
+          {
+            "text": "hari",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~uddin",
+            "classification": "Sample Term",
+            "original_text": "~uddin  hari dipertimbangkan kebaikan dan kejahatan  (dosa dan pahala) seseorang"
+          },
+          {
+            "text": "hari dipertimbangkan kebaikan dan kejahatan (dosa dan pahala) seseorang",
+            "classification": "Sample Term Definition",
+            "original_text": "~uddin  hari dipertimbangkan kebaikan dan kejahatan  (dosa dan pahala) seseorang",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ ul-akhir",
+            "classification": "Sample Term",
+            "original_text": "~   ul-akhir  hari yg kemudian"
+          },
+          {
+            "text": "hari yg kemudian",
+            "classification": "Sample Term Definition",
+            "original_text": "~   ul-akhir  hari yg kemudian",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ ul-",
+            "classification": "Sample Term",
+            "original_text": "~   ul- kiamati  hari kiamat"
+          },
+          {
+            "text": "kiamati hari kiamat",
+            "classification": "Sample Term Definition",
+            "original_text": "~   ul- kiamati  hari kiamat",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ ul-Mahsyar",
+            "classification": "Sample Term",
+            "original_text": "~   ul-Mahsyar  hari dikumpulkan segala  manusia (utk diperhitungkan segala dosa dan pahalanya)."
+          },
+          {
+            "text": "hari dikumpulkan segala manusia (utk diperhitungkan segala dosa dan pahalanya).",
+            "classification": "Sample Term Definition",
+            "original_text": "~   ul-Mahsyar  hari dikumpulkan segala  manusia (utk diperhitungkan segala dosa dan pahalanya).",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 33
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yayasan",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "pertubuhan yg dibentuk utk mengusahakan sesuatu (spt  sekolah, badan penyelidikan, badan yg mengeluarkan biasiswa,  dll):  Universiti Harvard dan Yale di Amerika dibiayai oleh satu ~;",
+        "classified_sentences": [
+          {
+            "text": "pertubuhan yg dibentuk utk mengusahakan sesuatu (spt  sekolah, badan penyelidikan, badan yg mengeluarkan biasiswa,  dll)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "Universiti Harvard dan Yale di Amerika dibiayai oleh satu ~",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 25
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "2.",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "bangunan khas utk tujuan tertentu (spt rumah sakit, rumah anak  yatim, dll).",
+            "classified_sentences": [
+              {
+                "text": "bangunan khas utk tujuan tertentu (spt rumah sakit, rumah anak  yatim, dll).",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 13
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yayi",
+    "origin": "Jw",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": ", sl adik, adinda.",
+        "classified_sentences": [
+          {
+            "text": ", sl adik, adinda.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Yb",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "simbol kimia bagi iterbium.",
+        "classified_sentences": [
+          {
+            "text": "simbol kimia bagi iterbium.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YB",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Berhormat.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Berhormat.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YBhg",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Berbahagia.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Berbahagia.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YBM",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Berhormat Mulia.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Berhormat Mulia.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "ye",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "huruf ke-35 abjad Jawi.",
+        "classified_sentences": [
+          {
+            "text": "huruf ke-35 abjad Jawi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yen",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(yén) unit mata wang Jepun.",
+        "classified_sentences": [
+          {
+            "text": "(yén) unit mata wang Jepun.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 5
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yeti",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(yéti) sj makhluk besar yg berbulu lebat, seakan-akan manusia, yg  dikatakan wujud di pergunungan Himalaya.",
+        "classified_sentences": [
+          {
+            "text": "(yéti) sj makhluk besar yg berbulu lebat, seakan-akan manusia, yg  dikatakan wujud di pergunungan Himalaya.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 15
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yg",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep yang.",
+        "classified_sentences": [
+          {
+            "text": "kep yang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 2
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yis",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj kulat satu sel dlm kelas Ascomycetes yg dapat menapaikan gula  dan kaya dengan vitamin B kompleks;",
+        "classified_sentences": [
+          {
+            "text": "sj kulat satu sel dlm kelas Ascomycetes yg dapat menapaikan gula  dan kaya dengan vitamin B kompleks",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 17
+      },
+      {
+        "sense": "2",
+        "original_definition": "sj bahan yg digunakan  utk menaikkan adunan roti dsb, dan utk menapaikan bir, wiski,  dsb, ragi.",
+        "classified_sentences": [
+          {
+            "text": "sj bahan yg digunakan  utk menaikkan adunan roti dsb, dan utk menapaikan bir, wiski,  dsb, ragi.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YM",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yang Mulia.",
+        "classified_sentences": [
+          {
+            "text": "kep Yang Mulia.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yoga",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sistem falsafah Hindu yg bertujuan menyatukan diri dgn Tuhan  dgn mengheningkan fikiran (spt dgn bertafakur, dsb) melalui  beberapa senaman gerak badan dan fikiran;",
+        "classified_sentences": [
+          {
+            "text": "sistem falsafah Hindu yg bertujuan menyatukan diri dgn Tuhan  dgn mengheningkan fikiran (spt dgn bertafakur, dsb) melalui  beberapa senaman gerak badan dan fikiran",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 23
+      },
+      {
+        "sense": "2",
+        "original_definition": "=  senaman ~   berbagai-bagai cara utk mengheningkan (menenangkan) fikiran,  spt dgn bertafakur, terutama satu siri senaman gerak badan yg  bertujuan mewujudkan keadaan badan dan fikiran yg sihat;",
+        "classified_sentences": [
+          {
+            "text": "= senaman ~",
+            "classification": "Sample Term",
+            "original_text": "=  senaman ~   berbagai-bagai cara utk mengheningkan (menenangkan) fikiran,  spt dgn bertafakur, terutama satu siri senaman gerak badan yg  bertujuan mewujudkan keadaan badan dan fikiran yg sihat"
+          },
+          {
+            "text": "berbagai-bagai cara utk mengheningkan (menenangkan) fikiran, spt dgn bertafakur, terutama satu siri senaman gerak badan yg bertujuan mewujudkan keadaan badan dan fikiran yg sihat",
+            "classification": "Sample Term Definition",
+            "original_text": "=  senaman ~   berbagai-bagai cara utk mengheningkan (menenangkan) fikiran,  spt dgn bertafakur, terutama satu siri senaman gerak badan yg  bertujuan mewujudkan keadaan badan dan fikiran yg sihat",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 31
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "beryoga",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "melakukan (senaman) yoga.",
+            "classified_sentences": [
+              {
+                "text": "melakukan (senaman) yoga.",
+                "classification": "Main Definition"
+              }
+            ],
+            "metadata_count": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yogi",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "orang yg mahir tentang yoga, ahli yoga, guru yoga.",
+        "classified_sentences": [
+          {
+            "text": "orang yg mahir tentang yoga, ahli yoga, guru yoga.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 9
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yogia",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "berpatutan, padan, layak;",
+        "classified_sentences": [
+          {
+            "text": "berpatutan, padan, layak",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "seyogia",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "sepatutnya, selayaknya, semestinya:  jikalau tuan hendak  belayar, ~nya hamba dibawa.",
+            "classified_sentences": [
+              {
+                "text": "sepatutnya, selayaknya, semestinya",
+                "classification": "Main Definition"
+              },
+              {
+                "text": "jikalau tuan hendak  belayar, ~nya hamba dibawa.",
+                "classification": "Sample Sentence"
+              }
+            ],
+            "metadata_count": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yogurt",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "makanan separa pejal yg disediakan melalui penapaian susu oleh  bakteria (biasanya dibubuh perisa buah dll).",
+        "classified_sentences": [
+          {
+            "text": "makanan separa pejal yg disediakan melalui penapaian susu oleh  bakteria (biasanya dibubuh perisa buah dll).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 16
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yoi",
+    "origin": "Kd",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "tanah lembut.",
+        "classified_sentences": [
+          {
+            "text": "tanah lembut.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yojana",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sl jarak (ukuran) jauh, jauh:  beberapa ribu ~ jauhnya;",
+        "classified_sentences": [
+          {
+            "text": "sl jarak (ukuran) jauh, jauh",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "beberapa ribu ~ jauhnya",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 17
+      }
+    ],
+    "sub_terms": [
+      {
+        "sub_term": "seyojana;",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "~ mata   (memandang)  sejauh mata memandang;  ",
+            "classified_sentences": [
+              {
+                "text": "~ mata (memandang)",
+                "classification": "Sample Term",
+                "original_text": "~ mata   (memandang)  sejauh mata memandang"
+              },
+              {
+                "text": "sejauh mata memandang",
+                "classification": "Sample Term Definition",
+                "original_text": "~ mata   (memandang)  sejauh mata memandang",
+                "lettered_parts": []
+              },
+              {
+                "text": "",
+                "classification": "Unknown"
+              }
+            ],
+            "metadata_count": 7
+          }
+        ]
+      },
+      {
+        "sub_term": "saujana.",
+        "definitions": [
+          {
+            "sense": "1",
+            "original_definition": "",
+            "classified_sentences": [],
+            "metadata_count": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yolka",
+    "origin": "(Bio)",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "bahan nutrien yg terdiri drpd protein dan lemak yg terdapat  di dlm ovum atau telur, dan merupakan simpanan makanan bagi  embrio yg akan  berkembang.",
+        "classified_sentences": [
+          {
+            "text": "bahan nutrien yg terdiri drpd protein dan lemak yg terdapat  di dlm ovum atau telur, dan merupakan simpanan makanan bagi  embrio yg akan  berkembang.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 25
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yong",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "Pr nama timang-timangan utk kakak yg sulung;",
+        "classified_sentences": [
+          {
+            "text": "Pr nama timang-timangan utk kakak yg sulung",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      },
+      {
+        "sense": "2",
+        "original_definition": "Jh panggilan  utk ibu saudara yg tertua.",
+        "classified_sentences": [
+          {
+            "text": "Jh panggilan  utk ibu saudara yg tertua.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yongyat",
+    "origin": "Kd",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": ", Pn terhuyung-hayang (perahu dll), olang-aling.",
+        "classified_sentences": [
+          {
+            "text": ", Pn terhuyung-hayang (perahu dll), olang-aling.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yop",
+    "origin": "Pr",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "nama timang-timangan utk abang yg sulung.",
+        "classified_sentences": [
+          {
+            "text": "nama timang-timangan utk abang yg sulung.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "you",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "(yu) bp ganti nama diri kedua, awak, kamu, engkau, anda:  ~   hendak  ke mana?",
+        "classified_sentences": [
+          {
+            "text": "(yu) bp ganti nama diri kedua, awak, kamu, engkau, anda",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~   hendak  ke mana?",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 14
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yoyo",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj mainan kanak-kanak yg berbentuk bulat pipih, menyerupai  gelendong benang yg mempunyai lilitan benang kasar pd alurnya,  dan jika dimainkan menyebabkan mainan itu berputar turun naik.",
+        "classified_sentences": [
+          {
+            "text": "sj mainan kanak-kanak yg berbentuk bulat pipih, menyerupai  gelendong benang yg mempunyai lilitan benang kasar pd alurnya,  dan jika dimainkan menyebabkan mainan itu berputar turun naik.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 26
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "YPEIM",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kep Yayasan Pembangunan Ekonomi Islam Malaysia.",
+        "classified_sentences": [
+          {
+            "text": "kep Yayasan Pembangunan Ekonomi Islam Malaysia.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 6
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yu",
+    "origin": "I",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sj ikan laut, jerung;     ~   belak  =  ~ pokah  =  ~   rimau = ~ tembaga  sj yu,  Cheiloscyllium  indicum; ~ belangkas  sj yu,  Narke dypterygia; ~ bengkong  a) =  ~   mata jauh = ~ palang = ~ sanggul = ~ tanduk  sj yu,  Sphyrna  blochii;  b) =  ~   mata jauh = ~ palang = ~ sanggul = ~ tanduk  sj  yu,  Sphyrna zygaena; = ~ berui = ~ gergaji = ~ parang = ~ todak  sj yu,  Pristis cuspidatus; ~ bodoh  sj yu,  Cheiloscyllium indicum; ~  cermangi = ~ kia = ~ pengajam  sj yu,  Rhonibatidae; ~ cercak = ~  cicak = ~ tokeh = ~ pendek  sj yu,  Atelomycterus marmoratus; ~  giling = ~ manis = ~ tenggiri  sj yu,  Galeocerda cuvieri; ~ jaras  sj  yu,  Mustelus manazo; ~ jerih = ~ pasir  sj yu,  Scoliodon  sorrakowah; ~ jerung = ~ mata jauh = ~ palang = ~ sambaran =  ~ sanggul = ~ sanggul lintang = ~ tanduk  sj yu,  Sphyrnidae; ~  kabut  sj yu,  Stegostoma fasciatum; ~ kecil  sj yu,  Scyllium spp.; ~  kemejan (kemenyan, kumian ) sj yu a)  Rhinobatis djeddensis;  b)  Rhinobatis granulatus; ~ kepak hitam = ~ nipah = ~ pulah = ~  punai = ~ sirip hitam  sj yu,  Eulamia melanoptera; ~ paus  sj yu,  Rhinodon typicus; ~ putih  sj yu,  Carcharodon carcharias;    spt ~ kia-kia, kepala ~ ekor pari  prb orang yg tidak teguh  memegang kata-katanya (selalu berubah-ubah).",
+        "classified_sentences": [
+          {
+            "text": "sj ikan laut, jerung",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "~ belak",
+            "classification": "Sample Term",
+            "original_text": "~   belak  =  ~ pokah  =  ~   rimau = ~ tembaga  sj yu,  Cheiloscyllium  indicum"
+          },
+          {
+            "text": "= ~ pokah = ~ rimau = ~ tembaga sj yu, Cheiloscyllium indicum",
+            "classification": "Sample Term Definition",
+            "original_text": "~   belak  =  ~ pokah  =  ~   rimau = ~ tembaga  sj yu,  Cheiloscyllium  indicum",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ belangkas",
+            "classification": "Sample Term",
+            "original_text": "~ belangkas  sj yu,  Narke dypterygia"
+          },
+          {
+            "text": "sj yu, Narke dypterygia",
+            "classification": "Sample Term Definition",
+            "original_text": "~ belangkas  sj yu,  Narke dypterygia",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ bengkong",
+            "classification": "Sample Term",
+            "original_text": "~ bengkong  a) =  ~   mata jauh = ~ palang = ~ sanggul = ~ tanduk  sj yu,  Sphyrna  blochii"
+          },
+          {
+            "text": "a) = ~ mata jauh = ~ palang = ~ sanggul = ~ tanduk sj yu, Sphyrna blochii",
+            "classification": "Sample Term Definition",
+            "original_text": "~ bengkong  a) =  ~   mata jauh = ~ palang = ~ sanggul = ~ tanduk  sj yu,  Sphyrna  blochii",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ mata jauh",
+            "classification": "Sample Term",
+            "original_text": "b) =  ~   mata jauh = ~ palang = ~ sanggul = ~ tanduk  sj  yu,  Sphyrna zygaena"
+          },
+          {
+            "text": "b) = = ~ palang = ~ sanggul = ~ tanduk sj yu, Sphyrna zygaena",
+            "classification": "Sample Term Definition",
+            "original_text": "b) =  ~   mata jauh = ~ palang = ~ sanggul = ~ tanduk  sj  yu,  Sphyrna zygaena",
+            "lettered_parts": []
+          },
+          {
+            "text": "= ~ berui",
+            "classification": "Sample Term",
+            "original_text": "= ~ berui = ~ gergaji = ~ parang = ~ todak  sj yu,  Pristis cuspidatus"
+          },
+          {
+            "text": "= ~ gergaji = ~ parang = ~ todak sj yu, Pristis cuspidatus",
+            "classification": "Sample Term Definition",
+            "original_text": "= ~ berui = ~ gergaji = ~ parang = ~ todak  sj yu,  Pristis cuspidatus",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ bodoh",
+            "classification": "Sample Term",
+            "original_text": "~ bodoh  sj yu,  Cheiloscyllium indicum"
+          },
+          {
+            "text": "sj yu, Cheiloscyllium indicum",
+            "classification": "Sample Term Definition",
+            "original_text": "~ bodoh  sj yu,  Cheiloscyllium indicum",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ cermangi",
+            "classification": "Sample Term",
+            "original_text": "~  cermangi = ~ kia = ~ pengajam  sj yu,  Rhonibatidae"
+          },
+          {
+            "text": "= ~ kia = ~ pengajam sj yu, Rhonibatidae",
+            "classification": "Sample Term Definition",
+            "original_text": "~  cermangi = ~ kia = ~ pengajam  sj yu,  Rhonibatidae",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ cercak",
+            "classification": "Sample Term",
+            "original_text": "~ cercak = ~  cicak = ~ tokeh = ~ pendek  sj yu,  Atelomycterus marmoratus"
+          },
+          {
+            "text": "= ~ cicak = ~ tokeh = ~ pendek sj yu, Atelomycterus marmoratus",
+            "classification": "Sample Term Definition",
+            "original_text": "~ cercak = ~  cicak = ~ tokeh = ~ pendek  sj yu,  Atelomycterus marmoratus",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ giling",
+            "classification": "Sample Term",
+            "original_text": "~  giling = ~ manis = ~ tenggiri  sj yu,  Galeocerda cuvieri"
+          },
+          {
+            "text": "= ~ manis = ~ tenggiri sj yu, Galeocerda cuvieri",
+            "classification": "Sample Term Definition",
+            "original_text": "~  giling = ~ manis = ~ tenggiri  sj yu,  Galeocerda cuvieri",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ jaras",
+            "classification": "Sample Term",
+            "original_text": "~ jaras  sj  yu,  Mustelus manazo"
+          },
+          {
+            "text": "sj yu, Mustelus manazo",
+            "classification": "Sample Term Definition",
+            "original_text": "~ jaras  sj  yu,  Mustelus manazo",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ jerih",
+            "classification": "Sample Term",
+            "original_text": "~ jerih = ~ pasir  sj yu,  Scoliodon  sorrakowah"
+          },
+          {
+            "text": "= ~ pasir sj yu, Scoliodon sorrakowah",
+            "classification": "Sample Term Definition",
+            "original_text": "~ jerih = ~ pasir  sj yu,  Scoliodon  sorrakowah",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ jerung",
+            "classification": "Sample Term",
+            "original_text": "~ jerung = ~ mata jauh = ~ palang = ~ sambaran =  ~ sanggul = ~ sanggul lintang = ~ tanduk  sj yu,  Sphyrnidae"
+          },
+          {
+            "text": "= ~ mata jauh = ~ palang = ~ sambaran = ~ sanggul = ~ sanggul lintang = ~ tanduk sj yu, Sphyrnidae",
+            "classification": "Sample Term Definition",
+            "original_text": "~ jerung = ~ mata jauh = ~ palang = ~ sambaran =  ~ sanggul = ~ sanggul lintang = ~ tanduk  sj yu,  Sphyrnidae",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ kabut",
+            "classification": "Sample Term",
+            "original_text": "~  kabut  sj yu,  Stegostoma fasciatum"
+          },
+          {
+            "text": "sj yu, Stegostoma fasciatum",
+            "classification": "Sample Term Definition",
+            "original_text": "~  kabut  sj yu,  Stegostoma fasciatum",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ kecil",
+            "classification": "Sample Term",
+            "original_text": "~ kecil  sj yu,  Scyllium spp."
+          },
+          {
+            "text": "sj yu, Scyllium spp.",
+            "classification": "Sample Term Definition",
+            "original_text": "~ kecil  sj yu,  Scyllium spp.",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ kemejan (kemenyan, kumian",
+            "classification": "Sample Term",
+            "original_text": "~  kemejan (kemenyan, kumian ) sj yu a)  Rhinobatis djeddensis"
+          },
+          {
+            "text": ") sj yu a) Rhinobatis djeddensis; b)  Rhinobatis granulatus",
+            "classification": "Sample Term Definition",
+            "original_text": "~  kemejan (kemenyan, kumian ) sj yu a)  Rhinobatis djeddensis",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ kepak hitam",
+            "classification": "Sample Term",
+            "original_text": "~ kepak hitam = ~ nipah = ~ pulah = ~  punai = ~ sirip hitam  sj yu,  Eulamia melanoptera"
+          },
+          {
+            "text": "= ~ nipah = ~ pulah = ~ punai = ~ sirip hitam sj yu, Eulamia melanoptera",
+            "classification": "Sample Term Definition",
+            "original_text": "~ kepak hitam = ~ nipah = ~ pulah = ~  punai = ~ sirip hitam  sj yu,  Eulamia melanoptera",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ paus",
+            "classification": "Sample Term",
+            "original_text": "~ paus  sj yu,  Rhinodon typicus"
+          },
+          {
+            "text": "sj yu, Rhinodon typicus",
+            "classification": "Sample Term Definition",
+            "original_text": "~ paus  sj yu,  Rhinodon typicus",
+            "lettered_parts": []
+          },
+          {
+            "text": "~ putih",
+            "classification": "Sample Term",
+            "original_text": "~ putih  sj yu,  Carcharodon carcharias"
+          },
+          {
+            "text": "sj yu, Carcharodon carcharias",
+            "classification": "Sample Term Definition",
+            "original_text": "~ putih  sj yu,  Carcharodon carcharias",
+            "lettered_parts": []
+          },
+          {
+            "text": "spt ~ kia-kia, kepala ~ ekor pari",
+            "classification": "Sample Term",
+            "original_text": "spt ~ kia-kia, kepala ~ ekor pari  prb orang yg tidak teguh  memegang kata-katanya (selalu berubah-ubah)."
+          },
+          {
+            "text": "prb orang yg tidak teguh memegang kata-katanya (selalu berubah-ubah).",
+            "classification": "Sample Term Definition",
+            "original_text": "spt ~ kia-kia, kepala ~ ekor pari  prb orang yg tidak teguh  memegang kata-katanya (selalu berubah-ubah).",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 237
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yu",
+    "origin": "Jw",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": ", bp kakak (perempuan).",
+        "classified_sentences": [
+          {
+            "text": ", bp kakak (perempuan).",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 4
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yuan",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "unit mata wang utama Republik Rakyat China.",
+        "classified_sentences": [
+          {
+            "text": "unit mata wang utama Republik Rakyat China.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yuda",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sl perang, peperangan.",
+        "classified_sentences": [
+          {
+            "text": "sl perang, peperangan.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yuk",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "sr kata utk mengajak dll, ayuh:  minum ~!",
+        "classified_sentences": [
+          {
+            "text": "sr kata utk mengajak dll, ayuh",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "minum ~!",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 8
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "Yunani",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "negara Greece (di Eropah);  orang (bahasa, bangsa) ~  orang  (bahasa, bangsa) Greek.",
+        "classified_sentences": [
+          {
+            "text": "negara Greece (di Eropah)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "bangsa) ~",
+            "classification": "Sample Term",
+            "original_text": "orang (bahasa, bangsa) ~  orang  (bahasa, bangsa) Greek."
+          },
+          {
+            "text": "orang (bahasa, orang (bahasa, bangsa) Greek.",
+            "classification": "Sample Term Definition",
+            "original_text": "orang (bahasa, bangsa) ~  orang  (bahasa, bangsa) Greek.",
+            "lettered_parts": []
+          }
+        ],
+        "metadata_count": 13
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yunda",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "kekanda (utk menyebut orang perempuan);     ayunda.",
+        "classified_sentences": [
+          {
+            "text": "kekanda (utk menyebut orang perempuan)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "   *ayunda.*",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 7
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yuran",
+    "origin": "NO CLASSIFICATION",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "wang yg dibayar tiap-tiap bulan atau pd waktu-waktu yg  ditetapkan (kpd persatuan, kesatuan, sekolah, dll), wang sokongan  (kpd parti politik dll):  ahli persatuannya banyak yg tidak  membayar ~.",
+        "classified_sentences": [
+          {
+            "text": "wang yg dibayar tiap-tiap bulan atau pd waktu-waktu yg  ditetapkan (kpd persatuan, kesatuan, sekolah, dll), wang sokongan  (kpd parti politik dll)",
+            "classification": "Main Definition"
+          },
+          {
+            "text": "ahli persatuannya banyak yg tidak  membayar ~.",
+            "classification": "Sample Sentence"
+          }
+        ],
+        "metadata_count": 28
+      }
+    ],
+    "sub_terms": []
+  },
+  {
+    "term": "yuyu",
+    "origin": "Jk",
+    "main_definitions": [
+      {
+        "sense": "1",
+        "original_definition": "ketam.",
+        "classified_sentences": [
+          {
+            "text": "ketam.",
+            "classification": "Main Definition"
+          }
+        ],
+        "metadata_count": 3
+      }
+    ],
+    "sub_terms": []
+  }
+]

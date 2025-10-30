@@ -1,0 +1,1821 @@
+[
+  {
+    "term": [
+      "y"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huruf ke-25 abjad Rumi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Y"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "simbol kimia bagi itrium.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Y2K"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Komp) gangguan pd sistem komputer disebabkan oleh kegagalan  komputer mengenal pasti data menjelang tahun 2000 sehingga  boleh menimbulkan pelbagai masalah kpd pengguna komputer,  pepijat alaf.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ya"
+    ],
+    "origin": [
+      "I"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huruf ke-29 abjad Arab (mempunyai nilai 10)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "huruf ke-34  abjad Jawi.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ya"
+    ],
+    "origin": [
+      "II"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sr kata utk menyatakan benar (setuju), memang benar, betul",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ tak ~ (juga)",
+              "defination": "bp memang benar (betul), benar (betul) juga"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "~ ,  saya ada dua orang anak"
+            },
+            {
+              "sentence": "~kah engkau ini yg bernama Tuanku  Malim Deman?"
+            }
+          ]
+        },
+        {
+          "definition": "sr kata utk menyatakan sanggup (melakukan  sesuatu dll), baiklah",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "~lah patik membawa Duli Yang Dipertuan  lari"
+            }
+          ]
+        },
+        {
+          "definition": "kata utk menyahut panggilan orang, saya",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "~   pak cik"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "mengeyakan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mengatakan ya, membenarkan, menyungguhkan;    *ia* *II.*",
+            "sample_sentences": [
+              {
+                "sentence": "lebih baik engkau yakan saja akan kata-katanya"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "ya"
+    ],
+    "origin": [
+      "III"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sr kata utk memanggil (menarik perhatian dll), hai, wahai",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~   Allah,  ~ Rabbi, ~ Saidi."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ya"
+    ],
+    "origin": [
+      "IV"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kata yg digunakan pd hujung ayat sbg bertanya atau utk  mendapatkan kepastian, ... bukan?",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "dia orang kaya ~?"
+            }
+          ]
+        },
+        {
+          "definition": "kata  tambahan yg merupakan atau menguatkan pertanyaan kpd diri  sendiri, agaknya, gerangan, tah",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "siapa ~ yg berjalan itu?"
+            }
+          ]
+        },
+        {
+          "definition": "kata  utk menguatkan maksud kata sebelumnya",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "besok kita jumpa lagi  ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Arif.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YAA"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Amat Arif.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YAB"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Amat Berhormat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yad"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tangan (orang)",
+          "sense_number": "1"
+        },
+        {
+          "definition": "kaki yg di hadapan (bagi binatang yg  berkaki empat)",
+          "sense_number": "2"
+        },
+        {
+          "definition": "sayap (burung dll).",
+          "sense_number": "3"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YADIM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akronim bagi Yayasan Dakwah Islamiah Malaysia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Yahudi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  orang ~  bangsa yg berasal dr Israel (keturunan Yuda);  agama  ~  agama yg dianuti oleh orang Israel;",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= orang ~",
+              "defination": "bangsa yg berasal dr Israel (keturunan Yuda)"
+            },
+            {
+              "term": "agama ~",
+              "defination": "agama yg dianuti oleh orang Israel"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "meyahudikan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menjadikan seseorang Yahudi",
+            "sample_sentences": [
+              {
+                "sentence": "setiap anak yg  dilahirkan adalah suci, tetapi ibu bapalah yg mencorakkannya  sama ada ~nya atau menasranikannya"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "memperyahudikan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "ki memandang hina (rendah, keji, dll),  mengejikan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "Yahudiah"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "golongan Yahudi, orang-orang Yahudi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yahum;"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "angin ~  angin yg berpuput dr buritan kapal dll.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "angin ~",
+              "defination": "angin yg berpuput dr buritan kapal dll."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yais"
+    ],
+    "origin": [
+      "Id"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "peringkat mulai tidak datang bulan lagi (bagi perempuan yg  berumur di antara 45 dgn 50 tahun), mati (habis, putus) haid.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Yakjuj wa Makjuj"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "dua suku bangsa yg dipercayai akan  membinasakan dunia apabila hampir kiamat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yak I;"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "belacak ~, melacak ~  terlalu banyak hingga bertimbun-timbun  (buah-buahan, ikan, dll);",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "belacak ~, melacak ~",
+              "defination": "terlalu banyak hingga bertimbun-timbun (buah-buahan, ikan, dll)"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "beryak-yak, teryak-yak",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "terlalu banyak."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yak"
+    ],
+    "origin": [
+      "II"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj lembu yg bertanduk panjang, berbulu tebal dan berjumbai- jumbai, yg terdapat terutamanya di kawasan pergunungan  Himalaya dan di Tibet,  Bos grunniens .",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yakin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "betul-betul percaya (tentang kebenaran, kemampuan, dll sesuatu  atau seseorang), tidak ragu-ragu (syak-syak) lagi, pasti benar",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "dgn ~",
+              "defination": "berkata berkata dgn sungguh-sungguh"
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "dia  masih tetap ~ bahawa jalan yg ditempuhnya bukanlah jalan yg  salah"
+            },
+            {
+              "sentence": "mengetahui dgn ~ akan arah kiblat"
+            },
+            {
+              "sentence": "kami ~ dia akan  berjaya dlm pertandingan itu"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "meyakini",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "yakin (akan), mempercayai benar-benar (akan)",
+            "sample_sentences": [
+              {
+                "sentence": "setelah ~ bahawa tidak ada orang yg mengintip, barulah dia  membuka peti itu"
+              },
+              {
+                "sentence": "dia ~ kesanggupannya melawan musuh"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "="
+          }
+        ]
+      },
+      {
+        "subterm": "meyakin-yakini",
+        "definations": [
+          {
+            "sense": 3,
+            "defination": "menaruh  keyakinan pd"
+          }
+        ]
+      },
+      {
+        "subterm": "meyakinkan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "menyaksikan sendiri supaya yakin, mengesahkan  sendiri, menentukan",
+            "sample_sentences": [
+              {
+                "sentence": "dia hendak ~ sendiri apakah adiknya ada  terlibat dlm perkara itu"
+              }
+            ]
+          },
+          {
+            "sense": 2,
+            "defination": "menyebabkan yakin, menjadikan  *yakin*",
+            "sample_sentences": [
+              {
+                "sentence": "mereka tidak membawa apa-apa senjata utk ~ orang  Mekah bahawa kedatangan mereka bukanlah kerana hendak  berperang"
+              }
+            ]
+          },
+          {
+            "sense": 3,
+            "defination": "dgn bersungguh-sungguh (membuat sesuatu), tidak  main-main, serius",
+            "sample_sentences": [
+              {
+                "sentence": "pelukisan masyarakat dlm kesusasteraan yg  bercorak sejarah kurang ~ kerana diselingi dongeng-dongeng  daerah"
+              }
+            ]
+          },
+          {
+            "sense": 4,
+            "defination": "menimbulkan keyakinan",
+            "sample_sentences": [
+              {
+                "sentence": "hujah yg ~"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "keyakinan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal yakin, kepercayaan yg sungguh-sungguh,  kepastian, kesungguhan, ketentuan",
+            "sample_sentences": [
+              {
+                "sentence": "kita akan menjalankan semula  kewajiban kita dgn penuh ~ bahawa Allah akan menjayakan cita- cita kita"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "berkeyakinan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "mempunyai keyakinan, mempercayai benar-benar",
+            "sample_sentences": [
+              {
+                "sentence": "ia ~ bahawa ayah dan ibunya selamat"
+              },
+              {
+                "sentence": "~ dlm apa jua bidang"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "ketidakyakinan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "perihal (sikap, pendirian, dsb) tidak yakin",
+            "sample_sentences": [
+              {
+                "sentence": "~   terhadap kemampuan bahasa Melayu wujud dlm masyarakat yg  mendapat pendidikan Inggeris."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yakis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj kera besar yg hidup di tanah.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yakni"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "iaitu (diikuti oleh kalimat yg menjelaskan lagi maksud kalimat  sebelumnya)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "majlis itu berhak bertindak dgn sendirinya, ~ dia  tidak semestinya mengikuti nasihat sesiapa."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yakut"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj batu permata.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yakuza"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pertubuhan jenayah Jepun yg terlibat dlm perjudian haram,  peras ugut dsb",
+          "sense_number": "1"
+        },
+        {
+          "definition": "ahli kegiatan haram atau samseng Jepun.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yakyung"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj kumbang yg bertanduk, kumbang gajah, kumbang kelapa.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YAM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Amat Mulia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Yamtuan"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "Yang Dipertuan, baginda.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yamyuh"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj unggas kacukan ayam dan puyuh.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yang"
+    ],
+    "origin": [
+      "I"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(Lin) kata penghubung utk menyatakan bahawa kata  keterangan berikutnya dipentingkan atau menunjukkan kelainan",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "rumah ~ besar itu"
+            },
+            {
+              "sentence": "orang ~ sakit itu"
+            }
+          ]
+        },
+        {
+          "definition": "(Lin) kata penghubung utk  menyatakan bahawa kata-kata (ayat) berikutnya ialah penjelasan  utk kata-kata sebelumnya",
+          "sense_number": "2",
+          "sample_sentences": [
+            {
+              "sentence": "banyak orang ~ ingin bersalam  dengannya"
+            }
+          ]
+        },
+        {
+          "definition": "kata yg digunakan sbg kata penyerta, kata yg  menentukan kata benda, kata sandang",
+          "sense_number": "3",
+          "sample_sentences": [
+            {
+              "sentence": "~   penting bagi kita ialah  mengenai dasar"
+            },
+            {
+              "sentence": "~ kaya sama kaya"
+            }
+          ]
+        },
+        {
+          "definition": "sl ada pun akan",
+          "sense_number": "4",
+          "sample_sentences": [
+            {
+              "sentence": "~   hutang  tuan hamba sekati emas itu halallah dunia akhirat"
+            }
+          ]
+        },
+        {
+          "definition": "bp kata  penghubung utk menyatakan isi atau huraian kata (ayat)  sebelumnya, bahawa",
+          "sense_number": "5",
+          "sample_terms": [
+            {
+              "term": "Y~ Amat Arif",
+              "defination": "rujukan kehormat utk Ketua Hakim Negara (dlm situasi formal, spt di mahkamah dsb)"
+            },
+            {
+              "term": "Y~ Amat Berhormat",
+              "defination": "rujukan kehormat yg digunakan utk Perdana Menteri, Timbalan Perdana Menteri dan Menteri Besar"
+            },
+            {
+              "term": "Y~ Amat Berbahagia",
+              "defination": "rujukan kehormat yg digunakan utk mereka yg bergelar Tun dan Toh Puan"
+            },
+            {
+              "term": "Y~ Amat Mulia",
+              "defination": "rujukan kehormat yg digunakan utk Undang (luak di Negeri Sembilan)"
+            },
+            {
+              "term": "Y~ Arif",
+              "defination": "rujukan kehormat yg digunakan utk Hakim (pd situasi yg formal spt di mahkamah dsb)"
+            },
+            {
+              "term": "Y~ Berbahagia",
+              "defination": "rujukan kehormat yg digunakan utk mereka yg bergelar Tan Sri, Puan Sri, Datuk Seri, Datuk Paduka, Datin Paduka, Dato', Datuk dan Datin (yg bukan wakil rakyat)"
+            },
+            {
+              "term": "Y~ Berhormat",
+              "defination": "rujukan kehormat yg digunakan utk Menteri, Timbalan Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli Dewan Negara, dan Ahli Dewan Undangan Negeri"
+            },
+            {
+              "term": "Y~ Berhormat Mulia",
+              "defination": "rujukan kehormat yg digunakan utk Menteri, Timbalan Menteri, Yang Dipertua Dewan Negara, Yang Dipertua Dewan Rakyat, Yang Dipertua Dewan Negeri, Ahli Dewan Rakyat, Ahli Dewan Negara dan Ahli Dewan Undangan Negeri yg berketurunan raja"
+            },
+            {
+              "term": "Y~ Dipertua",
+              "defination": "orang yg dilantik menjadi ketua sesuatu persatuan (perkumpulan dll)"
+            },
+            {
+              "term": "Y~ Dipertua Negeri",
+              "defination": "gelaran utk ketua negeri bagi Melaka, Pulau Pinang, Sabah dan Sarawak"
+            },
+            {
+              "term": "Y~ Dipertuan",
+              "defination": "gelaran utk raja yg memerintah, sultan, tuanku"
+            },
+            {
+              "term": "Y~ di- Pertuan Agong",
+              "defination": "gelaran utk Ketua Negara Malaysia"
+            },
+            {
+              "term": "Y~ Maha Kuasa",
+              "defination": "Tuhan, Allah"
+            },
+            {
+              "term": "Y~ Maha Mulia",
+              "defination": "rujukan kehormat utk sultan atau raja yg memerintah"
+            },
+            {
+              "term": "Y~ Mulia",
+              "defination": "rujukan kehormat utk mereka yg bergelar Tengku, Raja, Syed, Engku (Ungku) dan Datu"
+            },
+            {
+              "term": "Y~ Teramat Mulia",
+              "defination": "rujukan kehormat utk keluarga diraja yg terdekat."
+            }
+          ],
+          "sample_sentences": [
+            {
+              "sentence": "mengertilah cikgu itu ~ pandangan itu  bermaksud meminta nasihat"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yang"
+    ],
+    "origin": [
+      "II"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  *yang-yang*  dewa",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "beryang-yang",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "membaca mantera memanggil dewa-dewa, memuja  dewa-dewa",
+            "sample_sentences": [
+              {
+                "sentence": "maka tuan puteri pun mengambil gaharu cendana  janggi dibakarnya sambil ~"
+              },
+              {
+                "sentence": "Tuanku Malim Deman pun  berangkatlah bersiram di dlm taman itu ~ mengamalkan sekalian  ilmu hikmat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "kayangan",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "tempat kediaman segala dewa, keinderaan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "Yangki"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "orang Amerika umumnya",
+          "sense_number": "1"
+        },
+        {
+          "definition": "bp pemuda yg terikut-ikut dgn  gaya (yakni pakaian, kelakuan, dsb) pemuda Amerika",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "seluar ~",
+              "defination": "seluar potongan seluar gembala lembu di Amerika."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yang-yang;"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "akar ~  sj tumbuhan (pokok memanjat), akar asam riang,  akar kerayung,  Vitis hastata.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "akar ~",
+              "defination": "sj tumbuhan (pokok memanjat), akar asam riang, akar kerayung, Vitis hastata."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yarmulka"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj tutup kepala kecil bulat yg dipakai oleh lelaki Yahudi,  terutamanya apabila bersembahyang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yas"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hias.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Yasin"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "=  surah (surat) ~  surah ke-27 di dlm Quran.",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "= (surat) ~",
+              "defination": "surah surah ke-27 di dlm Quran."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yatim"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "anak yg kematian ibu atau bapanya",
+          "sense_number": "1"
+        },
+        {
+          "definition": "=  ~   piatu  anak yg  kematian kedua-dua ibu bapanya;",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "= ~ piatu",
+              "defination": "anak yg kematian kedua-dua ibu bapanya"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "keyatiman",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "keadaan yatim (kematian ibu atau bapa)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yaum"
+    ],
+    "origin": [
+      "Ar"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "hari",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~uddin",
+              "defination": "hari dipertimbangkan kebaikan dan kejahatan (dosa dan pahala) seseorang"
+            },
+            {
+              "term": "~ ul-akhir",
+              "defination": "hari yg kemudian"
+            },
+            {
+              "term": "~ ul-",
+              "defination": "kiamati hari kiamat"
+            },
+            {
+              "term": "~ ul-Mahsyar",
+              "defination": "hari dikumpulkan segala manusia (utk diperhitungkan segala dosa dan pahalanya)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yayasan"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "pertubuhan yg dibentuk utk mengusahakan sesuatu (spt  sekolah, badan penyelidikan, badan yg mengeluarkan biasiswa,  dll)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "Universiti Harvard dan Yale di Amerika dibiayai oleh satu ~"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "2.",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "bangunan khas utk tujuan tertentu (spt rumah sakit, rumah anak  yatim, dll)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yayi"
+    ],
+    "origin": [
+      "Jw"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ", sl adik, adinda.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Yb"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "simbol kimia bagi iterbium.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YB"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Berhormat.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YBhg"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Berbahagia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YBM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Berhormat Mulia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "ye"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "huruf ke-35 abjad Jawi.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yen"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(yén) unit mata wang Jepun.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yeti"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(yéti) sj makhluk besar yg berbulu lebat, seakan-akan manusia, yg  dikatakan wujud di pergunungan Himalaya.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yg"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep yang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yis"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj kulat satu sel dlm kelas Ascomycetes yg dapat menapaikan gula  dan kaya dengan vitamin B kompleks",
+          "sense_number": "1"
+        },
+        {
+          "definition": "sj bahan yg digunakan  utk menaikkan adunan roti dsb, dan utk menapaikan bir, wiski,  dsb, ragi.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yang Mulia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yoga"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sistem falsafah Hindu yg bertujuan menyatukan diri dgn Tuhan  dgn mengheningkan fikiran (spt dgn bertafakur, dsb) melalui  beberapa senaman gerak badan dan fikiran",
+          "sense_number": "1"
+        },
+        {
+          "definition": "=  senaman ~   berbagai-bagai cara utk mengheningkan (menenangkan) fikiran,  spt dgn bertafakur, terutama satu siri senaman gerak badan yg  bertujuan mewujudkan keadaan badan dan fikiran yg sihat;",
+          "sense_number": "2",
+          "sample_terms": [
+            {
+              "term": "= senaman ~",
+              "defination": "berbagai-bagai cara utk mengheningkan (menenangkan) fikiran, spt dgn bertafakur, terutama satu siri senaman gerak badan yg bertujuan mewujudkan keadaan badan dan fikiran yg sihat"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "beryoga",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "melakukan (senaman) yoga."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yogi"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "orang yg mahir tentang yoga, ahli yoga, guru yoga.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yogia"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "berpatutan, padan, layak",
+          "sense_number": "1"
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "seyogia",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "sepatutnya, selayaknya, semestinya",
+            "sample_sentences": [
+              {
+                "sentence": "jikalau tuan hendak  belayar, ~nya hamba dibawa."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yogurt"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "makanan separa pejal yg disediakan melalui penapaian susu oleh  bakteria (biasanya dibubuh perisa buah dll).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yoi"
+    ],
+    "origin": [
+      "Kd"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "tanah lembut.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yojana"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sl jarak (ukuran) jauh, jauh",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "beberapa ribu ~ jauhnya"
+            }
+          ]
+        }
+      ]
+    ],
+    "subTerms": [
+      {
+        "subterm": "seyojana;",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": "~ mata   (memandang)  sejauh mata memandang;  ",
+            "sample_terms": [
+              {
+                "term": "~ mata (memandang)",
+                "defination": "sejauh mata memandang"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subterm": "saujana.",
+        "definations": [
+          {
+            "sense": 1,
+            "defination": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": [
+      "yolka"
+    ],
+    "origin": [
+      "(Bio)"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "bahan nutrien yg terdiri drpd protein dan lemak yg terdapat  di dlm ovum atau telur, dan merupakan simpanan makanan bagi  embrio yg akan  berkembang.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yong"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "Pr nama timang-timangan utk kakak yg sulung",
+          "sense_number": "1"
+        },
+        {
+          "definition": "Jh panggilan  utk ibu saudara yg tertua.",
+          "sense_number": "2"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yongyat"
+    ],
+    "origin": [
+      "Kd"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ", Pn terhuyung-hayang (perahu dll), olang-aling.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yop"
+    ],
+    "origin": [
+      "Pr"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "nama timang-timangan utk abang yg sulung.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "you"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "(yu) bp ganti nama diri kedua, awak, kamu, engkau, anda",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "~   hendak  ke mana?"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yoyo"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj mainan kanak-kanak yg berbentuk bulat pipih, menyerupai  gelendong benang yg mempunyai lilitan benang kasar pd alurnya,  dan jika dimainkan menyebabkan mainan itu berputar turun naik.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "YPEIM"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kep Yayasan Pembangunan Ekonomi Islam Malaysia.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yu"
+    ],
+    "origin": [
+      "I"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sj ikan laut, jerung",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "~ belak",
+              "defination": "= ~ pokah = ~ rimau = ~ tembaga sj yu, Cheiloscyllium indicum"
+            },
+            {
+              "term": "~ belangkas",
+              "defination": "sj yu, Narke dypterygia"
+            },
+            {
+              "term": "~ bengkong",
+              "defination": "a) = ~ mata jauh = ~ palang = ~ sanggul = ~ tanduk sj yu, Sphyrna blochii"
+            },
+            {
+              "term": "~ mata jauh",
+              "defination": "b) = = ~ palang = ~ sanggul = ~ tanduk sj yu, Sphyrna zygaena"
+            },
+            {
+              "term": "= ~ berui",
+              "defination": "= ~ gergaji = ~ parang = ~ todak sj yu, Pristis cuspidatus"
+            },
+            {
+              "term": "~ bodoh",
+              "defination": "sj yu, Cheiloscyllium indicum"
+            },
+            {
+              "term": "~ cermangi",
+              "defination": "= ~ kia = ~ pengajam sj yu, Rhonibatidae"
+            },
+            {
+              "term": "~ cercak",
+              "defination": "= ~ cicak = ~ tokeh = ~ pendek sj yu, Atelomycterus marmoratus"
+            },
+            {
+              "term": "~ giling",
+              "defination": "= ~ manis = ~ tenggiri sj yu, Galeocerda cuvieri"
+            },
+            {
+              "term": "~ jaras",
+              "defination": "sj yu, Mustelus manazo"
+            },
+            {
+              "term": "~ jerih",
+              "defination": "= ~ pasir sj yu, Scoliodon sorrakowah"
+            },
+            {
+              "term": "~ jerung",
+              "defination": "= ~ mata jauh = ~ palang = ~ sambaran = ~ sanggul = ~ sanggul lintang = ~ tanduk sj yu, Sphyrnidae"
+            },
+            {
+              "term": "~ kabut",
+              "defination": "sj yu, Stegostoma fasciatum"
+            },
+            {
+              "term": "~ kecil",
+              "defination": "sj yu, Scyllium spp."
+            },
+            {
+              "term": "~ kemejan (kemenyan, kumian",
+              "defination": ") sj yu a) Rhinobatis djeddensis; b)  Rhinobatis granulatus"
+            },
+            {
+              "term": "~ kepak hitam",
+              "defination": "= ~ nipah = ~ pulah = ~ punai = ~ sirip hitam sj yu, Eulamia melanoptera"
+            },
+            {
+              "term": "~ paus",
+              "defination": "sj yu, Rhinodon typicus"
+            },
+            {
+              "term": "~ putih",
+              "defination": "sj yu, Carcharodon carcharias"
+            },
+            {
+              "term": "spt ~ kia-kia, kepala ~ ekor pari",
+              "defination": "prb orang yg tidak teguh memegang kata-katanya (selalu berubah-ubah)."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yu"
+    ],
+    "origin": [
+      "Jw"
+    ],
+    "definations": [
+      [
+        {
+          "definition": ", bp kakak (perempuan).",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yuan"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "unit mata wang utama Republik Rakyat China.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yuda"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sl perang, peperangan.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yuk"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "sr kata utk mengajak dll, ayuh",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "minum ~!"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "Yunani"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "negara Greece (di Eropah)",
+          "sense_number": "1",
+          "sample_terms": [
+            {
+              "term": "bangsa) ~",
+              "defination": "orang (bahasa, orang (bahasa, bangsa) Greek."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yunda"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "kekanda (utk menyebut orang perempuan);    *ayunda.*",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yuran"
+    ],
+    "origin": [
+      "NO CLASSIFICATION"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "wang yg dibayar tiap-tiap bulan atau pd waktu-waktu yg  ditetapkan (kpd persatuan, kesatuan, sekolah, dll), wang sokongan  (kpd parti politik dll)",
+          "sense_number": "1",
+          "sample_sentences": [
+            {
+              "sentence": "ahli persatuannya banyak yg tidak  membayar ~."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "term": [
+      "yuyu"
+    ],
+    "origin": [
+      "Jk"
+    ],
+    "definations": [
+      [
+        {
+          "definition": "ketam.",
+          "sense_number": "1"
+        }
+      ]
+    ]
+  }
+]
